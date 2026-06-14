@@ -1,0 +1,9 @@
+# Cloudflare Pages / static edge redirects (also mirrored in serve.mjs for Node)
+# Canonical host: www.rinx.win
+
+https://rinx.win/* https://www.rinx.win/:splat 301
+http://rinx.win/* https://www.rinx.win/:splat 301
+http://www.rinx.win/* https://www.rinx.win/:splat 301
+
+# Well-known path some AI crawlers probe before /llms.txt
+/.well-known/llms.txt /llms.txt 301

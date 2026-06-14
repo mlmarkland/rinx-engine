@@ -1,0 +1,37 @@
+/* Legacy donor pipe — gravitas skin (A/B: legacySkin=gravitas) */
+
+body.agency-legacy-skin-gravitas.rinx-role-legacy {
+  --text-primary: #1a1a1a;
+  --text-secondary: #4a4a4a;
+  font-feature-settings: 'kern' 1, 'liga' 1;
+}
+
+body.agency-legacy-skin-gravitas.rinx-role-legacy #hero-legit {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+body.rinx-role-legacy .agency-legacy-find-link {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+body.rinx-role-legacy #agency-operate-link {
+  display: inline-block;
+}
+
+body.rinx-role-operator #agency-operate-link,
+body.rinx-role-unset #agency-operate-link {
+  display: none;
+}
+
+body.rinx-role-legacy .agency-operator-only {
+  display: none !important;
+}
+
+body.rinx-role-unset[data-agency-sort='refined'] #hero-legit {
+  display: block;
+}
+
+body.rinx-role-unset[data-agency-sort='refined'] #hero-agency {
+  opacity: 0.92;
+}

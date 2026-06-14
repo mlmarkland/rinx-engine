@@ -1,0 +1,47 @@
+data/targeting-jobs/*.json
+services/targeting-api/.venv/
+services/targeting-api/__pycache__/
+*.pyc
+
+# Generated production bundles (rebuild with scripts/build-*.mjs)
+deploy/
+ops-deploy/
+
+# Cloudflare deploy credentials (see docs/DEPLOY-cloudflare.md)
+.env.cloudflare.local
+vendor/
+node_modules/
+css/app.css
+
+# Local Grok MCP credentials (sync-postgres-mcp-env.ps1)
+.grok/local/
+
+# COG runtime state + Merkle traces (canonical copy: S3 ops/cog/)
+infra/cog-state.json
+infra/cog-trace/*
+!infra/cog-trace/.gitkeep
+
+# Deploy rollback snapshots (large; may contain infra dumps)
+infra/snapshots/**
+!infra/snapshots/README.md
+
+# Secrets and credentials — never commit
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+*credentials*.local.json
+staff-end-user-vault*.json
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.tfplan
+*.secret
+tools/terraform/terraform.exe
+
+# Local scratch / test artifacts
+_test_*.json

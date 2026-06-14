@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and adjust if needed.
+region          = "us-east-1"
+api_hostname    = "api.rinx.win"
+image_tag       = "latest"
+desired_count   = 1
+task_cpu        = 512
+task_memory     = 1024

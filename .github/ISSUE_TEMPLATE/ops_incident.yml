@@ -1,0 +1,48 @@
+name: Ops / deploy incident
+description: AWS, ECS, Cloudflare, Aurora, failed deploy
+title: "[Ops] "
+labels: ["type:ops", "surface:infra", "status:triage", "source:manual"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - www deploy (Cloudflare Pages)
+        - ops deploy (Segment Studio)
+        - targeting-api (ECS)
+        - Aurora / RDS Data API
+        - Secrets Manager / IAM
+        - WAF / rate limits
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - site down
+        - degraded (demo fallback / partial)
+        - deploy blocked only
+    validations:
+      required: true
+
+  - type: textarea
+    id: timeline
+    attributes:
+      label: What happened (timeline)
+    validations:
+      required: true
+
+  - type: textarea
+    id: commands
+    attributes:
+      label: Commands already run
+      render: shell
+
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback path
+      placeholder: "infra/snapshots/, ECS force-new-deployment, CF preview hash…"

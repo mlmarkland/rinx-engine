@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: RINX authoritative queue
+    url: https://github.com/mlmarkland/rinx-engine/blob/main/infra/LATEST-STATUS.json
+    about: Machine-readable current/next step — link issues here with queue:* labels
+  - name: Sentry (production errors)
+    url: https://sentry.io
+    about: Runtime bugs — file here after triage; add label source:sentry

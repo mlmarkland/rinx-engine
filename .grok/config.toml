@@ -1,0 +1,16 @@
+# Project-scoped MCP for RINX PAC (loaded when cwd is under C:\dev\rinx).
+# Postgres: read-only nocodb_readonly → staff_ops schema only. See AGENTS.md guardrails.
+
+[mcp_servers.rinx-postgres]
+command = "pwsh"
+args = ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\dev\\rinx\\.grok\\scripts\\postgres-mcp.ps1"]
+enabled = true
+startup_timeout_sec = 45
+tool_timeout_sec = 120
+
+[mcp_servers.chrome-devtools]
+command = "npx"
+args = ["-y", "chrome-devtools-mcp@1.2.0", "--no-usage-statistics"]
+enabled = true
+startup_timeout_sec = 45
+tool_timeout_sec = 180

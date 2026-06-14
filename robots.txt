@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# LLM / AI knowledge index (canonical)
+# https://www.rinx.win/llms.txt
+# Well-known probe path (301 → /llms.txt): https://www.rinx.win/.well-known/llms.txt
+
+Sitemap: https://www.rinx.win/sitemap.xml
+
+# Optional: Block any future private/admin paths
+# Disallow: /admin/
+# Disallow: /api/

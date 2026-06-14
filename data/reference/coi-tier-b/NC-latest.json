@@ -1,0 +1,1874 @@
+{
+  "ok": true,
+  "stateCode": "NC",
+  "runId": "6e63aebe-a928-40d3-b5f8-a8607a20ba58",
+  "edgeCount": 281,
+  "suggestionCount": 18,
+  "notes": [
+    "18 components from 281 edges"
+  ],
+  "suggestions": [
+    {
+      "suggestionId": "coi_a4e8bbc78b",
+      "stateCode": "NC",
+      "counties": [
+        "ALAMANCE",
+        "CHATHAM",
+        "DURHAM",
+        "GUILFORD",
+        "ORANGE",
+        "RANDOLPH"
+      ],
+      "countyFips": [
+        "37001",
+        "37037",
+        "37063",
+        "37081",
+        "37135",
+        "37151"
+      ],
+      "label": "Suggested: ALAMANCE + CHATHAM + DURHAM + GUILFORD \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9683925405050269,
+        "trumpFileCorr": 1.0000000000000002,
+        "resultsSim": 0.32533333333333336,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37001",
+            "b": "37037",
+            "aName": "ALAMANCE",
+            "bName": "CHATHAM",
+            "primaryCorr": 0.9683925405050269,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.32533333333333336,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37001",
+            "b": "37081",
+            "aName": "ALAMANCE",
+            "bName": "GUILFORD",
+            "primaryCorr": 0.9699063030664319,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37001",
+            "b": "37135",
+            "aName": "ALAMANCE",
+            "bName": "ORANGE",
+            "primaryCorr": 0.973929220562948,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37001",
+            "b": "37151",
+            "aName": "ALAMANCE",
+            "bName": "RANDOLPH",
+            "primaryCorr": 0.9096365218468608,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37037",
+            "b": "37063",
+            "aName": "CHATHAM",
+            "bName": "DURHAM",
+            "primaryCorr": 0.9754964245970102,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37037",
+            "b": "37135",
+            "aName": "CHATHAM",
+            "bName": "ORANGE",
+            "primaryCorr": 0.9847351820797073,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37037",
+            "b": "37151",
+            "aName": "CHATHAM",
+            "bName": "RANDOLPH",
+            "primaryCorr": 0.9269394345872195,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37063",
+            "b": "37135",
+            "aName": "DURHAM",
+            "bName": "ORANGE",
+            "primaryCorr": 0.9941757540811016,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.6253333333333334,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37081",
+            "b": "37151",
+            "aName": "GUILFORD",
+            "bName": "RANDOLPH",
+            "primaryCorr": 0.928938974708118,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_6e3735e980",
+      "stateCode": "NC",
+      "counties": [
+        "ALEXANDER",
+        "ALLEGHANY",
+        "ASHE",
+        "CALDWELL",
+        "SURRY",
+        "WILKES"
+      ],
+      "countyFips": [
+        "37003",
+        "37005",
+        "37009",
+        "37027",
+        "37171",
+        "37193"
+      ],
+      "label": "Suggested: ALEXANDER + ALLEGHANY + ASHE + CALDWELL \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9758038031938799,
+        "trumpFileCorr": 0.9999999999999998,
+        "resultsSim": 0.7653333333333332,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37003",
+            "b": "37027",
+            "aName": "ALEXANDER",
+            "bName": "CALDWELL",
+            "primaryCorr": 0.9758038031938799,
+            "trumpFileCorr": 0.9999999999999998,
+            "resultsSim": 0.7653333333333332,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37003",
+            "b": "37193",
+            "aName": "ALEXANDER",
+            "bName": "WILKES",
+            "primaryCorr": 0.9502853846950423,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.9763333333333334,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37005",
+            "b": "37009",
+            "aName": "ALLEGHANY",
+            "bName": "ASHE",
+            "primaryCorr": 0.9504387592762432,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.8006666666666667,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37005",
+            "b": "37171",
+            "aName": "ALLEGHANY",
+            "bName": "SURRY",
+            "primaryCorr": 0.8570961387000801,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.9539999999999995,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37005",
+            "b": "37193",
+            "aName": "ALLEGHANY",
+            "bName": "WILKES",
+            "primaryCorr": 0.9774509546265009,
+            "trumpFileCorr": 0.9999999999999998,
+            "resultsSim": 0.7603333333333331,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37009",
+            "b": "37193",
+            "aName": "ASHE",
+            "bName": "WILKES",
+            "primaryCorr": 0.9853148244128215,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.5609999999999998,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37027",
+            "b": "37193",
+            "aName": "CALDWELL",
+            "bName": "WILKES",
+            "primaryCorr": 0.9912333957177636,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.7889999999999999,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37171",
+            "b": "37193",
+            "aName": "SURRY",
+            "bName": "WILKES",
+            "primaryCorr": 0.8863226540255478,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.8063333333333336,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_78739b897f",
+      "stateCode": "NC",
+      "counties": [
+        "ANSON",
+        "HOKE",
+        "MONTGOMERY",
+        "RICHMOND",
+        "SCOTLAND",
+        "STANLY"
+      ],
+      "countyFips": [
+        "37007",
+        "37093",
+        "37123",
+        "37153",
+        "37165",
+        "37167"
+      ],
+      "label": "Suggested: ANSON + HOKE + MONTGOMERY + RICHMOND \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.789256909891561,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.0,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37007",
+            "b": "37123",
+            "aName": "ANSON",
+            "bName": "MONTGOMERY",
+            "primaryCorr": 0.789256909891561,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37007",
+            "b": "37153",
+            "aName": "ANSON",
+            "bName": "RICHMOND",
+            "primaryCorr": 0.8478523425061729,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.3769999999999999,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37007",
+            "b": "37167",
+            "aName": "ANSON",
+            "bName": "STANLY",
+            "primaryCorr": 0.7482808776216073,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37093",
+            "b": "37153",
+            "aName": "HOKE",
+            "bName": "RICHMOND",
+            "primaryCorr": 0.9078333897724403,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.09999999999999987,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37093",
+            "b": "37165",
+            "aName": "HOKE",
+            "bName": "SCOTLAND",
+            "primaryCorr": 0.9592209604317637,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.5446666666666664,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37123",
+            "b": "37153",
+            "aName": "MONTGOMERY",
+            "bName": "RICHMOND",
+            "primaryCorr": 0.9665862429145796,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.4360000000000003,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37123",
+            "b": "37167",
+            "aName": "MONTGOMERY",
+            "bName": "STANLY",
+            "primaryCorr": 0.9693007198733944,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.4659999999999995,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37153",
+            "b": "37165",
+            "aName": "RICHMOND",
+            "bName": "SCOTLAND",
+            "primaryCorr": 0.7976753141041005,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.5553333333333335,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37153",
+            "b": "37167",
+            "aName": "RICHMOND",
+            "bName": "STANLY",
+            "primaryCorr": 0.8866695621805298,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_57f9907d84",
+      "stateCode": "NC",
+      "counties": [
+        "BEAUFORT",
+        "CRAVEN",
+        "HYDE",
+        "MARTIN",
+        "PAMLICO",
+        "WASHINGTON"
+      ],
+      "countyFips": [
+        "37013",
+        "37049",
+        "37095",
+        "37117",
+        "37137",
+        "37187"
+      ],
+      "label": "Suggested: BEAUFORT + CRAVEN + HYDE + MARTIN \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.8901997752924404,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.6843333333333329,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37013",
+            "b": "37049",
+            "aName": "BEAUFORT",
+            "bName": "CRAVEN",
+            "primaryCorr": 0.8901997752924404,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.6843333333333329,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37013",
+            "b": "37095",
+            "aName": "BEAUFORT",
+            "bName": "HYDE",
+            "primaryCorr": 0.9629677984583527,
+            "trumpFileCorr": 0.9999999999999998,
+            "resultsSim": 0.6619999999999995,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37013",
+            "b": "37117",
+            "aName": "BEAUFORT",
+            "bName": "MARTIN",
+            "primaryCorr": 0.7851117774725828,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.31233333333333313,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37013",
+            "b": "37137",
+            "aName": "BEAUFORT",
+            "bName": "PAMLICO",
+            "primaryCorr": 0.9008552971291025,
+            "trumpFileCorr": 0.9999999999999998,
+            "resultsSim": 0.9483333333333338,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37013",
+            "b": "37187",
+            "aName": "BEAUFORT",
+            "bName": "WASHINGTON",
+            "primaryCorr": 0.9079629659311508,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37049",
+            "b": "37137",
+            "aName": "CRAVEN",
+            "bName": "PAMLICO",
+            "primaryCorr": 0.979714502567696,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.6326666666666667,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37095",
+            "b": "37137",
+            "aName": "HYDE",
+            "bName": "PAMLICO",
+            "primaryCorr": 0.8411286554644101,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.6103333333333333,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37095",
+            "b": "37187",
+            "aName": "HYDE",
+            "bName": "WASHINGTON",
+            "primaryCorr": 0.9401916048199408,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.13266666666666682,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37117",
+            "b": "37187",
+            "aName": "MARTIN",
+            "bName": "WASHINGTON",
+            "primaryCorr": 0.8317732303852031,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.48233333333333317,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_437ebda456",
+      "stateCode": "NC",
+      "counties": [
+        "BERTIE",
+        "CHOWAN",
+        "HALIFAX",
+        "HERTFORD",
+        "NORTHAMPTON",
+        "PERQUIMANS"
+      ],
+      "countyFips": [
+        "37015",
+        "37041",
+        "37083",
+        "37091",
+        "37131",
+        "37143"
+      ],
+      "label": "Suggested: BERTIE + CHOWAN + HALIFAX + HERTFORD \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.8076485760047152,
+        "trumpFileCorr": 0.9999999999999999,
+        "resultsSim": 0.0,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37015",
+            "b": "37041",
+            "aName": "BERTIE",
+            "bName": "CHOWAN",
+            "primaryCorr": 0.8076485760047152,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37015",
+            "b": "37083",
+            "aName": "BERTIE",
+            "bName": "HALIFAX",
+            "primaryCorr": 0.9724667384653001,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.9586666666666668,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37015",
+            "b": "37091",
+            "aName": "BERTIE",
+            "bName": "HERTFORD",
+            "primaryCorr": 0.7697480728599122,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.607,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37015",
+            "b": "37131",
+            "aName": "BERTIE",
+            "bName": "NORTHAMPTON",
+            "primaryCorr": 0.9342476713328326,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.9616666666666667,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37041",
+            "b": "37091",
+            "aName": "CHOWAN",
+            "bName": "HERTFORD",
+            "primaryCorr": 0.6371527740052937,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37041",
+            "b": "37143",
+            "aName": "CHOWAN",
+            "bName": "PERQUIMANS",
+            "primaryCorr": 0.9905162707238458,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.4606666666666668,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37083",
+            "b": "37131",
+            "aName": "HALIFAX",
+            "bName": "NORTHAMPTON",
+            "primaryCorr": 0.9863523574689984,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.9363333333333331,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37091",
+            "b": "37131",
+            "aName": "HERTFORD",
+            "bName": "NORTHAMPTON",
+            "primaryCorr": 0.868544558308172,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.5686666666666667,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_a2429f331a",
+      "stateCode": "NC",
+      "counties": [
+        "BLADEN",
+        "COLUMBUS",
+        "CUMBERLAND",
+        "PENDER",
+        "ROBESON",
+        "SAMPSON"
+      ],
+      "countyFips": [
+        "37017",
+        "37047",
+        "37051",
+        "37141",
+        "37155",
+        "37163"
+      ],
+      "label": "Suggested: BLADEN + COLUMBUS + CUMBERLAND + PENDER \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9570515260677301,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.536,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37017",
+            "b": "37047",
+            "aName": "BLADEN",
+            "bName": "COLUMBUS",
+            "primaryCorr": 0.9570515260677301,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.536,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37017",
+            "b": "37051",
+            "aName": "BLADEN",
+            "bName": "CUMBERLAND",
+            "primaryCorr": 0.9359493065775308,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37017",
+            "b": "37141",
+            "aName": "BLADEN",
+            "bName": "PENDER",
+            "primaryCorr": 0.9282774575848375,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.5056666666666667,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37017",
+            "b": "37155",
+            "aName": "BLADEN",
+            "bName": "ROBESON",
+            "primaryCorr": 0.7826036542323441,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.801333333333333,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37017",
+            "b": "37163",
+            "aName": "BLADEN",
+            "bName": "SAMPSON",
+            "primaryCorr": 0.9220383094307086,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.7019999999999998,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37047",
+            "b": "37141",
+            "aName": "COLUMBUS",
+            "bName": "PENDER",
+            "primaryCorr": 0.9687762655594628,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.9696666666666667,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37047",
+            "b": "37155",
+            "aName": "COLUMBUS",
+            "bName": "ROBESON",
+            "primaryCorr": 0.6456405672686032,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.734666666666667,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37051",
+            "b": "37155",
+            "aName": "CUMBERLAND",
+            "bName": "ROBESON",
+            "primaryCorr": 0.5711089103174276,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37051",
+            "b": "37163",
+            "aName": "CUMBERLAND",
+            "bName": "SAMPSON",
+            "primaryCorr": 0.9315567819547373,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37141",
+            "b": "37163",
+            "aName": "PENDER",
+            "bName": "SAMPSON",
+            "primaryCorr": 0.9867833015742686,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.8036666666666668,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_efce9184b6",
+      "stateCode": "NC",
+      "counties": [
+        "BURKE",
+        "CLEVELAND",
+        "LINCOLN",
+        "MCDOWELL",
+        "POLK",
+        "RUTHERFORD"
+      ],
+      "countyFips": [
+        "37023",
+        "37045",
+        "37109",
+        "37111",
+        "37149",
+        "37161"
+      ],
+      "label": "Suggested: BURKE + CLEVELAND + LINCOLN + MCDOWELL \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9339622337342847,
+        "trumpFileCorr": 1.0000000000000002,
+        "resultsSim": 0.7753333333333332,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37023",
+            "b": "37045",
+            "aName": "BURKE",
+            "bName": "CLEVELAND",
+            "primaryCorr": 0.9339622337342847,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.7753333333333332,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37023",
+            "b": "37109",
+            "aName": "BURKE",
+            "bName": "LINCOLN",
+            "primaryCorr": 0.9472182188150595,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.832,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37023",
+            "b": "37111",
+            "aName": "BURKE",
+            "bName": "MCDOWELL",
+            "primaryCorr": 0.9346729954369862,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.7393333333333332,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37023",
+            "b": "37161",
+            "aName": "BURKE",
+            "bName": "RUTHERFORD",
+            "primaryCorr": 0.8724675115654267,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.7970000000000002,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37045",
+            "b": "37109",
+            "aName": "CLEVELAND",
+            "bName": "LINCOLN",
+            "primaryCorr": 0.9773301997459198,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.6073333333333333,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37045",
+            "b": "37161",
+            "aName": "CLEVELAND",
+            "bName": "RUTHERFORD",
+            "primaryCorr": 0.9077381886298498,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.5723333333333334,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37111",
+            "b": "37161",
+            "aName": "MCDOWELL",
+            "bName": "RUTHERFORD",
+            "primaryCorr": 0.8622968807964789,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.942333333333333,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37149",
+            "b": "37161",
+            "aName": "POLK",
+            "bName": "RUTHERFORD",
+            "primaryCorr": 0.9762818923994685,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.2846666666666666,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_9218ecdc5d",
+      "stateCode": "NC",
+      "counties": [
+        "CABARRUS",
+        "CATAWBA",
+        "IREDELL",
+        "MECKLENBURG",
+        "ROWAN",
+        "UNION"
+      ],
+      "countyFips": [
+        "37025",
+        "37035",
+        "37097",
+        "37119",
+        "37159",
+        "37179"
+      ],
+      "label": "Suggested: CABARRUS + CATAWBA + IREDELL + MECKLENBURG \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9702373742622531,
+        "trumpFileCorr": 1.0000000000000002,
+        "resultsSim": 0.19500000000000017,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37025",
+            "b": "37097",
+            "aName": "CABARRUS",
+            "bName": "IREDELL",
+            "primaryCorr": 0.9702373742622531,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.19500000000000017,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37025",
+            "b": "37119",
+            "aName": "CABARRUS",
+            "bName": "MECKLENBURG",
+            "primaryCorr": 0.9962644514053753,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37025",
+            "b": "37159",
+            "aName": "CABARRUS",
+            "bName": "ROWAN",
+            "primaryCorr": 0.9836568534478203,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.08099999999999974,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37025",
+            "b": "37179",
+            "aName": "CABARRUS",
+            "bName": "UNION",
+            "primaryCorr": 0.974341410086654,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.45666666666666655,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37035",
+            "b": "37097",
+            "aName": "CATAWBA",
+            "bName": "IREDELL",
+            "primaryCorr": 0.9197155785087008,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.8299999999999998,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37097",
+            "b": "37119",
+            "aName": "IREDELL",
+            "bName": "MECKLENBURG",
+            "primaryCorr": 0.9586465848659118,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37097",
+            "b": "37159",
+            "aName": "IREDELL",
+            "bName": "ROWAN",
+            "primaryCorr": 0.9815125288654807,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.8859999999999996,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37119",
+            "b": "37179",
+            "aName": "MECKLENBURG",
+            "bName": "UNION",
+            "primaryCorr": 0.9689661239853523,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_61fa58eaef",
+      "stateCode": "NC",
+      "counties": [
+        "CAMDEN",
+        "CURRITUCK",
+        "DARE",
+        "GATES",
+        "PASQUOTANK",
+        "TYRRELL"
+      ],
+      "countyFips": [
+        "37029",
+        "37053",
+        "37055",
+        "37073",
+        "37139",
+        "37177"
+      ],
+      "label": "Suggested: CAMDEN + CURRITUCK + DARE + GATES \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.8036779957640211,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.9419999999999997,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37029",
+            "b": "37053",
+            "aName": "CAMDEN",
+            "bName": "CURRITUCK",
+            "primaryCorr": 0.8036779957640211,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.9419999999999997,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37029",
+            "b": "37073",
+            "aName": "CAMDEN",
+            "bName": "GATES",
+            "primaryCorr": 0.8168403921277535,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37029",
+            "b": "37139",
+            "aName": "CAMDEN",
+            "bName": "PASQUOTANK",
+            "primaryCorr": 0.91130898735549,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37029",
+            "b": "37177",
+            "aName": "CAMDEN",
+            "bName": "TYRRELL",
+            "primaryCorr": 0.9423197987728064,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.012666666666666604,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37053",
+            "b": "37055",
+            "aName": "CURRITUCK",
+            "bName": "DARE",
+            "primaryCorr": 0.899755086260668,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.02433333333333343,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37053",
+            "b": "37177",
+            "aName": "CURRITUCK",
+            "bName": "TYRRELL",
+            "primaryCorr": 0.7487725114427133,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.07066666666666688,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37055",
+            "b": "37177",
+            "aName": "DARE",
+            "bName": "TYRRELL",
+            "primaryCorr": 0.6818445707835831,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.9496666666666663,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37073",
+            "b": "37139",
+            "aName": "GATES",
+            "bName": "PASQUOTANK",
+            "primaryCorr": 0.9160835058894294,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.4740000000000002,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37139",
+            "b": "37177",
+            "aName": "PASQUOTANK",
+            "bName": "TYRRELL",
+            "primaryCorr": 0.9230027597110101,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.44266666666666654,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_28bc4cda57",
+      "stateCode": "NC",
+      "counties": [
+        "CHEROKEE",
+        "CLAY",
+        "GRAHAM",
+        "SWAIN",
+        "WARREN",
+        "YANCEY"
+      ],
+      "countyFips": [
+        "37039",
+        "37043",
+        "37075",
+        "37173",
+        "37185",
+        "37199"
+      ],
+      "label": "Suggested: CHEROKEE + CLAY + GRAHAM + SWAIN \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9801804002633855,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.7976666666666667,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37039",
+            "b": "37043",
+            "aName": "CHEROKEE",
+            "bName": "CLAY",
+            "primaryCorr": 0.9801804002633855,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.7976666666666667,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37039",
+            "b": "37075",
+            "aName": "CHEROKEE",
+            "bName": "GRAHAM",
+            "primaryCorr": 0.92402612814128,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.8000000000000002,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37039",
+            "b": "37199",
+            "aName": "CHEROKEE",
+            "bName": "YANCEY",
+            "primaryCorr": 0.8821039636592528,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.2659999999999998,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37075",
+            "b": "37173",
+            "aName": "GRAHAM",
+            "bName": "SWAIN",
+            "primaryCorr": 0.9707456749151675,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37075",
+            "b": "37199",
+            "aName": "GRAHAM",
+            "bName": "YANCEY",
+            "primaryCorr": 0.737192795401502,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.06599999999999995,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37173",
+            "b": "37199",
+            "aName": "SWAIN",
+            "bName": "YANCEY",
+            "primaryCorr": 0.8206230656108963,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.5746666666666664,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37185",
+            "b": "37199",
+            "aName": "WARREN",
+            "bName": "YANCEY",
+            "primaryCorr": 0.9340290882941487,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_707463070f",
+      "stateCode": "NC",
+      "counties": [
+        "DUPLIN",
+        "GREENE",
+        "JONES",
+        "LENOIR",
+        "ONSLOW",
+        "WAYNE"
+      ],
+      "countyFips": [
+        "37061",
+        "37079",
+        "37103",
+        "37107",
+        "37133",
+        "37191"
+      ],
+      "label": "Suggested: DUPLIN + GREENE + JONES + LENOIR \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9638348921491117,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.8983333333333334,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37061",
+            "b": "37103",
+            "aName": "DUPLIN",
+            "bName": "JONES",
+            "primaryCorr": 0.9638348921491117,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.8983333333333334,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37061",
+            "b": "37107",
+            "aName": "DUPLIN",
+            "bName": "LENOIR",
+            "primaryCorr": 0.9060219985150275,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.31633333333333313,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37061",
+            "b": "37133",
+            "aName": "DUPLIN",
+            "bName": "ONSLOW",
+            "primaryCorr": 0.8807399028780353,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.791333333333333,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37061",
+            "b": "37191",
+            "aName": "DUPLIN",
+            "bName": "WAYNE",
+            "primaryCorr": 0.8798184043350609,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.6046666666666665,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37079",
+            "b": "37107",
+            "aName": "GREENE",
+            "bName": "LENOIR",
+            "primaryCorr": 0.808231988300776,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.6623333333333331,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37079",
+            "b": "37191",
+            "aName": "GREENE",
+            "bName": "WAYNE",
+            "primaryCorr": 0.6631412101779415,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.9506666666666665,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37103",
+            "b": "37107",
+            "aName": "JONES",
+            "bName": "LENOIR",
+            "primaryCorr": 0.9306064818420544,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.4179999999999997,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37103",
+            "b": "37133",
+            "aName": "JONES",
+            "bName": "ONSLOW",
+            "primaryCorr": 0.9420700267329701,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.6896666666666664,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37107",
+            "b": "37191",
+            "aName": "LENOIR",
+            "bName": "WAYNE",
+            "primaryCorr": 0.9395032975726456,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.7116666666666666,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_d827739831",
+      "stateCode": "NC",
+      "counties": [
+        "EDGECOMBE",
+        "FRANKLIN",
+        "GRANVILLE",
+        "NASH",
+        "VANCE",
+        "WILSON"
+      ],
+      "countyFips": [
+        "37065",
+        "37069",
+        "37077",
+        "37127",
+        "37181",
+        "37195"
+      ],
+      "label": "Suggested: EDGECOMBE + FRANKLIN + GRANVILLE + NASH \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9945678023922854,
+        "trumpFileCorr": 0.9999999999999999,
+        "resultsSim": 0.15366666666666662,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37065",
+            "b": "37127",
+            "aName": "EDGECOMBE",
+            "bName": "NASH",
+            "primaryCorr": 0.9945678023922854,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.15366666666666662,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37065",
+            "b": "37195",
+            "aName": "EDGECOMBE",
+            "bName": "WILSON",
+            "primaryCorr": 0.8405103094391863,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.23333333333333317,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37069",
+            "b": "37077",
+            "aName": "FRANKLIN",
+            "bName": "GRANVILLE",
+            "primaryCorr": 0.9290821406674036,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.8256666666666665,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37069",
+            "b": "37127",
+            "aName": "FRANKLIN",
+            "bName": "NASH",
+            "primaryCorr": 0.9813195997177594,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.5906666666666666,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37069",
+            "b": "37181",
+            "aName": "FRANKLIN",
+            "bName": "VANCE",
+            "primaryCorr": 0.8875374608688971,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.025666666666666615,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37077",
+            "b": "37181",
+            "aName": "GRANVILLE",
+            "bName": "VANCE",
+            "primaryCorr": 0.9831316019848969,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.19999999999999996,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37127",
+            "b": "37195",
+            "aName": "NASH",
+            "bName": "WILSON",
+            "primaryCorr": 0.8789918749475407,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.9203333333333334,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_a8bccf34c3",
+      "stateCode": "NC",
+      "counties": [
+        "BUNCOMBE",
+        "HENDERSON",
+        "JACKSON",
+        "MACON",
+        "TRANSYLVANIA"
+      ],
+      "countyFips": [
+        "37021",
+        "37089",
+        "37099",
+        "37113",
+        "37175"
+      ],
+      "label": "Suggested: BUNCOMBE + HENDERSON + JACKSON + MACON \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9725538398833846,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.0,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37021",
+            "b": "37089",
+            "aName": "BUNCOMBE",
+            "bName": "HENDERSON",
+            "primaryCorr": 0.9725538398833846,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37089",
+            "b": "37175",
+            "aName": "HENDERSON",
+            "bName": "TRANSYLVANIA",
+            "primaryCorr": 0.9795488454086743,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.9110000000000001,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37099",
+            "b": "37113",
+            "aName": "JACKSON",
+            "bName": "MACON",
+            "primaryCorr": 0.9902430287128761,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37099",
+            "b": "37175",
+            "aName": "JACKSON",
+            "bName": "TRANSYLVANIA",
+            "primaryCorr": 0.9915667047038099,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.814333333333333,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_a4f15e5f65",
+      "stateCode": "NC",
+      "counties": [
+        "HARNETT",
+        "JOHNSTON",
+        "LEE",
+        "MOORE",
+        "WAKE"
+      ],
+      "countyFips": [
+        "37085",
+        "37101",
+        "37105",
+        "37125",
+        "37183"
+      ],
+      "label": "Suggested: HARNETT + JOHNSTON + LEE + MOORE \u2026 (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9891942862769233,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.7566666666666664,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37085",
+            "b": "37101",
+            "aName": "HARNETT",
+            "bName": "JOHNSTON",
+            "primaryCorr": 0.9907293665950069,
+            "trumpFileCorr": -1.0,
+            "resultsSim": 0.9056666666666667,
+            "topSignal": "primary",
+            "topScore": 0.9907
+          },
+          {
+            "a": "37085",
+            "b": "37105",
+            "aName": "HARNETT",
+            "bName": "LEE",
+            "primaryCorr": 0.9891942862769233,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.7566666666666664,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37085",
+            "b": "37125",
+            "aName": "HARNETT",
+            "bName": "MOORE",
+            "primaryCorr": 0.9246980086512723,
+            "trumpFileCorr": -1.0,
+            "resultsSim": 0.835666666666667,
+            "topSignal": "primary",
+            "topScore": 0.9247
+          },
+          {
+            "a": "37085",
+            "b": "37183",
+            "aName": "HARNETT",
+            "bName": "WAKE",
+            "primaryCorr": 0.9869762470895224,
+            "trumpFileCorr": -1.0,
+            "resultsSim": 0.0,
+            "topSignal": "primary",
+            "topScore": 0.987
+          },
+          {
+            "a": "37101",
+            "b": "37183",
+            "aName": "JOHNSTON",
+            "bName": "WAKE",
+            "primaryCorr": 0.983790811533222,
+            "trumpFileCorr": 0.9999999999999998,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37105",
+            "b": "37125",
+            "aName": "LEE",
+            "bName": "MOORE",
+            "primaryCorr": 0.8941807850056052,
+            "trumpFileCorr": -1.0,
+            "resultsSim": 0.5923333333333334,
+            "topSignal": "primary",
+            "topScore": 0.8942
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_29f01397d1",
+      "stateCode": "NC",
+      "counties": [
+        "CASWELL",
+        "PERSON",
+        "ROCKINGHAM",
+        "STOKES"
+      ],
+      "countyFips": [
+        "37033",
+        "37145",
+        "37157",
+        "37169"
+      ],
+      "label": "Suggested: CASWELL + PERSON + ROCKINGHAM + STOKES (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.6033444678754303,
+        "trumpFileCorr": 0.9999999999999998,
+        "resultsSim": 0.9356666666666671,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37033",
+            "b": "37145",
+            "aName": "CASWELL",
+            "bName": "PERSON",
+            "primaryCorr": 0.6033444678754303,
+            "trumpFileCorr": 0.9999999999999998,
+            "resultsSim": 0.9356666666666671,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37033",
+            "b": "37157",
+            "aName": "CASWELL",
+            "bName": "ROCKINGHAM",
+            "primaryCorr": 0.6652430544330041,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.5920000000000001,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37157",
+            "b": "37169",
+            "aName": "ROCKINGHAM",
+            "bName": "STOKES",
+            "primaryCorr": 0.8812639789968418,
+            "trumpFileCorr": 1.0000000000000002,
+            "resultsSim": 0.17499999999999982,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_e3a90a0c50",
+      "stateCode": "NC",
+      "counties": [
+        "DAVIDSON",
+        "DAVIE",
+        "FORSYTH",
+        "YADKIN"
+      ],
+      "countyFips": [
+        "37057",
+        "37059",
+        "37067",
+        "37197"
+      ],
+      "label": "Suggested: DAVIDSON + DAVIE + FORSYTH + YADKIN (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.883289319569839,
+        "trumpFileCorr": 0.9999999999999999,
+        "resultsSim": 0.95,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37057",
+            "b": "37059",
+            "aName": "DAVIDSON",
+            "bName": "DAVIE",
+            "primaryCorr": 0.883289319569839,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.95,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37057",
+            "b": "37067",
+            "aName": "DAVIDSON",
+            "bName": "FORSYTH",
+            "primaryCorr": 0.8755555367645868,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37059",
+            "b": "37067",
+            "aName": "DAVIE",
+            "bName": "FORSYTH",
+            "primaryCorr": 0.9055890939543442,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37059",
+            "b": "37197",
+            "aName": "DAVIE",
+            "bName": "YADKIN",
+            "primaryCorr": 0.9095748289380996,
+            "trumpFileCorr": 0.9999999999999998,
+            "resultsSim": 0.45666666666666655,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37067",
+            "b": "37197",
+            "aName": "FORSYTH",
+            "bName": "YADKIN",
+            "primaryCorr": 0.896673876668925,
+            "trumpFileCorr": 0.9999999999999998,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_0c30e508b2",
+      "stateCode": "NC",
+      "counties": [
+        "AVERY",
+        "MITCHELL",
+        "WATAUGA"
+      ],
+      "countyFips": [
+        "37011",
+        "37121",
+        "37189"
+      ],
+      "label": "Suggested: AVERY + MITCHELL + WATAUGA (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.857143641633722,
+        "trumpFileCorr": 1.0,
+        "resultsSim": 0.8566666666666665,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37011",
+            "b": "37121",
+            "aName": "AVERY",
+            "bName": "MITCHELL",
+            "primaryCorr": 0.857143641633722,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.8566666666666665,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          },
+          {
+            "a": "37011",
+            "b": "37189",
+            "aName": "AVERY",
+            "bName": "WATAUGA",
+            "primaryCorr": 0.9349488832308341,
+            "trumpFileCorr": 1.0,
+            "resultsSim": 0.0,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "suggestionId": "coi_ccff768d77",
+      "stateCode": "NC",
+      "counties": [
+        "HAYWOOD",
+        "MADISON"
+      ],
+      "countyFips": [
+        "37087",
+        "37115"
+      ],
+      "label": "Suggested: HAYWOOD + MADISON (co-Trump file 1.00)",
+      "signals": {
+        "primaryCorr": 0.9478925702953416,
+        "trumpFileCorr": 0.9999999999999999,
+        "resultsSim": 0.916,
+        "topSignal": "trump_file",
+        "topScore": 1.0,
+        "edges": [
+          {
+            "a": "37087",
+            "b": "37115",
+            "aName": "HAYWOOD",
+            "bName": "MADISON",
+            "primaryCorr": 0.9478925702953416,
+            "trumpFileCorr": 0.9999999999999999,
+            "resultsSim": 0.916,
+            "topSignal": "trump_file",
+            "topScore": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "persisted": {
+    "ok": true,
+    "runId": "6e63aebe-a928-40d3-b5f8-a8607a20ba58",
+    "suggestionCount": 18,
+    "edgeCount": 281
+  }
+}

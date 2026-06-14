@@ -1,0 +1,529 @@
+{
+  "generatedAt": "2026-06-13T04:01:15.658Z",
+  "videos": [
+    {
+      "label": "SMART-WAR dashboard (Video 1)",
+      "file": "find-ref-dashboard.mov",
+      "durationSec": "10.04",
+      "fps": "24/1",
+      "resolution": "480x360",
+      "frameDeltas": [
+        {
+          "t": "0.0",
+          "file": "t_0001.jpg",
+          "changePct": "0.0",
+          "size": 25516
+        },
+        {
+          "t": "0.5",
+          "file": "t_0002.jpg",
+          "changePct": "60.9",
+          "size": 31939
+        },
+        {
+          "t": "1.0",
+          "file": "t_0003.jpg",
+          "changePct": "71.9",
+          "size": 39245
+        },
+        {
+          "t": "1.5",
+          "file": "t_0004.jpg",
+          "changePct": "78.9",
+          "size": 41984
+        },
+        {
+          "t": "2.0",
+          "file": "t_0005.jpg",
+          "changePct": "55.9",
+          "size": 42465
+        },
+        {
+          "t": "2.5",
+          "file": "t_0006.jpg",
+          "changePct": "65.6",
+          "size": 42623
+        },
+        {
+          "t": "3.0",
+          "file": "t_0007.jpg",
+          "changePct": "32.0",
+          "size": 44103
+        },
+        {
+          "t": "3.5",
+          "file": "t_0008.jpg",
+          "changePct": "28.9",
+          "size": 45203
+        },
+        {
+          "t": "4.0",
+          "file": "t_0009.jpg",
+          "changePct": "34.4",
+          "size": 45216
+        },
+        {
+          "t": "4.5",
+          "file": "t_0010.jpg",
+          "changePct": "27.7",
+          "size": 45377
+        },
+        {
+          "t": "5.0",
+          "file": "t_0011.jpg",
+          "changePct": "39.1",
+          "size": 43610
+        },
+        {
+          "t": "5.5",
+          "file": "t_0012.jpg",
+          "changePct": "41.8",
+          "size": 43050
+        },
+        {
+          "t": "6.0",
+          "file": "t_0013.jpg",
+          "changePct": "38.7",
+          "size": 44305
+        },
+        {
+          "t": "6.5",
+          "file": "t_0014.jpg",
+          "changePct": "63.7",
+          "size": 40591
+        },
+        {
+          "t": "7.0",
+          "file": "t_0015.jpg",
+          "changePct": "82.8",
+          "size": 38763
+        },
+        {
+          "t": "7.5",
+          "file": "t_0016.jpg",
+          "changePct": "82.8",
+          "size": 38396
+        },
+        {
+          "t": "8.0",
+          "file": "t_0017.jpg",
+          "changePct": "87.5",
+          "size": 37110
+        },
+        {
+          "t": "8.5",
+          "file": "t_0018.jpg",
+          "changePct": "85.9",
+          "size": 36300
+        },
+        {
+          "t": "9.0",
+          "file": "t_0019.jpg",
+          "changePct": "87.5",
+          "size": 35496
+        },
+        {
+          "t": "9.5",
+          "file": "t_0020.jpg",
+          "changePct": "100.0",
+          "size": 18179
+        }
+      ],
+      "motionPeaks": [
+        {
+          "t": "0.5",
+          "file": "t_0002.jpg",
+          "changePct": "60.9",
+          "size": 31939
+        },
+        {
+          "t": "1.0",
+          "file": "t_0003.jpg",
+          "changePct": "71.9",
+          "size": 39245
+        },
+        {
+          "t": "1.5",
+          "file": "t_0004.jpg",
+          "changePct": "78.9",
+          "size": 41984
+        },
+        {
+          "t": "2.0",
+          "file": "t_0005.jpg",
+          "changePct": "55.9",
+          "size": 42465
+        },
+        {
+          "t": "2.5",
+          "file": "t_0006.jpg",
+          "changePct": "65.6",
+          "size": 42623
+        },
+        {
+          "t": "3.0",
+          "file": "t_0007.jpg",
+          "changePct": "32.0",
+          "size": 44103
+        },
+        {
+          "t": "3.5",
+          "file": "t_0008.jpg",
+          "changePct": "28.9",
+          "size": 45203
+        },
+        {
+          "t": "4.0",
+          "file": "t_0009.jpg",
+          "changePct": "34.4",
+          "size": 45216
+        },
+        {
+          "t": "4.5",
+          "file": "t_0010.jpg",
+          "changePct": "27.7",
+          "size": 45377
+        },
+        {
+          "t": "5.0",
+          "file": "t_0011.jpg",
+          "changePct": "39.1",
+          "size": 43610
+        },
+        {
+          "t": "5.5",
+          "file": "t_0012.jpg",
+          "changePct": "41.8",
+          "size": 43050
+        },
+        {
+          "t": "6.0",
+          "file": "t_0013.jpg",
+          "changePct": "38.7",
+          "size": 44305
+        },
+        {
+          "t": "6.5",
+          "file": "t_0014.jpg",
+          "changePct": "63.7",
+          "size": 40591
+        },
+        {
+          "t": "7.0",
+          "file": "t_0015.jpg",
+          "changePct": "82.8",
+          "size": 38763
+        },
+        {
+          "t": "7.5",
+          "file": "t_0016.jpg",
+          "changePct": "82.8",
+          "size": 38396
+        },
+        {
+          "t": "8.0",
+          "file": "t_0017.jpg",
+          "changePct": "87.5",
+          "size": 37110
+        },
+        {
+          "t": "8.5",
+          "file": "t_0018.jpg",
+          "changePct": "85.9",
+          "size": 36300
+        },
+        {
+          "t": "9.0",
+          "file": "t_0019.jpg",
+          "changePct": "87.5",
+          "size": 35496
+        },
+        {
+          "t": "9.5",
+          "file": "t_0020.jpg",
+          "changePct": "100.0",
+          "size": 18179
+        }
+      ],
+      "beatMap": [
+        {
+          "atSec": "0.5",
+          "event": "layout_build",
+          "changePct": "60.9"
+        },
+        {
+          "atSec": "0.0",
+          "event": "intro",
+          "changePct": "0.0"
+        },
+        {
+          "atSec": "9.5",
+          "event": "end_state",
+          "changePct": "100.0"
+        }
+      ]
+    },
+    {
+      "label": "PACOM HUD/radar (Video_1)",
+      "file": "find-ref-hud-radar.mov",
+      "durationSec": "10.04",
+      "fps": "24/1",
+      "resolution": "480x296",
+      "frameDeltas": [
+        {
+          "t": "0.0",
+          "file": "t_0001.jpg",
+          "changePct": "0.0",
+          "size": 33124
+        },
+        {
+          "t": "0.5",
+          "file": "t_0002.jpg",
+          "changePct": "96.5",
+          "size": 34376
+        },
+        {
+          "t": "1.0",
+          "file": "t_0003.jpg",
+          "changePct": "39.8",
+          "size": 35190
+        },
+        {
+          "t": "1.5",
+          "file": "t_0004.jpg",
+          "changePct": "40.6",
+          "size": 35782
+        },
+        {
+          "t": "2.0",
+          "file": "t_0005.jpg",
+          "changePct": "30.9",
+          "size": 36115
+        },
+        {
+          "t": "2.5",
+          "file": "t_0006.jpg",
+          "changePct": "32.8",
+          "size": 36420
+        },
+        {
+          "t": "3.0",
+          "file": "t_0007.jpg",
+          "changePct": "29.7",
+          "size": 37218
+        },
+        {
+          "t": "3.5",
+          "file": "t_0008.jpg",
+          "changePct": "28.5",
+          "size": 37730
+        },
+        {
+          "t": "4.0",
+          "file": "t_0009.jpg",
+          "changePct": "34.0",
+          "size": 37655
+        },
+        {
+          "t": "4.5",
+          "file": "t_0010.jpg",
+          "changePct": "23.0",
+          "size": 37895
+        },
+        {
+          "t": "5.0",
+          "file": "t_0011.jpg",
+          "changePct": "29.7",
+          "size": 37977
+        },
+        {
+          "t": "5.5",
+          "file": "t_0012.jpg",
+          "changePct": "26.6",
+          "size": 38270
+        },
+        {
+          "t": "6.0",
+          "file": "t_0013.jpg",
+          "changePct": "21.1",
+          "size": 38340
+        },
+        {
+          "t": "6.5",
+          "file": "t_0014.jpg",
+          "changePct": "28.5",
+          "size": 38166
+        },
+        {
+          "t": "7.0",
+          "file": "t_0015.jpg",
+          "changePct": "27.3",
+          "size": 38220
+        },
+        {
+          "t": "7.5",
+          "file": "t_0016.jpg",
+          "changePct": "30.5",
+          "size": 37856
+        },
+        {
+          "t": "8.0",
+          "file": "t_0017.jpg",
+          "changePct": "26.6",
+          "size": 38301
+        },
+        {
+          "t": "8.5",
+          "file": "t_0018.jpg",
+          "changePct": "25.8",
+          "size": 38361
+        },
+        {
+          "t": "9.0",
+          "file": "t_0019.jpg",
+          "changePct": "24.2",
+          "size": 38159
+        },
+        {
+          "t": "9.5",
+          "file": "t_0020.jpg",
+          "changePct": "25.8",
+          "size": 38281
+        }
+      ],
+      "motionPeaks": [
+        {
+          "t": "0.5",
+          "file": "t_0002.jpg",
+          "changePct": "96.5",
+          "size": 34376
+        },
+        {
+          "t": "1.0",
+          "file": "t_0003.jpg",
+          "changePct": "39.8",
+          "size": 35190
+        },
+        {
+          "t": "1.5",
+          "file": "t_0004.jpg",
+          "changePct": "40.6",
+          "size": 35782
+        },
+        {
+          "t": "2.0",
+          "file": "t_0005.jpg",
+          "changePct": "30.9",
+          "size": 36115
+        },
+        {
+          "t": "2.5",
+          "file": "t_0006.jpg",
+          "changePct": "32.8",
+          "size": 36420
+        },
+        {
+          "t": "3.0",
+          "file": "t_0007.jpg",
+          "changePct": "29.7",
+          "size": 37218
+        },
+        {
+          "t": "3.5",
+          "file": "t_0008.jpg",
+          "changePct": "28.5",
+          "size": 37730
+        },
+        {
+          "t": "4.0",
+          "file": "t_0009.jpg",
+          "changePct": "34.0",
+          "size": 37655
+        },
+        {
+          "t": "4.5",
+          "file": "t_0010.jpg",
+          "changePct": "23.0",
+          "size": 37895
+        },
+        {
+          "t": "5.0",
+          "file": "t_0011.jpg",
+          "changePct": "29.7",
+          "size": 37977
+        },
+        {
+          "t": "5.5",
+          "file": "t_0012.jpg",
+          "changePct": "26.6",
+          "size": 38270
+        },
+        {
+          "t": "6.0",
+          "file": "t_0013.jpg",
+          "changePct": "21.1",
+          "size": 38340
+        },
+        {
+          "t": "6.5",
+          "file": "t_0014.jpg",
+          "changePct": "28.5",
+          "size": 38166
+        },
+        {
+          "t": "7.0",
+          "file": "t_0015.jpg",
+          "changePct": "27.3",
+          "size": 38220
+        },
+        {
+          "t": "7.5",
+          "file": "t_0016.jpg",
+          "changePct": "30.5",
+          "size": 37856
+        },
+        {
+          "t": "8.0",
+          "file": "t_0017.jpg",
+          "changePct": "26.6",
+          "size": 38301
+        },
+        {
+          "t": "8.5",
+          "file": "t_0018.jpg",
+          "changePct": "25.8",
+          "size": 38361
+        },
+        {
+          "t": "9.0",
+          "file": "t_0019.jpg",
+          "changePct": "24.2",
+          "size": 38159
+        },
+        {
+          "t": "9.5",
+          "file": "t_0020.jpg",
+          "changePct": "25.8",
+          "size": 38281
+        }
+      ],
+      "beatMap": [
+        {
+          "atSec": "0.5",
+          "event": "layout_build",
+          "changePct": "96.5"
+        },
+        {
+          "atSec": "0.0",
+          "event": "intro",
+          "changePct": "0.0"
+        },
+        {
+          "atSec": "9.5",
+          "event": "end_state",
+          "changePct": "25.8"
+        }
+      ]
+    }
+  ]
+}

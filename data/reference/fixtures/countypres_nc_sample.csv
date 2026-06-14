@@ -1,0 +1,8 @@
+year,state,state_po,county,FIPS,office,candidate,party,candidatevotes,totalvotes,version
+2020,North Carolina,NC,Alamance,37001,President,Donald J. Trump,republican,36500,72000,20250712
+2020,North Carolina,NC,Alamance,37001,President,Joseph R. Biden,democrat,34000,72000,20250712
+2024,North Carolina,NC,Alamance,37001,President,Donald J. Trump,republican,38000,75000,20250712
+2024,North Carolina,NC,Alamance,37001,President,Kamala D. Harris,democrat,35000,75000,20250712
+2020,North Carolina,NC,Greene,37079,President,Donald J. Trump,republican,5200,9000,20250712
+2024,North Carolina,NC,Greene,37079,President,Donald J. Trump,republican,5400,9200,20250712
+2016,North Carolina,NC,Greene,37079,President,Donald J. Trump,republican,5000,8800,20250712

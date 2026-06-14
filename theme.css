@@ -1,0 +1,333 @@
+/* ============================================
+   RINX PAC - Theme System (Priority Fixed)
+   ============================================ */
+
+:root {
+  --color-primary: #c8102e;
+  --color-primary-hover: #9f0f24;
+  --color-primary-light: #D9586D;
+  --color-primary-muted: rgba(200, 16, 46, 0.12);
+
+  --color-secondary: #003487;
+  --color-secondary-hover: #4D71AB;
+
+  --color-accent-sky: #00AEF3;
+
+  --bg-base: #0f0f0f;
+  --bg-surface: #1a1a1a;
+  --bg-elevated: #111111;
+  --bg-surface-hover: #221a1a;
+
+  --border-default: #2f2f2f;
+  --border-accent: #c8102e;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1a8;
+  --text-muted: #6b7280;
+
+  --focus-ring-color: rgba(200, 16, 46, 0.5);
+  --shadow-brand: 0 4px 20px rgba(200, 16, 46, 0.25);
+  --transition-fast: 150ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 300ms ease;
+
+  color-scheme: dark;
+}
+
+/* Theme Definitions */
+body[data-theme="dark-cool"] {
+  --bg-base: #0A0A0A;
+  --bg-surface: #1A1A1C;
+  --bg-elevated: #111113;
+  --bg-surface-hover: #1E1E22;
+  --border-default: #2C2C30;
+  --text-primary: #F5F5F7;
+  --text-secondary: #A1A1A8;
+  --text-muted: #6B7280;
+}
+
+body[data-theme="dark-warm"] {
+  --bg-base: #14100B;
+  --bg-surface: #211B15;
+  --bg-elevated: #1A1611;
+  --bg-surface-hover: #2A221A;
+  --border-default: #36302A;
+  --text-primary: #F8F2E8;
+  --text-secondary: #C5B8A8;
+  --text-muted: #7A6F5F;
+}
+
+body[data-theme="light"] {
+  --bg-base: #F9F8F5;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F5F4F0;
+  --bg-surface-hover: #EEECE6;
+  --border-default: #E5E3DB;
+  --text-primary: #11110F;
+  --text-secondary: #55534B;
+  --text-muted: #7A766A;
+  --color-primary-muted: rgba(200, 16, 46, 0.08);
+  color-scheme: light;
+}
+
+/* ============================================
+   Global Application
+   ============================================ */
+body {
+  background-color: var(--bg-base) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Semantic Classes */
+.bg-base       { background-color: var(--bg-base) !important; }
+.bg-surface    { background-color: var(--bg-surface) !important; }
+.bg-elevated   { background-color: var(--bg-elevated) !important; }
+
+.border-default { border-color: var(--border-default) !important; }
+.border-accent  { border-color: var(--border-accent) !important; }
+
+.text-primary   { color: var(--text-primary) !important; }
+.text-secondary { color: var(--text-secondary) !important; }
+.text-muted     { color: var(--text-muted) !important; }
+
+/* ============================================
+   Primary Brand Color (Highest Priority)
+   ============================================ */
+
+.text-primary-brand,
+span.text-primary-brand,
+h1 .text-primary-brand,
+h2 .text-primary-brand {
+  color: var(--color-primary) !important;
+}
+
+.bg-primary {
+  background-color: var(--color-primary) !important;
+  color: white !important;
+}
+
+.bg-primary,
+.bg-primary:hover,
+.bg-primary:focus-visible {
+  color: white !important;
+}
+
+/* Automatic primary hover for all interactive elements */
+a.bg-primary:hover,
+button.bg-primary:hover:not(:disabled),
+input[type="submit"].bg-primary:hover,
+.bg-primary.btn-interactive:hover {
+  background-color: var(--color-primary-hover) !important;
+}
+
+button.bg-primary:active:not(:disabled),
+a.bg-primary:active,
+.bg-primary.btn-interactive:active {
+  transform: scale(0.985);
+}
+
+button.bg-primary:disabled,
+.bg-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* Secondary blue CTA (endorsements hero) */
+.bg-secondary-brand {
+  background-color: var(--color-secondary) !important;
+  color: white !important;
+}
+
+.bg-secondary-brand:hover {
+  background-color: var(--color-secondary-hover) !important;
+  color: white !important;
+}
+
+/* Legacy Tailwind arbitrary hover classes → theme variables */
+.hover\:bg-\[\#9f0f24\]:hover,
+.hover\:bg-\[\#D9586D\]:hover {
+  background-color: var(--color-primary-hover) !important;
+}
+
+.hover\:bg-\[\#4D71AB\]:hover {
+  background-color: var(--color-secondary-hover) !important;
+}
+
+.hover\:bg-\[\#2a1a1a\]:hover,
+.hover\:bg-\[\#2A1A1A\]:hover {
+  background-color: var(--bg-surface-hover) !important;
+}
+
+.hover\:bg-\[\#c8102e\]:hover {
+  background-color: var(--color-primary) !important;
+  color: white !important;
+}
+
+/* ============================================
+   Interactive Button System
+   ============================================ */
+
+.btn-primary,
+.btn-secondary,
+.btn-outline,
+.btn-ghost,
+.btn-icon,
+.btn-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  transition:
+    background-color var(--transition-base),
+    border-color var(--transition-base),
+    color var(--transition-base),
+    box-shadow var(--transition-base),
+    transform var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn-primary {
+  background-color: var(--color-primary) !important;
+  color: white !important;
+  border: 1px solid transparent;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover) !important;
+  box-shadow: var(--shadow-brand);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary) !important;
+  color: white !important;
+  border: 1px solid transparent;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-secondary-hover) !important;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+}
+
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--bg-surface-hover);
+  border-color: var(--color-primary);
+  color: var(--text-primary);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: var(--text-secondary);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  color: var(--color-primary);
+  background-color: var(--color-primary-muted);
+}
+
+.btn-icon {
+  background-color: transparent;
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+  padding: 0.5rem 0.75rem;
+}
+
+.btn-icon:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-muted);
+}
+
+.btn-close {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  padding: 0.25rem;
+  line-height: 1;
+}
+
+.btn-close:hover {
+  color: var(--color-primary);
+}
+
+/* Nav links */
+.nav-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--color-primary) !important;
+}
+
+/* Surface hover utility */
+.hover-surface:hover {
+  background-color: var(--bg-surface-hover) !important;
+}
+
+/* ============================================
+   Protective Overrides
+   ============================================ */
+
+.text-white:not(.text-primary-brand):not(.bg-primary):not(.btn-primary):not(.btn-secondary) {
+  color: var(--text-primary) !important;
+}
+
+.bg-\[\#0f0f0f\],
+.bg-\[\#1a1a1a\] {
+  background-color: var(--bg-surface) !important;
+}
+
+.bg-\[\#003487\] {
+  background-color: var(--color-secondary) !important;
+}
+
+.border-\[\#2f2f2f\] {
+  border-color: var(--border-default) !important;
+}
+
+.text-gray-400,
+.text-gray-300 {
+  color: var(--text-secondary) !important;
+}
+
+.text-gray-500 {
+  color: var(--text-muted) !important;
+}
+
+/* Modal & Card protection */
+.filter-modal-panel,
+#candidate-modal > div,
+#endorse-modal > div,
+.endorse-card {
+  background-color: var(--bg-surface) !important;
+  border-color: var(--border-accent) !important;
+}
+
+/* Form controls */
+select,
+input[type="range"],
+input[type="checkbox"] {
+  accent-color: var(--color-primary);
+}
+
+select:focus-visible,
+input[type="range"]:focus-visible {
+  outline: 2px solid var(--focus-ring-color);
+  outline-offset: 2px;
+}

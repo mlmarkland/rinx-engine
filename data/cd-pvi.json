@@ -1,0 +1,3082 @@
+{
+  "meta": {
+    "congress": 118,
+    "source": "Cook PVI (Wikipedia 2024 table) + CD118 boundaries",
+    "updated": "2026-06-12",
+    "wikiDistricts": 426
+  },
+  "districts": {
+    "AL-01": {
+      "pvi": 27,
+      "state": "AL",
+      "district": 1,
+      "label": "R+27",
+      "source": "cook-wikipedia-2024"
+    },
+    "AL-02": {
+      "pvi": -5,
+      "state": "AL",
+      "district": 2,
+      "label": "D+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "AL-03": {
+      "pvi": 23,
+      "state": "AL",
+      "district": 3,
+      "label": "R+23",
+      "source": "cook-wikipedia-2024"
+    },
+    "AL-04": {
+      "pvi": 33,
+      "state": "AL",
+      "district": 4,
+      "label": "R+33",
+      "source": "cook-wikipedia-2024"
+    },
+    "AL-05": {
+      "pvi": 15,
+      "state": "AL",
+      "district": 5,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "AL-06": {
+      "pvi": 20,
+      "state": "AL",
+      "district": 6,
+      "label": "R+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "AL-07": {
+      "pvi": -13,
+      "state": "AL",
+      "district": 7,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "AZ-01": {
+      "pvi": 1,
+      "state": "AZ",
+      "district": 1,
+      "label": "R+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "AZ-02": {
+      "pvi": 7,
+      "state": "AZ",
+      "district": 2,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "AZ-03": {
+      "pvi": -22,
+      "state": "AZ",
+      "district": 3,
+      "label": "D+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "AZ-04": {
+      "pvi": -4,
+      "state": "AZ",
+      "district": 4,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "AZ-05": {
+      "pvi": 10,
+      "state": "AZ",
+      "district": 5,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "AZ-06": {
+      "pvi": 7,
+      "state": "AZ",
+      "district": 6,
+      "label": "R+7"
+    },
+    "AZ-07": {
+      "pvi": -13,
+      "state": "AZ",
+      "district": 7,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "AZ-08": {
+      "pvi": 8,
+      "state": "AZ",
+      "district": 8,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "AZ-09": {
+      "pvi": 15,
+      "state": "AZ",
+      "district": 9,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "AR-01": {
+      "pvi": 23,
+      "state": "AR",
+      "district": 1,
+      "label": "R+23",
+      "source": "cook-wikipedia-2024"
+    },
+    "AR-02": {
+      "pvi": 8,
+      "state": "AR",
+      "district": 2,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "AR-03": {
+      "pvi": 13,
+      "state": "AR",
+      "district": 3,
+      "label": "R+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "AR-04": {
+      "pvi": 20,
+      "state": "AR",
+      "district": 4,
+      "label": "R+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-01": {
+      "pvi": 12,
+      "state": "CA",
+      "district": 1,
+      "label": "R+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-02": {
+      "pvi": -24,
+      "state": "CA",
+      "district": 2,
+      "label": "D+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-03": {
+      "pvi": 2,
+      "state": "CA",
+      "district": 3,
+      "label": "R+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-04": {
+      "pvi": -17,
+      "state": "CA",
+      "district": 4,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-05": {
+      "pvi": 8,
+      "state": "CA",
+      "district": 5,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-06": {
+      "pvi": -8,
+      "state": "CA",
+      "district": 6,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-07": {
+      "pvi": -16,
+      "state": "CA",
+      "district": 7,
+      "label": "D+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-08": {
+      "pvi": -24,
+      "state": "CA",
+      "district": 8,
+      "label": "D+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-09": {
+      "pvi": -1,
+      "state": "CA",
+      "district": 9,
+      "label": "D+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-10": {
+      "pvi": -18,
+      "state": "CA",
+      "district": 10,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-11": {
+      "pvi": -36,
+      "state": "CA",
+      "district": 11,
+      "label": "D+36",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-12": {
+      "pvi": -39,
+      "state": "CA",
+      "district": 12,
+      "label": "D+39",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-13": {
+      "pvi": 1,
+      "state": "CA",
+      "district": 13,
+      "label": "R+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-14": {
+      "pvi": -20,
+      "state": "CA",
+      "district": 14,
+      "label": "D+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-15": {
+      "pvi": -26,
+      "state": "CA",
+      "district": 15,
+      "label": "D+26",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-16": {
+      "pvi": -26,
+      "state": "CA",
+      "district": 16,
+      "label": "D+26",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-17": {
+      "pvi": -21,
+      "state": "CA",
+      "district": 17,
+      "label": "D+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-18": {
+      "pvi": -17,
+      "state": "CA",
+      "district": 18,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-19": {
+      "pvi": -18,
+      "state": "CA",
+      "district": 19,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-20": {
+      "pvi": 15,
+      "state": "CA",
+      "district": 20,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-21": {
+      "pvi": -4,
+      "state": "CA",
+      "district": 21,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-22": {
+      "pvi": 1,
+      "state": "CA",
+      "district": 22,
+      "label": "R+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-23": {
+      "pvi": 8,
+      "state": "CA",
+      "district": 23,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-24": {
+      "pvi": -13,
+      "state": "CA",
+      "district": 24,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-25": {
+      "pvi": -3,
+      "state": "CA",
+      "district": 25,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-26": {
+      "pvi": -8,
+      "state": "CA",
+      "district": 26,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-27": {
+      "pvi": -3,
+      "state": "CA",
+      "district": 27,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-28": {
+      "pvi": -15,
+      "state": "CA",
+      "district": 28,
+      "label": "D+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-29": {
+      "pvi": -20,
+      "state": "CA",
+      "district": 29,
+      "label": "D+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-30": {
+      "pvi": -22,
+      "state": "CA",
+      "district": 30,
+      "label": "D+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-31": {
+      "pvi": -10,
+      "state": "CA",
+      "district": 31,
+      "label": "D+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-32": {
+      "pvi": -17,
+      "state": "CA",
+      "district": 32,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-33": {
+      "pvi": -7,
+      "state": "CA",
+      "district": 33,
+      "label": "D+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-34": {
+      "pvi": -28,
+      "state": "CA",
+      "district": 34,
+      "label": "D+28",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-35": {
+      "pvi": -8,
+      "state": "CA",
+      "district": 35,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-36": {
+      "pvi": -21,
+      "state": "CA",
+      "district": 36,
+      "label": "D+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-37": {
+      "pvi": -33,
+      "state": "CA",
+      "district": 37,
+      "label": "D+33",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-38": {
+      "pvi": -10,
+      "state": "CA",
+      "district": 38,
+      "label": "D+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-39": {
+      "pvi": -7,
+      "state": "CA",
+      "district": 39,
+      "label": "D+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-40": {
+      "pvi": 1,
+      "state": "CA",
+      "district": 40,
+      "label": "R+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-41": {
+      "pvi": 2,
+      "state": "CA",
+      "district": 41,
+      "label": "R+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-42": {
+      "pvi": -18,
+      "state": "CA",
+      "district": 42,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-43": {
+      "pvi": -27,
+      "state": "CA",
+      "district": 43,
+      "label": "D+27",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-44": {
+      "pvi": -19,
+      "state": "CA",
+      "district": 44,
+      "label": "D+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-45": {
+      "pvi": -1,
+      "state": "CA",
+      "district": 45,
+      "label": "D+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-46": {
+      "pvi": -11,
+      "state": "CA",
+      "district": 46,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-47": {
+      "pvi": -3,
+      "state": "CA",
+      "district": 47,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-48": {
+      "pvi": 7,
+      "state": "CA",
+      "district": 48,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-49": {
+      "pvi": -4,
+      "state": "CA",
+      "district": 49,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-50": {
+      "pvi": -16,
+      "state": "CA",
+      "district": 50,
+      "label": "D+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-51": {
+      "pvi": -13,
+      "state": "CA",
+      "district": 51,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "CA-52": {
+      "pvi": -13,
+      "state": "CA",
+      "district": 52,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "CO-01": {
+      "pvi": -29,
+      "state": "CO",
+      "district": 1,
+      "label": "D+29",
+      "source": "cook-wikipedia-2024"
+    },
+    "CO-02": {
+      "pvi": -20,
+      "state": "CO",
+      "district": 2,
+      "label": "D+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "CO-03": {
+      "pvi": 5,
+      "state": "CO",
+      "district": 3,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "CO-04": {
+      "pvi": 9,
+      "state": "CO",
+      "district": 4,
+      "label": "R+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "CO-05": {
+      "pvi": 5,
+      "state": "CO",
+      "district": 5,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "CO-06": {
+      "pvi": -11,
+      "state": "CO",
+      "district": 6,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "CO-07": {
+      "pvi": -8,
+      "state": "CO",
+      "district": 7,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "CO-08": {
+      "pvi": 2,
+      "state": "CO",
+      "district": 8,
+      "label": "R+2"
+    },
+    "CT-01": {
+      "pvi": -12,
+      "state": "CT",
+      "district": 1,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "CT-02": {
+      "pvi": -4,
+      "state": "CT",
+      "district": 2,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "CT-03": {
+      "pvi": -8,
+      "state": "CT",
+      "district": 3,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "CT-04": {
+      "pvi": -13,
+      "state": "CT",
+      "district": 4,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "CT-05": {
+      "pvi": -3,
+      "state": "CT",
+      "district": 5,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-01": {
+      "pvi": 18,
+      "state": "FL",
+      "district": 1,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-02": {
+      "pvi": 8,
+      "state": "FL",
+      "district": 2,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-03": {
+      "pvi": 10,
+      "state": "FL",
+      "district": 3,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-04": {
+      "pvi": 5,
+      "state": "FL",
+      "district": 4,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-05": {
+      "pvi": 10,
+      "state": "FL",
+      "district": 5,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-06": {
+      "pvi": 14,
+      "state": "FL",
+      "district": 6,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-07": {
+      "pvi": 5,
+      "state": "FL",
+      "district": 7,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-08": {
+      "pvi": 11,
+      "state": "FL",
+      "district": 8,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-09": {
+      "pvi": -4,
+      "state": "FL",
+      "district": 9,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-10": {
+      "pvi": -13,
+      "state": "FL",
+      "district": 10,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-11": {
+      "pvi": 8,
+      "state": "FL",
+      "district": 11,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-12": {
+      "pvi": 17,
+      "state": "FL",
+      "district": 12,
+      "label": "R+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-13": {
+      "pvi": 5,
+      "state": "FL",
+      "district": 13,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-14": {
+      "pvi": -5,
+      "state": "FL",
+      "district": 14,
+      "label": "D+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-15": {
+      "pvi": 5,
+      "state": "FL",
+      "district": 15,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-16": {
+      "pvi": 7,
+      "state": "FL",
+      "district": 16,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-17": {
+      "pvi": 11,
+      "state": "FL",
+      "district": 17,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-18": {
+      "pvi": 14,
+      "state": "FL",
+      "district": 18,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-19": {
+      "pvi": 14,
+      "state": "FL",
+      "district": 19,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-20": {
+      "pvi": -22,
+      "state": "FL",
+      "district": 20,
+      "label": "D+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-21": {
+      "pvi": 7,
+      "state": "FL",
+      "district": 21,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-22": {
+      "pvi": -4,
+      "state": "FL",
+      "district": 22,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-23": {
+      "pvi": -2,
+      "state": "FL",
+      "district": 23,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-24": {
+      "pvi": -18,
+      "state": "FL",
+      "district": 24,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-25": {
+      "pvi": -5,
+      "state": "FL",
+      "district": 25,
+      "label": "D+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-26": {
+      "pvi": 16,
+      "state": "FL",
+      "district": 26,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-27": {
+      "pvi": 6,
+      "state": "FL",
+      "district": 27,
+      "label": "R+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "FL-28": {
+      "pvi": 10,
+      "state": "FL",
+      "district": 28,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-01": {
+      "pvi": 8,
+      "state": "GA",
+      "district": 1,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-02": {
+      "pvi": -4,
+      "state": "GA",
+      "district": 2,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-03": {
+      "pvi": 15,
+      "state": "GA",
+      "district": 3,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-04": {
+      "pvi": -27,
+      "state": "GA",
+      "district": 4,
+      "label": "D+27",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-05": {
+      "pvi": -36,
+      "state": "GA",
+      "district": 5,
+      "label": "D+36",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-06": {
+      "pvi": -25,
+      "state": "GA",
+      "district": 6,
+      "label": "D+25",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-07": {
+      "pvi": 11,
+      "state": "GA",
+      "district": 7,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-08": {
+      "pvi": 15,
+      "state": "GA",
+      "district": 8,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-09": {
+      "pvi": 17,
+      "state": "GA",
+      "district": 9,
+      "label": "R+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-10": {
+      "pvi": 11,
+      "state": "GA",
+      "district": 10,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-11": {
+      "pvi": 12,
+      "state": "GA",
+      "district": 11,
+      "label": "R+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-12": {
+      "pvi": 7,
+      "state": "GA",
+      "district": 12,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-13": {
+      "pvi": -21,
+      "state": "GA",
+      "district": 13,
+      "label": "D+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "GA-14": {
+      "pvi": 19,
+      "state": "GA",
+      "district": 14,
+      "label": "R+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "HI-01": {
+      "pvi": -13,
+      "state": "HI",
+      "district": 1,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "HI-02": {
+      "pvi": -12,
+      "state": "HI",
+      "district": 2,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-01": {
+      "pvi": -18,
+      "state": "IL",
+      "district": 1,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-02": {
+      "pvi": -18,
+      "state": "IL",
+      "district": 2,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-03": {
+      "pvi": -17,
+      "state": "IL",
+      "district": 3,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-04": {
+      "pvi": -17,
+      "state": "IL",
+      "district": 4,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-05": {
+      "pvi": -19,
+      "state": "IL",
+      "district": 5,
+      "label": "D+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-06": {
+      "pvi": -3,
+      "state": "IL",
+      "district": 6,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-07": {
+      "pvi": -34,
+      "state": "IL",
+      "district": 7,
+      "label": "D+34",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-08": {
+      "pvi": -5,
+      "state": "IL",
+      "district": 8,
+      "label": "D+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-09": {
+      "pvi": -19,
+      "state": "IL",
+      "district": 9,
+      "label": "D+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-10": {
+      "pvi": -12,
+      "state": "IL",
+      "district": 10,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-11": {
+      "pvi": -6,
+      "state": "IL",
+      "district": 11,
+      "label": "D+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-12": {
+      "pvi": 22,
+      "state": "IL",
+      "district": 12,
+      "label": "R+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-13": {
+      "pvi": -5,
+      "state": "IL",
+      "district": 13,
+      "label": "D+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-14": {
+      "pvi": -3,
+      "state": "IL",
+      "district": 14,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-15": {
+      "pvi": 20,
+      "state": "IL",
+      "district": 15,
+      "label": "R+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-16": {
+      "pvi": 11,
+      "state": "IL",
+      "district": 16,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "IL-17": {
+      "pvi": -3,
+      "state": "IL",
+      "district": 17,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-01": {
+      "pvi": -1,
+      "state": "IN",
+      "district": 1,
+      "label": "D+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-02": {
+      "pvi": 13,
+      "state": "IN",
+      "district": 2,
+      "label": "R+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-03": {
+      "pvi": 16,
+      "state": "IN",
+      "district": 3,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-04": {
+      "pvi": 15,
+      "state": "IN",
+      "district": 4,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-05": {
+      "pvi": 8,
+      "state": "IN",
+      "district": 5,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-06": {
+      "pvi": 16,
+      "state": "IN",
+      "district": 6,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-07": {
+      "pvi": -21,
+      "state": "IN",
+      "district": 7,
+      "label": "D+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-08": {
+      "pvi": 18,
+      "state": "IN",
+      "district": 8,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "IN-09": {
+      "pvi": 15,
+      "state": "IN",
+      "district": 9,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "IA-01": {
+      "pvi": 4,
+      "state": "IA",
+      "district": 1,
+      "label": "R+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "IA-02": {
+      "pvi": 4,
+      "state": "IA",
+      "district": 2,
+      "label": "R+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "IA-03": {
+      "pvi": 2,
+      "state": "IA",
+      "district": 3,
+      "label": "R+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "IA-04": {
+      "pvi": 15,
+      "state": "IA",
+      "district": 4,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "KS-01": {
+      "pvi": 16,
+      "state": "KS",
+      "district": 1,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "KS-02": {
+      "pvi": 10,
+      "state": "KS",
+      "district": 2,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "KS-03": {
+      "pvi": -2,
+      "state": "KS",
+      "district": 3,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "KS-04": {
+      "pvi": 12,
+      "state": "KS",
+      "district": 4,
+      "label": "R+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "KY-01": {
+      "pvi": 23,
+      "state": "KY",
+      "district": 1,
+      "label": "R+23",
+      "source": "cook-wikipedia-2024"
+    },
+    "KY-02": {
+      "pvi": 20,
+      "state": "KY",
+      "district": 2,
+      "label": "R+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "KY-03": {
+      "pvi": -10,
+      "state": "KY",
+      "district": 3,
+      "label": "D+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "KY-04": {
+      "pvi": 18,
+      "state": "KY",
+      "district": 4,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "KY-05": {
+      "pvi": 32,
+      "state": "KY",
+      "district": 5,
+      "label": "R+32",
+      "source": "cook-wikipedia-2024"
+    },
+    "KY-06": {
+      "pvi": 7,
+      "state": "KY",
+      "district": 6,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "LA-01": {
+      "pvi": 19,
+      "state": "LA",
+      "district": 1,
+      "label": "R+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "LA-02": {
+      "pvi": -17,
+      "state": "LA",
+      "district": 2,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "LA-03": {
+      "pvi": 22,
+      "state": "LA",
+      "district": 3,
+      "label": "R+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "LA-04": {
+      "pvi": 26,
+      "state": "LA",
+      "district": 4,
+      "label": "R+26",
+      "source": "cook-wikipedia-2024"
+    },
+    "LA-05": {
+      "pvi": 18,
+      "state": "LA",
+      "district": 5,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "LA-06": {
+      "pvi": -8,
+      "state": "LA",
+      "district": 6,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "ME-01": {
+      "pvi": -11,
+      "state": "ME",
+      "district": 1,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "ME-02": {
+      "pvi": 4,
+      "state": "ME",
+      "district": 2,
+      "label": "R+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "MD-01": {
+      "pvi": 8,
+      "state": "MD",
+      "district": 1,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "MD-02": {
+      "pvi": -10,
+      "state": "MD",
+      "district": 2,
+      "label": "D+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "MD-03": {
+      "pvi": -12,
+      "state": "MD",
+      "district": 3,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "MD-04": {
+      "pvi": -39,
+      "state": "MD",
+      "district": 4,
+      "label": "D+39",
+      "source": "cook-wikipedia-2024"
+    },
+    "MD-05": {
+      "pvi": -17,
+      "state": "MD",
+      "district": 5,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "MD-06": {
+      "pvi": -3,
+      "state": "MD",
+      "district": 6,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "MD-07": {
+      "pvi": -31,
+      "state": "MD",
+      "district": 7,
+      "label": "D+31",
+      "source": "cook-wikipedia-2024"
+    },
+    "MD-08": {
+      "pvi": -30,
+      "state": "MD",
+      "district": 8,
+      "label": "D+30",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-01": {
+      "pvi": -8,
+      "state": "MA",
+      "district": 1,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-02": {
+      "pvi": -13,
+      "state": "MA",
+      "district": 2,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-03": {
+      "pvi": -11,
+      "state": "MA",
+      "district": 3,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-04": {
+      "pvi": -11,
+      "state": "MA",
+      "district": 4,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-05": {
+      "pvi": -24,
+      "state": "MA",
+      "district": 5,
+      "label": "D+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-06": {
+      "pvi": -11,
+      "state": "MA",
+      "district": 6,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-07": {
+      "pvi": -34,
+      "state": "MA",
+      "district": 7,
+      "label": "D+34",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-08": {
+      "pvi": -15,
+      "state": "MA",
+      "district": 8,
+      "label": "D+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "MA-09": {
+      "pvi": -6,
+      "state": "MA",
+      "district": 9,
+      "label": "D+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-01": {
+      "pvi": 11,
+      "state": "MI",
+      "district": 1,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-02": {
+      "pvi": 15,
+      "state": "MI",
+      "district": 2,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-03": {
+      "pvi": -4,
+      "state": "MI",
+      "district": 3,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-04": {
+      "pvi": 3,
+      "state": "MI",
+      "district": 4,
+      "label": "R+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-05": {
+      "pvi": 13,
+      "state": "MI",
+      "district": 5,
+      "label": "R+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-06": {
+      "pvi": -12,
+      "state": "MI",
+      "district": 6,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-07": {
+      "pvi": 1,
+      "state": "MI",
+      "district": 7,
+      "label": "R+1"
+    },
+    "MI-08": {
+      "pvi": 1,
+      "state": "MI",
+      "district": 8,
+      "label": "R+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-09": {
+      "pvi": 16,
+      "state": "MI",
+      "district": 9,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-10": {
+      "pvi": 3,
+      "state": "MI",
+      "district": 10,
+      "label": "R+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-11": {
+      "pvi": -9,
+      "state": "MI",
+      "district": 11,
+      "label": "D+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-12": {
+      "pvi": -21,
+      "state": "MI",
+      "district": 12,
+      "label": "D+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "MI-13": {
+      "pvi": -22,
+      "state": "MI",
+      "district": 13,
+      "label": "D+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "MN-01": {
+      "pvi": 6,
+      "state": "MN",
+      "district": 1,
+      "label": "R+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "MN-02": {
+      "pvi": -3,
+      "state": "MN",
+      "district": 2,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "MN-03": {
+      "pvi": -11,
+      "state": "MN",
+      "district": 3,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "MN-04": {
+      "pvi": -18,
+      "state": "MN",
+      "district": 4,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "MN-05": {
+      "pvi": -32,
+      "state": "MN",
+      "district": 5,
+      "label": "D+32",
+      "source": "cook-wikipedia-2024"
+    },
+    "MN-06": {
+      "pvi": 10,
+      "state": "MN",
+      "district": 6,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "MN-07": {
+      "pvi": 18,
+      "state": "MN",
+      "district": 7,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "MN-08": {
+      "pvi": 7,
+      "state": "MN",
+      "district": 8,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "MS-01": {
+      "pvi": 18,
+      "state": "MS",
+      "district": 1,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "MS-02": {
+      "pvi": -11,
+      "state": "MS",
+      "district": 2,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "MS-03": {
+      "pvi": 14,
+      "state": "MS",
+      "district": 3,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "MS-04": {
+      "pvi": 21,
+      "state": "MS",
+      "district": 4,
+      "label": "R+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "MO-01": {
+      "pvi": -29,
+      "state": "MO",
+      "district": 1,
+      "label": "D+29",
+      "source": "cook-wikipedia-2024"
+    },
+    "MO-02": {
+      "pvi": 4,
+      "state": "MO",
+      "district": 2,
+      "label": "R+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "MO-03": {
+      "pvi": 13,
+      "state": "MO",
+      "district": 3,
+      "label": "R+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "MO-04": {
+      "pvi": 21,
+      "state": "MO",
+      "district": 4,
+      "label": "R+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "MO-05": {
+      "pvi": -12,
+      "state": "MO",
+      "district": 5,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "MO-06": {
+      "pvi": 19,
+      "state": "MO",
+      "district": 6,
+      "label": "R+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "MO-07": {
+      "pvi": 21,
+      "state": "MO",
+      "district": 7,
+      "label": "R+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "MO-08": {
+      "pvi": 27,
+      "state": "MO",
+      "district": 8,
+      "label": "R+27",
+      "source": "cook-wikipedia-2024"
+    },
+    "MT-01": {
+      "pvi": 5,
+      "state": "MT",
+      "district": 1,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "MT-02": {
+      "pvi": 15,
+      "state": "MT",
+      "district": 2,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "NE-01": {
+      "pvi": 6,
+      "state": "NE",
+      "district": 1,
+      "label": "R+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "NE-02": {
+      "pvi": -3,
+      "state": "NE",
+      "district": 2,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "NE-03": {
+      "pvi": 27,
+      "state": "NE",
+      "district": 3,
+      "label": "R+27",
+      "source": "cook-wikipedia-2024"
+    },
+    "NV-01": {
+      "pvi": -2,
+      "state": "NV",
+      "district": 1,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "NV-02": {
+      "pvi": 7,
+      "state": "NV",
+      "district": 2,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "NV-03": {
+      "pvi": -1,
+      "state": "NV",
+      "district": 3,
+      "label": "D+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "NV-04": {
+      "pvi": -2,
+      "state": "NV",
+      "district": 4,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "NH-01": {
+      "pvi": -2,
+      "state": "NH",
+      "district": 1,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "NH-02": {
+      "pvi": -2,
+      "state": "NH",
+      "district": 2,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-01": {
+      "pvi": -10,
+      "state": "NJ",
+      "district": 1,
+      "label": "D+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-02": {
+      "pvi": 5,
+      "state": "NJ",
+      "district": 2,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-03": {
+      "pvi": -5,
+      "state": "NJ",
+      "district": 3,
+      "label": "D+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-04": {
+      "pvi": 14,
+      "state": "NJ",
+      "district": 4,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-05": {
+      "pvi": -2,
+      "state": "NJ",
+      "district": 5,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-06": {
+      "pvi": -5,
+      "state": "NJ",
+      "district": 6,
+      "label": "D+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-07": {
+      "pvi": 2,
+      "state": "NJ",
+      "district": 7,
+      "label": "R+2"
+    },
+    "NJ-08": {
+      "pvi": -15,
+      "state": "NJ",
+      "district": 8,
+      "label": "D+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-09": {
+      "pvi": -2,
+      "state": "NJ",
+      "district": 9,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-10": {
+      "pvi": -27,
+      "state": "NJ",
+      "district": 10,
+      "label": "D+27",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-11": {
+      "pvi": -5,
+      "state": "NJ",
+      "district": 11,
+      "label": "D+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "NJ-12": {
+      "pvi": -13,
+      "state": "NJ",
+      "district": 12,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "NM-01": {
+      "pvi": -7,
+      "state": "NM",
+      "district": 1,
+      "label": "D+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "NM-02": {
+      "pvi": 2,
+      "state": "NM",
+      "district": 2,
+      "label": "R+2"
+    },
+    "NM-03": {
+      "pvi": -3,
+      "state": "NM",
+      "district": 3,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-01": {
+      "pvi": 4,
+      "state": "NY",
+      "district": 1,
+      "label": "R+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-02": {
+      "pvi": 6,
+      "state": "NY",
+      "district": 2,
+      "label": "R+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-03": {
+      "pvi": 2,
+      "state": "NY",
+      "district": 3,
+      "label": "R+2"
+    },
+    "NY-04": {
+      "pvi": -2,
+      "state": "NY",
+      "district": 4,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-05": {
+      "pvi": -24,
+      "state": "NY",
+      "district": 5,
+      "label": "D+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-06": {
+      "pvi": -6,
+      "state": "NY",
+      "district": 6,
+      "label": "D+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-07": {
+      "pvi": -25,
+      "state": "NY",
+      "district": 7,
+      "label": "D+25",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-08": {
+      "pvi": -24,
+      "state": "NY",
+      "district": 8,
+      "label": "D+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-09": {
+      "pvi": -22,
+      "state": "NY",
+      "district": 9,
+      "label": "D+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-10": {
+      "pvi": -32,
+      "state": "NY",
+      "district": 10,
+      "label": "D+32",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-11": {
+      "pvi": 10,
+      "state": "NY",
+      "district": 11,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-12": {
+      "pvi": -33,
+      "state": "NY",
+      "district": 12,
+      "label": "D+33",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-13": {
+      "pvi": -32,
+      "state": "NY",
+      "district": 13,
+      "label": "D+32",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-14": {
+      "pvi": -19,
+      "state": "NY",
+      "district": 14,
+      "label": "D+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-15": {
+      "pvi": -27,
+      "state": "NY",
+      "district": 15,
+      "label": "D+27",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-16": {
+      "pvi": -18,
+      "state": "NY",
+      "district": 16,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-17": {
+      "pvi": -1,
+      "state": "NY",
+      "district": 17,
+      "label": "D+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-18": {
+      "pvi": -2,
+      "state": "NY",
+      "district": 18,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-19": {
+      "pvi": -1,
+      "state": "NY",
+      "district": 19,
+      "label": "D+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-20": {
+      "pvi": -8,
+      "state": "NY",
+      "district": 20,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-21": {
+      "pvi": 10,
+      "state": "NY",
+      "district": 21,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-22": {
+      "pvi": -4,
+      "state": "NY",
+      "district": 22,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-23": {
+      "pvi": 10,
+      "state": "NY",
+      "district": 23,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-24": {
+      "pvi": 11,
+      "state": "NY",
+      "district": 24,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-25": {
+      "pvi": -10,
+      "state": "NY",
+      "district": 25,
+      "label": "D+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "NY-26": {
+      "pvi": -11,
+      "state": "NY",
+      "district": 26,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-01": {
+      "pvi": 1,
+      "state": "NC",
+      "district": 1,
+      "label": "R+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-02": {
+      "pvi": -17,
+      "state": "NC",
+      "district": 2,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-03": {
+      "pvi": 10,
+      "state": "NC",
+      "district": 3,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-04": {
+      "pvi": -23,
+      "state": "NC",
+      "district": 4,
+      "label": "D+23",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-05": {
+      "pvi": 9,
+      "state": "NC",
+      "district": 5,
+      "label": "R+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-06": {
+      "pvi": 9,
+      "state": "NC",
+      "district": 6,
+      "label": "R+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-07": {
+      "pvi": 7,
+      "state": "NC",
+      "district": 7,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-08": {
+      "pvi": 10,
+      "state": "NC",
+      "district": 8,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-09": {
+      "pvi": 8,
+      "state": "NC",
+      "district": 9,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-10": {
+      "pvi": 9,
+      "state": "NC",
+      "district": 10,
+      "label": "R+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-11": {
+      "pvi": 5,
+      "state": "NC",
+      "district": 11,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-12": {
+      "pvi": -24,
+      "state": "NC",
+      "district": 12,
+      "label": "D+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-13": {
+      "pvi": 8,
+      "state": "NC",
+      "district": 13,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "NC-14": {
+      "pvi": 8,
+      "state": "NC",
+      "district": 14,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-01": {
+      "pvi": -3,
+      "state": "OH",
+      "district": 1,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-02": {
+      "pvi": 24,
+      "state": "OH",
+      "district": 2,
+      "label": "R+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-03": {
+      "pvi": -21,
+      "state": "OH",
+      "district": 3,
+      "label": "D+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-04": {
+      "pvi": 18,
+      "state": "OH",
+      "district": 4,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-05": {
+      "pvi": 14,
+      "state": "OH",
+      "district": 5,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-06": {
+      "pvi": 16,
+      "state": "OH",
+      "district": 6,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-07": {
+      "pvi": 5,
+      "state": "OH",
+      "district": 7,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-08": {
+      "pvi": 12,
+      "state": "OH",
+      "district": 8,
+      "label": "R+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-09": {
+      "pvi": 3,
+      "state": "OH",
+      "district": 9,
+      "label": "R+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-10": {
+      "pvi": 3,
+      "state": "OH",
+      "district": 10,
+      "label": "R+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-11": {
+      "pvi": -28,
+      "state": "OH",
+      "district": 11,
+      "label": "D+28",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-12": {
+      "pvi": 16,
+      "state": "OH",
+      "district": 12,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-13": {
+      "pvi": 2,
+      "state": "OH",
+      "district": 13,
+      "label": "R+2"
+    },
+    "OH-14": {
+      "pvi": 9,
+      "state": "OH",
+      "district": 14,
+      "label": "R+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "OH-15": {
+      "pvi": 4,
+      "state": "OH",
+      "district": 15,
+      "label": "R+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "OK-01": {
+      "pvi": 11,
+      "state": "OK",
+      "district": 1,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "OK-02": {
+      "pvi": 28,
+      "state": "OK",
+      "district": 2,
+      "label": "R+28",
+      "source": "cook-wikipedia-2024"
+    },
+    "OK-03": {
+      "pvi": 23,
+      "state": "OK",
+      "district": 3,
+      "label": "R+23",
+      "source": "cook-wikipedia-2024"
+    },
+    "OK-04": {
+      "pvi": 17,
+      "state": "OK",
+      "district": 4,
+      "label": "R+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "OK-05": {
+      "pvi": 9,
+      "state": "OK",
+      "district": 5,
+      "label": "R+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "OR-01": {
+      "pvi": -20,
+      "state": "OR",
+      "district": 1,
+      "label": "D+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "OR-02": {
+      "pvi": 14,
+      "state": "OR",
+      "district": 2,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "OR-03": {
+      "pvi": -24,
+      "state": "OR",
+      "district": 3,
+      "label": "D+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "OR-04": {
+      "pvi": -6,
+      "state": "OR",
+      "district": 4,
+      "label": "D+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "OR-05": {
+      "pvi": -4,
+      "state": "OR",
+      "district": 5,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "OR-06": {
+      "pvi": -6,
+      "state": "OR",
+      "district": 6,
+      "label": "D+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-01": {
+      "pvi": -1,
+      "state": "PA",
+      "district": 1,
+      "label": "D+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-02": {
+      "pvi": -19,
+      "state": "PA",
+      "district": 2,
+      "label": "D+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-03": {
+      "pvi": -40,
+      "state": "PA",
+      "district": 3,
+      "label": "D+40",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-04": {
+      "pvi": -8,
+      "state": "PA",
+      "district": 4,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-05": {
+      "pvi": -15,
+      "state": "PA",
+      "district": 5,
+      "label": "D+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-06": {
+      "pvi": -6,
+      "state": "PA",
+      "district": 6,
+      "label": "D+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-07": {
+      "pvi": 1,
+      "state": "PA",
+      "district": 7,
+      "label": "R+1",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-08": {
+      "pvi": 4,
+      "state": "PA",
+      "district": 8,
+      "label": "R+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-09": {
+      "pvi": 19,
+      "state": "PA",
+      "district": 9,
+      "label": "R+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-10": {
+      "pvi": 3,
+      "state": "PA",
+      "district": 10,
+      "label": "R+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-11": {
+      "pvi": 11,
+      "state": "PA",
+      "district": 11,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-12": {
+      "pvi": -10,
+      "state": "PA",
+      "district": 12,
+      "label": "D+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-13": {
+      "pvi": 23,
+      "state": "PA",
+      "district": 13,
+      "label": "R+23",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-14": {
+      "pvi": 17,
+      "state": "PA",
+      "district": 14,
+      "label": "R+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-15": {
+      "pvi": 19,
+      "state": "PA",
+      "district": 15,
+      "label": "R+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-16": {
+      "pvi": 11,
+      "state": "PA",
+      "district": 16,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "PA-17": {
+      "pvi": -3,
+      "state": "PA",
+      "district": 17,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "SC-01": {
+      "pvi": 6,
+      "state": "SC",
+      "district": 1,
+      "label": "R+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "SC-02": {
+      "pvi": 7,
+      "state": "SC",
+      "district": 2,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "SC-03": {
+      "pvi": 21,
+      "state": "SC",
+      "district": 3,
+      "label": "R+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "SC-04": {
+      "pvi": 11,
+      "state": "SC",
+      "district": 4,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "SC-05": {
+      "pvi": 11,
+      "state": "SC",
+      "district": 5,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "SC-06": {
+      "pvi": -13,
+      "state": "SC",
+      "district": 6,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "SC-07": {
+      "pvi": 12,
+      "state": "SC",
+      "district": 7,
+      "label": "R+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-01": {
+      "pvi": 29,
+      "state": "TN",
+      "district": 1,
+      "label": "R+29",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-02": {
+      "pvi": 17,
+      "state": "TN",
+      "district": 2,
+      "label": "R+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-03": {
+      "pvi": 18,
+      "state": "TN",
+      "district": 3,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-04": {
+      "pvi": 21,
+      "state": "TN",
+      "district": 4,
+      "label": "R+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-05": {
+      "pvi": 8,
+      "state": "TN",
+      "district": 5,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-06": {
+      "pvi": 17,
+      "state": "TN",
+      "district": 6,
+      "label": "R+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-07": {
+      "pvi": 10,
+      "state": "TN",
+      "district": 7,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-08": {
+      "pvi": 21,
+      "state": "TN",
+      "district": 8,
+      "label": "R+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "TN-09": {
+      "pvi": -23,
+      "state": "TN",
+      "district": 9,
+      "label": "D+23",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-01": {
+      "pvi": 25,
+      "state": "TX",
+      "district": 1,
+      "label": "R+25",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-02": {
+      "pvi": 12,
+      "state": "TX",
+      "district": 2,
+      "label": "R+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-03": {
+      "pvi": 10,
+      "state": "TX",
+      "district": 3,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-04": {
+      "pvi": 16,
+      "state": "TX",
+      "district": 4,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-05": {
+      "pvi": 13,
+      "state": "TX",
+      "district": 5,
+      "label": "R+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-06": {
+      "pvi": 14,
+      "state": "TX",
+      "district": 6,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-07": {
+      "pvi": -12,
+      "state": "TX",
+      "district": 7,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-08": {
+      "pvi": 16,
+      "state": "TX",
+      "district": 8,
+      "label": "R+16",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-09": {
+      "pvi": -24,
+      "state": "TX",
+      "district": 9,
+      "label": "D+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-10": {
+      "pvi": 12,
+      "state": "TX",
+      "district": 10,
+      "label": "R+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-11": {
+      "pvi": 22,
+      "state": "TX",
+      "district": 11,
+      "label": "R+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-12": {
+      "pvi": 11,
+      "state": "TX",
+      "district": 12,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-13": {
+      "pvi": 24,
+      "state": "TX",
+      "district": 13,
+      "label": "R+24",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-14": {
+      "pvi": 17,
+      "state": "TX",
+      "district": 14,
+      "label": "R+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-15": {
+      "pvi": 7,
+      "state": "TX",
+      "district": 15,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-16": {
+      "pvi": -11,
+      "state": "TX",
+      "district": 16,
+      "label": "D+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-17": {
+      "pvi": 14,
+      "state": "TX",
+      "district": 17,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-18": {
+      "pvi": -21,
+      "state": "TX",
+      "district": 18,
+      "label": "D+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-19": {
+      "pvi": 25,
+      "state": "TX",
+      "district": 19,
+      "label": "R+25",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-20": {
+      "pvi": -12,
+      "state": "TX",
+      "district": 20,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-21": {
+      "pvi": 11,
+      "state": "TX",
+      "district": 21,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-22": {
+      "pvi": 9,
+      "state": "TX",
+      "district": 22,
+      "label": "R+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-23": {
+      "pvi": 7,
+      "state": "TX",
+      "district": 23,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-24": {
+      "pvi": 7,
+      "state": "TX",
+      "district": 24,
+      "label": "R+7",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-25": {
+      "pvi": 18,
+      "state": "TX",
+      "district": 25,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-26": {
+      "pvi": 11,
+      "state": "TX",
+      "district": 26,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-27": {
+      "pvi": 14,
+      "state": "TX",
+      "district": 27,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-28": {
+      "pvi": 2,
+      "state": "TX",
+      "district": 28,
+      "label": "R+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-29": {
+      "pvi": -12,
+      "state": "TX",
+      "district": 29,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-30": {
+      "pvi": -25,
+      "state": "TX",
+      "district": 30,
+      "label": "D+25",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-31": {
+      "pvi": 11,
+      "state": "TX",
+      "district": 31,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-32": {
+      "pvi": -13,
+      "state": "TX",
+      "district": 32,
+      "label": "D+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-33": {
+      "pvi": -19,
+      "state": "TX",
+      "district": 33,
+      "label": "D+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-34": {
+      "pvi": 0,
+      "state": "TX",
+      "district": 34,
+      "label": "EVEN"
+    },
+    "TX-35": {
+      "pvi": -19,
+      "state": "TX",
+      "district": 35,
+      "label": "D+19",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-36": {
+      "pvi": 18,
+      "state": "TX",
+      "district": 36,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-37": {
+      "pvi": -26,
+      "state": "TX",
+      "district": 37,
+      "label": "D+26",
+      "source": "cook-wikipedia-2024"
+    },
+    "TX-38": {
+      "pvi": 10,
+      "state": "TX",
+      "district": 38,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "UT-01": {
+      "pvi": 10,
+      "state": "UT",
+      "district": 1,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "UT-02": {
+      "pvi": 10,
+      "state": "UT",
+      "district": 2,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "UT-03": {
+      "pvi": 10,
+      "state": "UT",
+      "district": 3,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "UT-04": {
+      "pvi": 14,
+      "state": "UT",
+      "district": 4,
+      "label": "R+14",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-01": {
+      "pvi": 3,
+      "state": "VA",
+      "district": 1,
+      "label": "R+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-02": {
+      "pvi": 2,
+      "state": "VA",
+      "district": 2,
+      "label": "R+2"
+    },
+    "VA-03": {
+      "pvi": -18,
+      "state": "VA",
+      "district": 3,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-04": {
+      "pvi": -17,
+      "state": "VA",
+      "district": 4,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-05": {
+      "pvi": 6,
+      "state": "VA",
+      "district": 5,
+      "label": "R+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-06": {
+      "pvi": 12,
+      "state": "VA",
+      "district": 6,
+      "label": "R+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-07": {
+      "pvi": -2,
+      "state": "VA",
+      "district": 7,
+      "label": "D+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-08": {
+      "pvi": -26,
+      "state": "VA",
+      "district": 8,
+      "label": "D+26",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-09": {
+      "pvi": 22,
+      "state": "VA",
+      "district": 9,
+      "label": "R+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-10": {
+      "pvi": -6,
+      "state": "VA",
+      "district": 10,
+      "label": "D+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "VA-11": {
+      "pvi": -18,
+      "state": "VA",
+      "district": 11,
+      "label": "D+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-01": {
+      "pvi": -15,
+      "state": "WA",
+      "district": 1,
+      "label": "D+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-02": {
+      "pvi": -12,
+      "state": "WA",
+      "district": 2,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-03": {
+      "pvi": 2,
+      "state": "WA",
+      "district": 3,
+      "label": "R+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-04": {
+      "pvi": 10,
+      "state": "WA",
+      "district": 4,
+      "label": "R+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-05": {
+      "pvi": 5,
+      "state": "WA",
+      "district": 5,
+      "label": "R+5",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-06": {
+      "pvi": -10,
+      "state": "WA",
+      "district": 6,
+      "label": "D+10",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-07": {
+      "pvi": -39,
+      "state": "WA",
+      "district": 7,
+      "label": "D+39",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-08": {
+      "pvi": -3,
+      "state": "WA",
+      "district": 8,
+      "label": "D+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-09": {
+      "pvi": -22,
+      "state": "WA",
+      "district": 9,
+      "label": "D+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "WA-10": {
+      "pvi": -9,
+      "state": "WA",
+      "district": 10,
+      "label": "D+9",
+      "source": "cook-wikipedia-2024"
+    },
+    "WV-01": {
+      "pvi": 22,
+      "state": "WV",
+      "district": 1,
+      "label": "R+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "WV-02": {
+      "pvi": 20,
+      "state": "WV",
+      "district": 2,
+      "label": "R+20",
+      "source": "cook-wikipedia-2024"
+    },
+    "WI-01": {
+      "pvi": 2,
+      "state": "WI",
+      "district": 1,
+      "label": "R+2",
+      "source": "cook-wikipedia-2024"
+    },
+    "WI-02": {
+      "pvi": -21,
+      "state": "WI",
+      "district": 2,
+      "label": "D+21",
+      "source": "cook-wikipedia-2024"
+    },
+    "WI-03": {
+      "pvi": 3,
+      "state": "WI",
+      "district": 3,
+      "label": "R+3",
+      "source": "cook-wikipedia-2024"
+    },
+    "WI-04": {
+      "pvi": -26,
+      "state": "WI",
+      "district": 4,
+      "label": "D+26",
+      "source": "cook-wikipedia-2024"
+    },
+    "WI-05": {
+      "pvi": 11,
+      "state": "WI",
+      "district": 5,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "WI-06": {
+      "pvi": 8,
+      "state": "WI",
+      "district": 6,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "WI-07": {
+      "pvi": 11,
+      "state": "WI",
+      "district": 7,
+      "label": "R+11",
+      "source": "cook-wikipedia-2024"
+    },
+    "WI-08": {
+      "pvi": 8,
+      "state": "WI",
+      "district": 8,
+      "label": "R+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "AK-01": {
+      "pvi": 6,
+      "state": "AK",
+      "district": 1,
+      "label": "R+6",
+      "source": "cook-wikipedia-2024"
+    },
+    "DE-01": {
+      "pvi": -8,
+      "state": "DE",
+      "district": 1,
+      "label": "D+8",
+      "source": "cook-wikipedia-2024"
+    },
+    "ID-01": {
+      "pvi": 22,
+      "state": "ID",
+      "district": 1,
+      "label": "R+22",
+      "source": "cook-wikipedia-2024"
+    },
+    "ID-02": {
+      "pvi": 13,
+      "state": "ID",
+      "district": 2,
+      "label": "R+13",
+      "source": "cook-wikipedia-2024"
+    },
+    "ND-01": {
+      "pvi": 18,
+      "state": "ND",
+      "district": 1,
+      "label": "R+18",
+      "source": "cook-wikipedia-2024"
+    },
+    "RI-01": {
+      "pvi": -12,
+      "state": "RI",
+      "district": 1,
+      "label": "D+12",
+      "source": "cook-wikipedia-2024"
+    },
+    "RI-02": {
+      "pvi": -4,
+      "state": "RI",
+      "district": 2,
+      "label": "D+4",
+      "source": "cook-wikipedia-2024"
+    },
+    "SD-01": {
+      "pvi": 15,
+      "state": "SD",
+      "district": 1,
+      "label": "R+15",
+      "source": "cook-wikipedia-2024"
+    },
+    "VT-01": {
+      "pvi": -17,
+      "state": "VT",
+      "district": 1,
+      "label": "D+17",
+      "source": "cook-wikipedia-2024"
+    },
+    "WY-01": {
+      "pvi": 23,
+      "state": "WY",
+      "district": 1,
+      "label": "R+23",
+      "source": "cook-wikipedia-2024"
+    },
+    "ND-00": {
+      "pvi": 21,
+      "state": "ND",
+      "district": 0,
+      "label": "R+21"
+    },
+    "SD-00": {
+      "pvi": 17,
+      "state": "SD",
+      "district": 0,
+      "label": "R+17"
+    },
+    "WY-00": {
+      "pvi": 26,
+      "state": "WY",
+      "district": 0,
+      "label": "R+26"
+    },
+    "ID-00": {
+      "pvi": 19,
+      "state": "ID",
+      "district": 0,
+      "label": "R+19"
+    },
+    "VT-00": {
+      "pvi": -17,
+      "state": "VT",
+      "district": 0,
+      "label": "D+17"
+    },
+    "DE-00": {
+      "pvi": -8,
+      "state": "DE",
+      "district": 0,
+      "label": "D+8"
+    }
+  }
+}

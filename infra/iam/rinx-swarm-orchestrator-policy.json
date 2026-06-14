@@ -1,0 +1,70 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "EcsTargetingApiOps",
+      "Effect": "Allow",
+      "Action": [
+        "ecs:DescribeServices",
+        "ecs:DescribeTasks",
+        "ecs:ListTasks",
+        "ecs:UpdateService"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "ecs:cluster": "arn:aws:ecs:us-east-1:100002491542:cluster/rinx-staging-cluster"
+        }
+      }
+    },
+    {
+      "Sid": "EcrPull",
+      "Effect": "Allow",
+      "Action": ["ecr:GetAuthorizationToken", "ecr:BatchGetImage", "ecr:GetDownloadUrlForLayer"],
+      "Resource": "*"
+    },
+    {
+      "Sid": "RdsDataStaffOps",
+      "Effect": "Allow",
+      "Action": [
+        "rds-data:ExecuteStatement",
+        "rds-data:BatchExecuteStatement",
+        "rds-data:BeginTransaction",
+        "rds-data:CommitTransaction",
+        "rds-data:RollbackTransaction"
+      ],
+      "Resource": "arn:aws:rds:us-east-1:100002491542:cluster:rinx-voter-data-1"
+    },
+    {
+      "Sid": "SecretsCogAndStaff",
+      "Effect": "Allow",
+      "Action": ["secretsmanager:GetSecretValue"],
+      "Resource": [
+        "arn:aws:secretsmanager:us-east-1:100002491542:secret:rinx/staff-api-key-*",
+        "arn:aws:secretsmanager:us-east-1:100002491542:secret:rinx/cog-registry-*",
+        "arn:aws:secretsmanager:us-east-1:100002491542:secret:grok-rinx-cloudflare-admin-api-*"
+      ]
+    },
+    {
+      "Sid": "S3OpsCog",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:PutObject", "s3:ListBucket"],
+      "Resource": [
+        "arn:aws:s3:::rinx-s3-nc-vote-data-bucket-1",
+        "arn:aws:s3:::rinx-s3-nc-vote-data-bucket-1/ops/*"
+      ]
+    },
+    {
+      "Sid": "CodeBuildApiDeploy",
+      "Effect": "Allow",
+      "Action": ["codebuild:StartBuild", "codebuild:BatchGetBuilds"],
+      "Resource": "arn:aws:codebuild:us-east-1:100002491542:project/*"
+    },
+    {
+      "Sid": "DenyIamAndRoot",
+      "Effect": "Deny",
+      "Action": ["iam:*", "organizations:*", "account:*"],
+      "Resource": "*"
+    }
+  ]
+}

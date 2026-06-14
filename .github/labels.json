@@ -1,0 +1,35 @@
+[
+  { "name": "type:bug", "color": "d73a4a", "description": "Something broken in production or tests" },
+  { "name": "type:regression", "color": "b60205", "description": "Worked before; broke after a deploy or change" },
+  { "name": "type:enhancement", "color": "a2eeef", "description": "New capability or improvement" },
+  { "name": "type:task", "color": "0075ca", "description": "Engineering task (may map to LATEST-STATUS step)" },
+  { "name": "type:ops", "color": "f9d0c4", "description": "Deploy, infra, AWS, Cloudflare, Aurora" },
+
+  { "name": "priority:P0", "color": "b60205", "description": "Blocks principal / donors / live ARM — fix now" },
+  { "name": "priority:P1", "color": "e99695", "description": "Important; schedule this sprint" },
+  { "name": "priority:P2", "color": "fef2c0", "description": "Backlog / polish" },
+
+  { "name": "surface:www", "color": "1d76db", "description": "www.rinx.win — donor / operator console" },
+  { "name": "surface:api", "color": "5319e7", "description": "api.rinx.win — targeting API" },
+  { "name": "surface:ops", "color": "006b75", "description": "ops.rinx.win — Segment Studio" },
+  { "name": "surface:infra", "color": "666666", "description": "AWS, CF, ECS, Aurora, Terraform" },
+
+  { "name": "area:mobile", "color": "fbca04", "description": "Mobile Safari / iPhone / touch / responsive" },
+  { "name": "area:patron", "color": "d4c5f9", "description": "Supporter session, verification, paywall" },
+  { "name": "area:arm", "color": "c5def5", "description": "ARM STRIKE, cluster/run, segments, FINISH" },
+  { "name": "area:map", "color": "bfdadc", "description": "Battle map, overlays, geo" },
+  { "name": "area:agency", "color": "c2e0c6", "description": "1A loop — FIND·FIX·FINISH·STACK" },
+
+  { "name": "queue:task-13", "color": "ededed", "description": "Task 13 — metrics + failure loop" },
+  { "name": "queue:pr-12.5", "color": "ededed", "description": "Ops patron grants panel" },
+  { "name": "queue:pr-17", "color": "ededed", "description": "Donor / site-action ingest" },
+  { "name": "queue:pr-16.5", "color": "ededed", "description": "Crowd overlay merge" },
+
+  { "name": "source:sentry", "color": "362d59", "description": "Triaged from Sentry" },
+  { "name": "source:e2e", "color": "362d59", "description": "From Playwright / CI test failure" },
+  { "name": "source:manual", "color": "ffffff", "description": "Filed by hand" },
+
+  { "name": "status:triage", "color": "f9826c", "description": "Needs classification" },
+  { "name": "status:ready", "color": "0e8a16", "description": "Spec clear; ready to implement" },
+  { "name": "status:blocked", "color": "000000", "description": "Waiting on dependency or decision" }
+]

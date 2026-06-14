@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "gates": [
+    {
+      "id": "fec_treasurer_sign",
+      "label": "FEC treasurer signature",
+      "requiredCapabilities": ["fec_treasurer", "fec_counsel"],
+      "swarmDelegable": false,
+      "blocksMachinePlane": false
+    },
+    {
+      "id": "anedot_owner",
+      "label": "Anedot account owner",
+      "requiredCapabilities": ["anedot_owner", "payments"],
+      "swarmDelegable": false,
+      "blocksMachinePlane": false
+    },
+    {
+      "id": "aws_root",
+      "label": "AWS root / account transfer",
+      "requiredCapabilities": ["aws_root", "aws_billing"],
+      "swarmDelegable": false,
+      "blocksMachinePlane": false
+    },
+    {
+      "id": "cf_account_owner",
+      "label": "Cloudflare account owner",
+      "requiredCapabilities": ["cf_owner"],
+      "swarmDelegable": false,
+      "blocksMachinePlane": false
+    },
+    {
+      "id": "banking_pac",
+      "label": "PAC depository / wire",
+      "requiredCapabilities": ["banking_pac"],
+      "swarmDelegable": false,
+      "blocksMachinePlane": false
+    },
+    {
+      "id": "legal_le",
+      "label": "Law enforcement liaison",
+      "requiredCapabilities": ["legal_le", "legal_counsel"],
+      "swarmDelegable": false,
+      "blocksMachinePlane": false
+    },
+    {
+      "id": "staff_key_rotate",
+      "label": "Staff key rotation beyond break-glass TTL",
+      "requiredCapabilities": ["staff_ops", "infra_ops"],
+      "swarmDelegable": true,
+      "blocksMachinePlane": false
+    }
+  ]
+}

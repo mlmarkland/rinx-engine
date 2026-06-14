@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "description": "Live PVI overrides pushed via /api/pvi/overrides. Merged on top of data/cd-pvi.json at runtime.",
+    "updated": null
+  },
+  "overrides": {}
+}

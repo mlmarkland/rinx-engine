@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rinx.win/schemas/voter-features.json",
+  "title": "RINX Voter Feature Store (aggregated segments)",
+  "type": "object",
+  "required": ["meta", "segments"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["updated", "source", "granularity"],
+      "properties": {
+        "updated": { "type": "string" },
+        "source": { "type": "string" },
+        "granularity": { "enum": ["precinct-aggregate", "synthetic-segment"] }
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "segmentId",
+          "cdId",
+          "voterCount",
+          "primaryPropensity",
+          "generalTurnout",
+          "borderScore",
+          "spendingScore",
+          "cultureScore",
+          "establishmentLean"
+        ],
+        "properties": {
+          "segmentId": { "type": "string" },
+          "cdId": { "type": "string", "pattern": "^[A-Z]{2}-\\d{2}$" },
+          "voterCount": { "type": "integer", "minimum": 1 },
+          "primaryPropensity": { "type": "number", "minimum": 0, "maximum": 1 },
+          "generalTurnout": { "type": "number", "minimum": 0, "maximum": 1 },
+          "borderScore": { "type": "number", "minimum": 0, "maximum": 1 },
+          "spendingScore": { "type": "number", "minimum": 0, "maximum": 1 },
+          "cultureScore": { "type": "number", "minimum": 0, "maximum": 1 },
+          "establishmentLean": { "type": "number", "minimum": 0, "maximum": 1 },
+          "gopPrimaryLoyalty": { "type": "number", "minimum": 0, "maximum": 1 },
+          "trumpGeneralLoyalty": { "type": "number", "minimum": 0, "maximum": 1 },
+          "gopGeneralLoyalty": { "type": "number", "minimum": 0, "maximum": 1 },
+          "crossPrimaryPenalty": { "type": "number", "minimum": 0, "maximum": 1 },
+          "gopLoyaltyComposite": { "type": "number", "minimum": 0, "maximum": 1 },
+          "primaryPropensityRaw": { "type": "number", "minimum": 0, "maximum": 1 },
+          "generalUpliftRep": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    }
+  }
+}

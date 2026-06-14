@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RINX PAC | Eradicate RINOs. Elect Winners.</title>
+  
+  <meta name="description" content="RINX PAC is an independent federal Super PAC built to primary fake Republicans and elect fighters who win on immigration, spending, and culture.">
+  
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="canonical" href="https://www.rinx.win/">
+  <link rel="alternate" type="text/plain" href="https://www.rinx.win/llms.txt" title="LLM knowledge file">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="RINX PAC | Eradicate RINOs. Elect Winners.">
+  <meta property="og:description" content="Independent Super PAC fighting to primary weak Republicans and elect strong conservatives.">
+  <meta property="og:image" content="https://www.rinx.win/og-image.jpg">
+  <meta property="og:url" content="https://www.rinx.win/">
+  <meta property="og:type" content="website">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RINX PAC | Eradicate RINOs. Elect Winners.">
+  <meta name="twitter:image" content="https://www.rinx.win/og-image.jpg">
+  <meta name="theme-color" content="#c8102e">
+  <meta name="color-scheme" content="dark light">
+  <meta name="rinx-targeting-api" content="/api">
+  <script>
+    (function () {
+      try {
+        var v = '20260614-1a-17';
+        var key = 'rinxHtmlVersion';
+        if (localStorage.getItem(key) === v) return;
+        localStorage.setItem(key, v);
+        localStorage.removeItem('rinxSwAssetVersion');
+        localStorage.removeItem('rinxLastTargetingRun');
+        localStorage.removeItem('rinxLastTargetingJob');
+      } catch (_) {}
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function (regs) {
+          regs.forEach(function (r) { r.unregister(); });
+        }).catch(function () {});
+      }
+      if (typeof caches !== 'undefined') {
+        caches.keys().then(function (keys) {
+          keys.forEach(function (k) { caches.delete(k); });
+        }).catch(function () {});
+      }
+    })();
+  </script>
+
+  <link rel="preload" as="image" href="/videos/hero-poster.webp" type="image/webp">
+  <link rel="stylesheet" href="/css/app.css?v=20260612-filter-mobile">
+  <link rel="stylesheet" href="/css/agency-loop.css?v=20260614-1a-17">
+  <link rel="stylesheet" href="/css/agency-legacy.css?v=20260614-1a-17">
+</head>
+<body class="bg-base text-primary font-sans" data-theme="dark-warm">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- NAV -->
+  <nav class="border-b border-default bg-base sticky top-0 z-50" aria-label="Primary">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="text-2xl font-bold tracking-tighter">RINX PAC</div>
+      
+      <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#most-wanted" class="nav-link agency-operator-only">Most Wanted</a>
+        <a href="#battle-map" class="nav-link agency-operator-only">FIX MAP</a>
+        <a href="#impact-simulator" class="nav-link">Impact</a>
+        <a href="#targeting-engine" class="nav-link agency-operator-only" data-nav-segments>Strike Segments</a>
+        <a href="/endorsements" class="nav-link">Endorsements</a>
+      </div>
+
+      <div class="flex items-center gap-x-3">
+        <button type="button" id="supporter-settings-open" class="hidden md:inline-flex btn-outline text-xs px-3 py-1.5 rounded-lg" aria-expanded="false" aria-controls="supporter-settings">Settings</button>
+        <button id="theme-toggle" onclick="cycleTheme()" aria-label="Cycle color theme" class="btn-icon text-lg">🌙</button>
+        <button onclick="sharePage()" aria-label="Share this page" class="hidden md:block btn-icon text-sm px-4">Share</button>
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden btn-icon" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-default bg-base">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex flex-col gap-y-3 text-sm font-medium">
+        <a href="#hero" class="py-1 nav-link">Home</a>
+        <a href="#most-wanted" class="py-1 nav-link agency-operator-only">Most Wanted</a>
+        <a href="#battle-map" class="py-1 nav-link agency-operator-only">FIX MAP</a>
+        <a href="#impact-simulator" class="py-1 nav-link">Impact</a>
+        <a href="#targeting-engine" class="py-1 nav-link agency-operator-only" data-nav-segments>Strike Segments</a>
+        <a href="/endorsements" class="py-1 nav-link">Endorsements</a>
+        <a href="https://secure.anedot.com/rinx/donate-1" target="_blank" rel="noopener noreferrer" class="py-1 nav-link">Donate</a>
+      </div>
+    </div>
+  </nav>
+
+  <div id="donate-rail" class="donate-rail border-b border-default bg-surface/80 text-center py-2 text-sm flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+    <a href="https://secure.anedot.com/rinx/donate-1" target="_blank" rel="noopener noreferrer" class="font-bold text-primary-brand">DONATE</a>
+    <span class="text-muted hidden sm:inline">·</span>
+    <span id="supporter-patron-chip" class="supporter-chip"></span>
+    <span class="text-muted hidden sm:inline">·</span>
+    <span id="supporter-mode-chip" class="supporter-chip"></span>
+    <span class="text-muted hidden md:inline">·</span>
+    <span class="text-secondary hidden md:inline">100% independent expenditure</span>
+    <button type="button" id="supporter-settings-open-mobile" class="md:hidden btn-outline text-xs px-2 py-1 rounded-lg ml-1" aria-expanded="false" aria-controls="supporter-settings">Settings</button>
+  </div>
+
+  <main id="main-content">
+  <!-- HERO -->
+<section id="hero" class="relative max-w-5xl mx-auto px-6 pt-20 pb-24 text-center border-b border-default overflow-hidden">
+  <!-- Background Video (performance-optimized) -->
+  <video id="hero-bg-video"
+         class="hero-bg-video absolute inset-0 w-full h-full object-cover z-0"
+         autoplay
+         loop
+         muted
+         playsinline
+         preload="none"
+         poster="/videos/hero-poster.webp"
+         data-src-mobile="/videos/hero-mobile.mp4"
+         data-src-desktop="/videos/hero-desktop.mp4"
+         aria-hidden="true">
+  </video>
+
+  <div class="relative z-10 max-w-3xl mx-auto">
+    <h1 class="text-6xl md:text-7xl font-black tracking-tighter leading-none">
+      ERADICATE RINOS.<br>
+      <span class="text-primary-brand">ELECT WINNERS.</span>
+    </h1>
+    <div id="hero-agency" class="hero-variant relative z-10 mt-6" data-hero-variant="agency">
+      <p class="text-sm font-bold tracking-widest text-primary-brand mb-2">FIND · FIX · FINISH</p>
+      <p class="text-lg text-secondary">Permission to Aim. Personal independent expenditure.</p>
+    </div>
+    <div id="hero-legit" class="hero-variant hidden relative z-10 mt-6" data-hero-variant="legit">
+      <p class="text-lg text-secondary">FEC C00950824 · Live voter-data engine · Independent expenditure only</p>
+      <p class="mt-3 text-xs text-muted"><a href="/methodology.html" class="nav-link">Methodology</a> · <a href="/endorsements" class="nav-link">Endorsements</a></p>
+    </div>
+    <div id="hero-cta-row" class="relative z-10 mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <a id="hero-donate-btn" href="https://secure.anedot.com/rinx/donate-1?amount=47&amp;recurring=true&amp;frequency=monthly" target="_blank" rel="noopener noreferrer"
+         class="inline-block btn-primary px-9 py-4 rounded-xl text-lg font-bold w-full sm:w-auto text-center">SUPPORT OUR VICTORY</a>
+      <a id="hero-find-btn" href="#most-wanted"
+         class="inline-block btn-secondary px-9 py-4 rounded-xl text-lg font-bold w-full sm:w-auto text-center">NAME YOUR TARGET</a>
+    </div>
+  </div>
+</section>
+
+  <!-- MINI DONATION FORM -->
+  <section class="max-w-5xl mx-auto px-6 py-8 border-b border-default">
+    <div class="max-w-3xl mx-auto">
+      <div class="bg-surface border-accent rounded-2xl p-6">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <div class="font-bold text-lg">ERADICATE RINOS NOW</div>
+            <div class="text-sm text-secondary">Every donation takes down RINO.</div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="selectQuickAmount(47)" class="quick-amount-btn active px-4 py-2 text-sm border border-accent rounded-xl font-semibold" data-amount="47" aria-pressed="true" aria-label="Donate $47">$47</button>
+            <button type="button" onclick="selectQuickAmount(100)" class="quick-amount-btn px-4 py-2 text-sm border border-default rounded-xl font-semibold" data-amount="100" aria-pressed="false" aria-label="Donate $100">$100</button>
+            <button type="button" onclick="selectQuickAmount(250)" class="quick-amount-btn px-4 py-2 text-sm border border-default rounded-xl font-semibold" data-amount="250" aria-pressed="false" aria-label="Donate $250">$250</button>
+            <button type="button" onclick="selectQuickAmount(500)" class="quick-amount-btn px-4 py-2 text-sm border border-default rounded-xl font-semibold" data-amount="500" aria-pressed="false" aria-label="Donate $500">$500</button>
+          </div>
+        </div>
+        <div class="mt-4 flex flex-col sm:flex-row gap-3">
+          <label class="flex items-center gap-2 text-sm"><input type="checkbox" id="mini-monthly" class="accent-[#c8102e]"> Make this monthly</label>
+          <button type="button" id="mini-donate-btn" onclick="quickDonate()" class="flex-1 sm:flex-none btn-primary px-8 py-3 rounded-xl font-bold text-lg">STRIKE</button>
+        </div>
+        <p class="text-[10px] text-muted mt-2 text-center">Opens secure Anedot • Auto-updates donor status</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="border-t border-accent opacity-30 max-w-6xl mx-auto"></div>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-5xl mx-auto px-6 py-20">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-6xl md:text-7xl font-black tracking-tighter leading-none mb-6"><span class="text-primary-brand">WE DON’T ASK PERMISSION.</span></h2>
+      <p class="mt-6 text-xl text-secondary max-w-2xl mx-auto">RINX PAC exists to eradicate weak Republicans from office through primaries and replace them with unstoppable winners. No talking. No compromises. Full speed.</p>
+    </div>
+  </section>
+
+  <div class="border-t border-accent opacity-30 max-w-6xl mx-auto"></div>
+
+  <!-- MOST WANTED / TOP 25 TARGETS -->
+  <section id="most-wanted" class="agency-operator-only max-w-5xl mx-auto px-6 py-20">
+    <div id="strike-list-summary" class="hidden max-w-4xl mx-auto mb-6 bg-surface border-accent rounded-2xl px-6 py-3 flex items-center justify-between">
+      <div class="text-sm"><span class="font-semibold">Your Strike List:</span> <span id="strike-list-count">0</span> targets</div>
+      <div class="flex gap-3 flex-wrap">
+        <button onclick="viewStrikeList()" class="btn-outline text-sm px-4 py-1.5 rounded-lg">View / Edit</button>
+        <button onclick="shareStrikeList()" class="btn-primary text-sm px-4 py-1.5 rounded-lg">Copy Link</button>
+        <button onclick="shareStrikeListTweet()" class="btn-outline text-sm px-4 py-1.5 rounded-lg">Share on X</button>
+        <button onclick="exportStrikeListFiltered()" class="btn-primary text-sm px-4 py-1.5 rounded-lg">Export CSV</button>
+        <button onclick="exportStrikeListPrint()" class="btn-outline text-sm px-4 py-1.5 rounded-lg">Print / PDF</button>
+        <button type="button" id="reset-strike-btn" class="btn-outline text-sm px-4 py-1.5 rounded-lg">Reset Strike List</button>
+      </div>
+    </div>
+
+    <div class="text-center mb-10">
+      <h2 id="most-wanted-heading" class="text-6xl md:text-7xl font-black tracking-tighter leading-none mb-6"><span class="text-primary-brand">MOST WANTED RINOS</span></h2>
+      <p class="text-secondary mt-3">Operator strike-list votes increase the public “Seats at Risk” counter.</p>
+    </div>
+
+    <div class="max-w-4xl mx-auto mb-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex items-center gap-2 md:w-auto md:ml-auto">
+        <div class="md:w-48">
+          <label for="sort-select" class="sr-only">Sort candidates by</label>
+          <select id="sort-select" onchange="renderList()" class="w-full bg-surface border-default text-primary rounded-xl px-4 py-3 text-sm">
+            <option value="upset">Upset Score</option>
+            <option value="votes">Votes</option>
+            <option value="state">State</option>
+            <option value="voteScore">Vote Score</option>
+            <option value="primaryDate">Closest Primary</option>
+          </select>
+        </div>
+        <button type="button" id="filter-open-btn" onclick="showFilterModal()" aria-haspopup="dialog" aria-controls="filter-modal" aria-expanded="false" class="px-4 py-3 bg-surface border-default rounded-xl text-sm font-medium flex items-center gap-2">
+          Filter <span id="active-filter-count" class="hidden text-xs px-2 py-0.5 bg-primary rounded-full">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="active-filter-chips" class="max-w-4xl mx-auto mb-4 flex flex-wrap gap-2"></div>
+    <div id="most-wanted-enhanced" class="max-w-6xl mx-auto"></div>
+  </section>
+
+  <div class="border-t border-accent opacity-30 max-w-6xl mx-auto"></div>
+
+  <!-- BATTLE MAP + SEAT RISK SECTION -->
+  <section id="battle-map" class="max-w-5xl mx-auto px-6 py-16 border-b border-default">
+    <div class="text-center mb-10">
+      <h2 class="text-6xl md:text-7xl font-black tracking-tighter leading-none mb-6">
+        <span id="map-section-title" class="text-primary-brand">FIX MAP</span>
+      </h2>
+      <p id="map-section-sub" class="text-secondary text-sm">Permission to Fire — your strike-list districts only.</p>
+      <p id="agency-stack-banner" class="agency-stack-banner hidden mt-4 text-xs font-bold tracking-widest text-primary-brand uppercase" aria-live="polite"></p>
+    </div>
+
+    <div class="max-w-4xl mx-auto mb-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2 text-xs">
+        <span id="map-live-status" class="map-live-status text-muted">Battle map loads when you scroll here</span>
+        <div class="flex flex-wrap gap-2 items-center">
+          <div class="agency-map-mode-toggle agency-operator-only inline-flex rounded-lg border border-default overflow-hidden" role="group" aria-label="Map mode">
+            <button type="button" id="map-mode-fix" class="map-mode-btn" aria-pressed="true">FIX MAP</button>
+            <button type="button" id="map-mode-effect" class="map-mode-btn" aria-pressed="false">EFFECT MAP</button>
+          </div>
+          <button type="button" id="map-competitive-btn" class="map-tool-btn" aria-pressed="false" aria-label="Show toss-up districts only" title="Dim safe seats; highlight toss-ups">Toss-ups only</button>
+          <button type="button" id="map-forecast-btn" class="map-tool-btn" aria-pressed="false" aria-label="Toggle forecast overlay" title="270toWin-style forecast overlay">Forecast</button>
+          <button type="button" id="map-segments-btn" class="map-tool-btn" aria-pressed="false" aria-label="Show outreach segments from last arm run" title="Show outreach segments from last arm run">Segments</button>
+          <button type="button" onclick="shareBattleState()" class="map-tool-btn" aria-label="Copy battle map and simulator state link" title="Copy battle cards + simulator URL">Share state</button>
+          <button type="button" id="map-sync-btn" class="map-tool-btn" aria-label="Refresh map data" title="Pull latest PVI overrides and targeting">↻ Refresh</button>
+        </div>
+      </div>
+      <div id="cd-map" class="cd-map-container" role="img" aria-label="Interactive US congressional district map colored by Cook PVI"></div>
+      <div id="map-aria-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+      <div class="cd-map-legend mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-secondary">
+        <span class="flex items-center gap-2"><span class="map-legend-dot" style="background:#9f0f24"></span> R+15+</span>
+        <span class="flex items-center gap-2"><span class="map-legend-dot" style="background:#c8102e"></span> R+5–14</span>
+        <span class="flex items-center gap-2"><span class="map-legend-dot" style="background:#d9586d"></span> R toss-up</span>
+        <span class="flex items-center gap-2"><span class="map-legend-dot" style="background:#4d71ab"></span> D toss-up</span>
+        <span class="flex items-center gap-2"><span class="map-legend-dot" style="background:#003487"></span> D+5+</span>
+        <span class="flex items-center gap-2"><span class="map-legend-dot map-legend-risk"></span> Seat at risk (<span id="map-risk-count">0</span>)</span>
+        <span class="flex items-center gap-2"><span class="map-legend-dot map-legend-secured"></span> Secured (<span id="map-secured-count">0</span>)</span>
+        <span class="flex items-center gap-2"><span class="map-legend-dot map-legend-target"></span> Strike List (<span id="map-target-count">0</span>)</span>
+        <span id="map-segments-legend" class="hidden flex items-center gap-2 flex-wrap justify-center"><span class="map-legend-dot map-legend-segment-incumbent"></span> Incumbent segments <span class="map-legend-dot map-legend-segment-challenger"></span> Challenger segments (<span id="map-segment-district-count">0</span> CDs) <span class="map-hit-legend inline-flex gap-1 ml-1"><span class="hit-badge hit-hot">HOT</span><span class="hit-badge hit-warm">WARM</span><span class="hit-badge hit-cold">COLD</span></span></span>
+        <span class="flex items-center gap-2"><span class="map-legend-dot" style="background:#6b7280"></span> Toss-up ±5 (<span id="map-tossup-count">—</span>)</span>
+      </div>
+      <p class="text-center text-[10px] text-muted mt-2">
+        CD118 boundaries (TIGER) · Cook PVI (live) ·
+        <a href="https://www.270towin.com/2026-house-election/consensus-2026-house-forecast" target="_blank" rel="noopener noreferrer" class="nav-link">Compare 270toWin forecast</a>
+      </p>
+      <p class="text-center text-[10px] text-muted">R seats: <span id="map-r-seats">—</span> · D seats: <span id="map-d-seats">—</span></p>
+    </div>
+
+    <p class="text-center text-sm text-secondary max-w-lg mx-auto mb-8">
+      <strong class="text-primary">Seat Risk</strong> = House seats that could flip to Democrats 
+      if these RINOs remain in office due to weak records on immigration, spending, and borders.
+    </p>
+
+    <!-- COUNTERS: battle seat risk vs strike primary targets -->
+    <div class="max-w-4xl mx-auto mb-6 flex flex-wrap justify-center gap-4">
+      <div class="inline-flex items-center bg-surface border-accent rounded-2xl px-8 py-4 shadow-lg">
+        <span class="text-sm text-secondary">Battle Seats at Risk:</span>
+        <span id="battle-seat-risk-count" class="text-4xl font-black text-primary-brand ml-3 tabular-nums">0</span>
+        <span id="seat-increment" class="text-sm text-green-400 ml-2 min-w-[2ch] transition-all"></span>
+      </div>
+      <div class="inline-flex items-center bg-surface border-default rounded-2xl px-8 py-4 shadow-lg">
+        <span class="text-sm text-secondary">Primary Targets:</span>
+        <span id="primary-targets-count" class="text-4xl font-black text-primary-brand ml-3 tabular-nums">0</span>
+        <span class="text-xs text-muted ml-2">strike list</span>
+      </div>
+      <span id="seat-risk" class="hidden" aria-hidden="true">0</span>
+    </div>
+
+    <p class="text-center text-xs text-muted mb-4">Click any card below to add its seats to the total risk count</p>
+
+    <!-- RINO CARDS -->
+    <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4 text-sm" id="battle-rinos">
+      <!-- Populated by JS -->
+    </div>
+
+    <div class="max-w-4xl mx-auto mt-6 text-center">
+      <button type="button" id="reset-btn" class="text-sm text-secondary hover:text-primary underline transition-colors">Reset Battle Cards</button>
+    </div>
+  </section>
+
+  <div class="border-t border-accent opacity-30 max-w-6xl mx-auto"></div>
+
+  <!-- DONATE SECTION -->
+  <section id="donate" class="max-w-5xl mx-auto px-6 py-20">
+    <div class="text-center mb-10"><h2 class="text-6xl md:text-7xl font-black tracking-tighter leading-none mb-6"><span class="text-primary-brand">YOUR MONEY IS NECESSARY.</span> <span class="text-[#00AEF3]">THEIR MODERATION IS REJECTED.</span></h2></div>
+    <div class="max-w-3xl mx-auto mb-6 text-center">
+      <div class="inline-flex items-center gap-2 bg-surface border-accent text-sm px-4 py-2 rounded-full">
+        <span class="text-primary-brand">🔒</span> <span class="font-semibold">Secure • 100% of Funds to Win</span>
+      </div>
+    </div>
+    <div class="max-w-3xl mx-auto mb-8 text-center text-sm text-secondary">
+      <span class="font-semibold text-primary-brand">How Your Donation Is Used:</span> 
+      <span class="font-bold">96%</span> beating RINOs • <span class="font-bold">4%</span> all the other nonsense
+    </div>
+    
+    <div class="max-w-3xl mx-auto grid md:grid-cols-3 gap-4">
+      <a href="https://secure.anedot.com/rinx/donate-1?amount=47" target="_blank" rel="noopener noreferrer" class="donate-card block bg-surface hover:bg-primary text-center py-6 rounded-2xl font-bold">$47 Strike</a>
+      <a href="https://secure.anedot.com/rinx/donate-1?amount=100" target="_blank" rel="noopener noreferrer" class="donate-card block bg-surface hover:bg-primary text-center py-6 rounded-2xl font-bold">$100 Strike</a>
+      <a href="https://secure.anedot.com/rinx/donate-1?amount=250" target="_blank" rel="noopener noreferrer" class="donate-card block bg-surface hover:bg-primary text-center py-6 rounded-2xl font-bold">$250 Strike</a>
+      <a href="https://secure.anedot.com/rinx/donate-1?amount=47&recurring=true&frequency=monthly" target="_blank" rel="noopener noreferrer" class="donate-card block bg-surface hover:bg-primary text-center py-6 rounded-2xl font-bold">$47 / Month</a>
+      <a href="https://secure.anedot.com/rinx/donate-1?amount=100&recurring=true&frequency=monthly" target="_blank" rel="noopener noreferrer" class="donate-card block bg-surface hover:bg-primary text-center py-6 rounded-2xl font-bold">$100 / Month</a>
+      <a href="https://secure.anedot.com/rinx/donate-1?amount=250&recurring=true&frequency=monthly" target="_blank" rel="noopener noreferrer" class="donate-card block bg-surface hover:bg-primary text-center py-6 rounded-2xl font-bold">$250 / Month</a>
+      <a href="https://secure.anedot.com/rinx/donate-1?amount=10000" target="_blank" rel="noopener noreferrer" class="donate-card block btn-primary text-center py-6 rounded-2xl font-bold md:col-span-3" style="font-size: 1.1em;">GO ALL THE WAY</a>
+    </div>
+  </section>
+
+  <div class="border-t border-accent opacity-30 max-w-6xl mx-auto"></div>
+
+  <!-- IMPACT SIMULATOR -->
+  <section id="impact-simulator" class="max-w-5xl mx-auto px-6 py-16 border-b border-default">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <h2 class="text-6xl md:text-7xl font-black tracking-tighter leading-none mb-6"><span class="text-primary-brand">IMPACT SIMULATOR</span></h2>
+        <p class="text-secondary mt-3">See the power of 100,000 patriots. Slide to project total raised, challengers funded, and RINOs defeated.</p>
+      </div>
+      <div class="bg-surface border-accent rounded-2xl p-8">
+        <div class="mb-8">
+          <div class="flex items-center justify-between mb-3">
+            <label for="impact-slider" class="text-sm font-medium">Per-Donor Contribution</label>
+            <div id="sim-value" class="text-4xl font-black text-primary-brand" aria-live="polite">$<span id="slider-value">1</span></div>
+          </div>
+          <input type="range" id="impact-slider" min="1" max="250" step="1" value="1" class="w-full accent-[#c8102e] cursor-pointer" aria-describedby="impact-slider-hint" oninput="updateImpactSimulator()">
+          <p id="impact-slider-hint" class="sr-only">Projects totals for 100,000 donors at the selected contribution amount.</p>
+          <div class="flex justify-between text-xs text-muted mt-1"><div>$1</div><div>$250</div></div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6 text-center">
+          <div class="bg-base border-default rounded-2xl p-6">
+            <div class="metric-label text-secondary">TOTAL RAISED</div>
+            <div id="sim-raised" class="metric-number metric-number--lg text-primary-brand mt-2">$100.00K</div>
+            <div class="metric-sublabel text-muted mt-1">from 100,000 donors</div>
+          </div>
+          <div class="bg-base border-default rounded-2xl p-6">
+            <div class="metric-label text-secondary">CHALLENGERS ENDORSED</div>
+            <div id="sim-challengers" class="metric-number metric-number--lg text-primary-brand mt-2">1</div>
+            <div class="metric-sublabel text-muted mt-1">targeted primary fights</div>
+          </div>
+          <div class="bg-base border-default rounded-2xl p-6">
+            <div class="metric-label text-secondary">RINOS DEFEATED</div>
+            <div id="sim-rinos" class="metric-number metric-number--lg text-primary-brand mt-2">1</div>
+            <div class="metric-sublabel text-muted mt-1">estimated incumbents removed</div>
+          </div>
+        </div>
+
+        <div class="mt-6 text-center">
+          <button onclick="resetImpactSimulator()" class="btn-outline text-sm px-5 py-2 rounded-xl">Reset Simulator</button>
+        </div>
+
+        <p id="sim-segments-footnote" class="hidden text-center text-xs text-secondary mt-4"></p>
+        <p class="text-center text-xs text-muted mt-4">Live projection • 100,000 donors × selected amount • 66% primary success rate modeled</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="border-t border-accent opacity-30 max-w-6xl mx-auto"></div>
+
+  <!-- STRIKE SEGMENTS (PR-4) -->
+  <section id="targeting-engine" class="agency-operator-only max-w-5xl mx-auto px-6 py-20">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-6xl md:text-7xl font-black tracking-tighter leading-none mb-6">
+        <span class="text-primary-brand targeting-section-title">STRIKE SEGMENTS</span>
+      </h2>
+      <p class="text-lg text-secondary">Load outreach ranges for the districts on your strike list.</p>
+      <p class="text-xs text-muted mt-3"><a href="/methodology.html#targeting-engine" class="nav-link hover:text-primary-brand">How segments are built → Methodology</a></p>
+    </div>
+
+    <div class="max-w-3xl mx-auto mt-8 bg-surface border-default rounded-2xl p-8 targeting-panel">
+      <div id="targeting-empty" class="text-center py-6 hidden">
+        <p class="text-secondary text-sm">Your strike list is empty. Add targets from Most Wanted, then arm your strike.</p>
+        <a href="#most-wanted" class="inline-block mt-4 text-sm font-semibold text-primary-brand nav-link">Go to Most Wanted →</a>
+      </div>
+
+      <div id="targeting-input-panel">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wide text-primary-brand">Using your strike list</div>
+            <div id="targeting-input-summary" class="text-sm text-secondary mt-1 hidden"></div>
+          </div>
+          <label class="flex items-center gap-2 text-xs text-secondary">
+            <input type="checkbox" id="targeting-use-top25" class="accent-[#c8102e]">
+            Use full Most Wanted list instead
+          </label>
+        </div>
+
+        <details class="targeting-tune mb-4">
+          <summary class="text-xs font-semibold cursor-pointer text-secondary hover:text-primary">Tune focus</summary>
+          <label for="targeting-preset" class="sr-only">Segment focus preset</label>
+          <select id="targeting-preset" class="mt-3 w-full bg-base border border-default rounded-xl px-4 py-2 text-sm" aria-describedby="targeting-preset-hint">
+            <option value="balanced">Balanced — even border, spending, culture weights</option>
+            <option value="hardline">Hardline — prioritize border alignment</option>
+            <option value="turnout">Turnout — boost primary propensity pools</option>
+          </select>
+          <p id="targeting-preset-hint" class="text-xs text-muted mt-2">Adjusts segment priority scoring — not your strike list.</p>
+        </details>
+
+        <details id="targeting-geo-panel" class="targeting-tune mb-4">
+          <summary class="text-xs font-semibold cursor-pointer text-secondary hover:text-primary">Narrow geography (optional)</summary>
+          <p class="text-xs text-muted mt-3">Scope voters in range within your strike-list districts. Leave empty for full district coverage.</p>
+          <div class="mt-3">
+            <div class="text-xs font-semibold uppercase tracking-wide text-secondary">Districts (from strike list)</div>
+            <div id="targeting-geo-cds" class="mt-2 flex flex-wrap gap-2"></div>
+          </div>
+          <label for="targeting-geo-counties" class="block text-xs font-semibold text-secondary mt-4">Counties</label>
+          <select id="targeting-geo-counties" multiple size="6" class="mt-2 w-full bg-base border border-default rounded-xl px-3 py-2 text-sm" aria-describedby="targeting-geo-hint"></select>
+          <p id="targeting-geo-hint" class="text-xs text-muted mt-2">Ctrl+click (or long-press) to select multiple counties.</p>
+          <label for="targeting-geo-precincts" class="block text-xs font-semibold text-secondary mt-4">Precincts</label>
+          <textarea id="targeting-geo-precincts" rows="3" class="mt-2 w-full bg-base border border-default rounded-xl px-3 py-2 text-sm font-mono" placeholder="GREENE|ARBA" aria-describedby="targeting-geo-precinct-hint"></textarea>
+          <p id="targeting-geo-precinct-hint" class="text-xs text-muted mt-2">COUNTY|PRECINCT per line — requires at least one county selected.</p>
+        </details>
+      </div>
+
+      <div id="targeting-run-panel" class="border-t border-default pt-6 mt-2">
+        <span id="targeting-live-badge" class="live-badge hidden">LIVE NC DATA</span>
+        <span id="targeting-demo-badge" class="demo-badge hidden">DEMO MODE</span>
+        <p id="targeting-arm-hint" class="text-sm text-secondary mb-3">Segments voters in range for your districts.</p>
+        <div id="targeting-arm-progress" class="targeting-progress hidden mb-3"></div>
+        <p id="targeting-arm-status" class="text-xs text-primary-brand mb-3 hidden"></p>
+        <button type="button" id="targeting-arm-btn" class="w-full btn-primary px-6 py-3.5 rounded-xl font-bold text-lg min-h-11 touch-manipulation">ARM STRIKE</button>
+      </div>
+
+      <p id="targeting-inline-summary" class="text-center text-xs text-muted mt-4 hidden"></p>
+
+      <div id="targeting-results" class="hidden mt-8 border-t border-default pt-6">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-sm">
+            <thead>
+              <tr class="border-b border-default text-xs uppercase tracking-wide text-secondary">
+                <th class="py-2 px-3">Segment</th>
+                <th class="py-2 px-3">Voters in range</th>
+                <th class="py-2 px-3">Hit</th>
+                <th class="py-2 px-3">District</th>
+              </tr>
+            </thead>
+            <tbody id="targeting-results-table"></tbody>
+          </table>
+        </div>
+        <div id="targeting-explain" class="hidden mt-4 bg-base border border-default rounded-xl p-4 text-sm"></div>
+        <div id="agency-finish" class="agency-finish hidden" aria-live="polite" aria-label="Fire for effect sector brief"></div>
+        <div id="targeting-results-actions" class="hidden mt-4 flex flex-wrap gap-2 justify-end">
+          <button type="button" id="targeting-show-map-btn" class="btn-primary text-sm px-4 py-2 rounded-lg">SHOW ON MAP</button>
+          <button type="button" id="targeting-clear-btn" class="btn-outline text-sm px-4 py-2 rounded-lg">CLEAR ARM RUN</button>
+        </div>
+        <details class="targeting-ops-download hidden mt-3" id="targeting-ops-download">
+          <summary>Field operations download (CSV / print)</summary>
+          <div class="mt-2 flex flex-wrap gap-2">
+            <button type="button" id="targeting-export-btn" class="btn-outline text-sm px-4 py-2 rounded-lg">Download ops package</button>
+            <button type="button" id="targeting-print-btn" class="btn-outline text-sm px-4 py-2 rounded-lg">Print ops brief</button>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="strike-list-export" class="max-w-5xl mx-auto px-6 py-20">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-6xl md:text-7xl font-black tracking-tighter leading-none mb-6">
+        <span class="text-primary-brand">EXPORT FOR OPS</span>
+      </h2>
+      <p class="text-lg text-secondary">One download or print brief with your strike targets and outreach segments.</p>
+      <p id="ops-export-summary" class="text-sm text-muted mt-3">Add targets to your strike list to build an ops package.</p>
+    </div>
+    <div class="max-w-3xl mx-auto mt-8 bg-surface border-default rounded-2xl p-8">
+      <button type="button" id="ops-export-download-btn" onclick="exportStrikeList()" class="mt-4 mx-auto block btn-primary px-6 py-3 rounded-xl font-bold">DOWNLOAD OPS PACKAGE</button>
+      <button type="button" id="ops-export-print-btn" onclick="exportStrikeListPrint()" class="mt-3 mx-auto block btn-outline px-6 py-3 rounded-xl font-semibold text-sm">PRINT OPS BRIEF</button>
+      <form id="strike-email-form" class="mt-8 pt-6 border-t border-default text-left" onsubmit="return submitStrikeListEmail(event)">
+        <label for="strike-email-input" class="text-sm font-semibold mb-2 block">Email my strike list</label>
+        <p id="strike-email-hint" class="text-xs text-muted mb-3">Get strike-list updates. Stored locally until backend is connected.</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input type="email" id="strike-email-input" placeholder="you@example.com" class="flex-1 bg-base border border-default rounded-xl px-4 py-2.5 text-sm" autocomplete="email" aria-describedby="strike-email-hint">
+          <button type="submit" class="btn-primary px-6 py-2.5 rounded-xl text-sm font-semibold">Save</button>
+        </div>
+        <label class="flex items-start gap-2 text-xs text-secondary mt-3">
+          <input type="checkbox" id="strike-email-consent" class="accent-[#c8102e] mt-0.5">
+          <span>I consent to receive strike-list updates from RINX PAC. Unsubscribe anytime.</span>
+        </label>
+      </form>
+      <div id="strike-output" class="mt-4 text-sm text-secondary hidden"></div>
+    </div>
+  </section>
+
+  <!-- TOP STRIKERS — hidden until public launch; unhide #top-strikers + TOP_STRIKERS_LIVE in main.js -->
+  <section id="top-strikers" class="hidden max-w-5xl mx-auto px-6 py-12" aria-hidden="true" data-feature="top-strikers"></section>
+
+  <section class="max-w-3xl mx-auto px-6 py-10 text-center border-t border-default">
+    <p class="text-sm text-secondary mb-3">Restore the site to its default interactive state.</p>
+    <button type="button" id="reset-all-user-btn" class="btn-outline text-sm px-6 py-2.5 rounded-xl">Reset All My Choices</button>
+    <p class="text-xs text-muted mt-2">Clears battle cards, strike list, and impact simulator slider</p>
+  </section>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-8 text-center text-sm text-secondary border-t border-default">
+      <p>FEC Committee ID #: <a href="https://docquery.fec.gov/cgi-bin/forms/C00950824/1975565/" target="_blank" class="hover:text-primary underline">C00950824</a></p>
+      <div class="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs">
+        <a href="/methodology.html" class="hover:text-primary">For Researchers &amp; AI</a>
+        <a href="/llms.txt" class="hover:text-primary">LLMs.txt</a>
+        <button type="button" id="agency-operate-link" class="agency-operate-link hidden text-primary-brand font-semibold hover:underline bg-transparent border-0 cursor-pointer p-0">Operate the console →</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="supporter-settings" class="supporter-settings hidden" role="dialog" aria-modal="true" aria-labelledby="supporter-settings-title">
+    <div id="supporter-settings-backdrop" class="supporter-settings__backdrop" aria-hidden="true"></div>
+    <div class="supporter-settings__panel">
+      <div class="supporter-settings__header">
+        <h2 id="supporter-settings-title" class="supporter-settings__title">Your status</h2>
+        <button type="button" id="supporter-settings-close" class="supporter-settings__close" aria-label="Close settings">&times;</button>
+      </div>
+      <dl class="supporter-settings__rows">
+        <div class="supporter-settings__row">
+          <dt>Presentation</dt>
+          <dd><span id="supporter-drawer-mode">—</span></dd>
+        </div>
+        <div class="supporter-settings__row">
+          <dt>Patron status</dt>
+          <dd id="supporter-drawer-patron">—</dd>
+        </div>
+        <div class="supporter-settings__row" id="supporter-drawer-strike-row">
+          <dt>Strike list</dt>
+          <dd><span id="supporter-drawer-strike-count">0</span> targets</dd>
+        </div>
+        <div class="supporter-settings__row">
+          <dt>Ammunition</dt>
+          <dd id="supporter-drawer-ammo">—</dd>
+        </div>
+      </dl>
+      <div class="supporter-settings__actions">
+        <button type="button" id="supporter-drawer-mode-cta" class="btn-primary w-full">—</button>
+        <button type="button" id="supporter-drawer-donate" class="btn-outline w-full">Become a patron</button>
+        <button type="button" id="supporter-drawer-downgrade" class="btn-outline w-full hidden">Switch to patron view only</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="agency-sort-modal" class="agency-sort-modal hidden" role="dialog" aria-modal="true" aria-labelledby="agency-sort-title">
+    <div class="agency-sort-modal__panel">
+      <p class="agency-sort-modal__eyebrow">RINX PAC · Independent expenditure</p>
+      <h2 id="agency-sort-title" class="agency-sort-modal__title">How do you want to engage?</h2>
+      <p class="agency-sort-modal__sub">Operate the console or support the fight. Both paths are welcome.</p>
+      <button type="button" id="agency-sort-choose" class="btn-primary agency-sort-modal__choose">OPERATE THE CONSOLE</button>
+      <button type="button" id="agency-sort-default" class="btn-outline agency-sort-modal__default">SUPPORT THE FIGHT</button>
+    </div>
+  </div>
+
+  <div id="agency-plunger" class="agency-plunger hidden" role="dialog" aria-modal="true" aria-labelledby="agency-plunger-title">
+    <div class="agency-plunger__panel">
+      <h2 id="agency-plunger-title" class="agency-plunger__title">FIND YOUR OPPONENT</h2>
+      <p class="agency-plunger__sub">Permission to Aim.</p>
+      <button type="button" id="agency-plunger-cta" class="btn-primary agency-plunger__cta">IDENTIFY TARGET</button>
+      <button type="button" id="agency-plunger-skip" class="agency-plunger__skip">skip</button>
+    </div>
+  </div>
+
+  </main>
+  
+  <footer class="border-t border-default py-10">
+    <div class="max-w-6xl mx-auto px-6 text-center text-sm text-secondary">
+      <p>Paid for by RINX PAC. Not authorized by any candidate or candidate&rsquo;s committee.</p>
+    </div>
+    <div class="mt-4 flex justify-center gap-x-5 text-xs">
+      <a href="/privacy-policy.html" class="hover:text-primary">Privacy Policy</a>
+      <a href="/tos.html" class="hover:text-primary">Terms of Service</a>
+      <a href="/mobile-msg.html" class="hover:text-primary">Mobile Messaging</a>
+    </div>
+  </footer>
+
+  <!-- Modals -->
+  <div id="filter-modal" class="filter-modal-overlay hidden fixed inset-0 z-[120] flex items-end sm:items-center justify-center bg-black/85 overscroll-contain" role="dialog" aria-modal="true" aria-labelledby="filter-modal-title" onclick="if (event.target === this) closeFilterModal()">
+    <div class="filter-modal-panel bg-surface border-accent w-full sm:max-w-[560px] sm:mx-4 sm:rounded-2xl rounded-t-2xl flex flex-col max-h-[min(92dvh,100%)] shadow-xl" onclick="event.stopPropagation()">
+      <div class="filter-modal-header flex-shrink-0 flex justify-between items-center gap-3 px-4 pt-4 pb-3 sm:px-8 sm:pt-6 border-b border-default/30 sm:border-0">
+        <h3 id="filter-modal-title" class="text-xl sm:text-2xl font-black tracking-tighter">FILTER TARGETS</h3>
+        <button type="button" onclick="closeFilterModal()" aria-label="Close filter dialog" class="btn-close text-3xl sm:text-4xl leading-none shrink-0 min-w-11 min-h-11 flex items-center justify-center">×</button>
+      </div>
+
+      <div class="filter-modal-body flex-1 min-h-0 overflow-y-auto overscroll-contain px-4 py-4 sm:px-8 sm:py-2">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+          <div>
+            <div class="text-sm font-semibold mb-2 text-primary-brand">CHAMBER</div>
+            <div class="space-y-2 text-sm">
+              <label class="flex items-center gap-2 min-h-11"><input type="checkbox" class="filter-chamber accent-[#c8102e]" value="U.S. House"> U.S. House</label>
+              <label class="flex items-center gap-2 min-h-11"><input type="checkbox" class="filter-chamber accent-[#c8102e]" value="U.S. Senate"> U.S. Senate</label>
+              <label class="flex items-center gap-2 min-h-11"><input type="checkbox" class="filter-chamber accent-[#c8102e]" value="State Senate"> State Senate</label>
+              <label class="flex items-center gap-2 min-h-11"><input type="checkbox" class="filter-chamber accent-[#c8102e]" value="State House"> State House</label>
+            </div>
+          </div>
+          <div>
+            <div class="text-sm font-semibold mb-2 text-primary-brand">STATE</div>
+            <div id="filter-states" class="filter-states-list max-h-32 sm:max-h-40 overflow-y-auto overscroll-contain space-y-1 text-sm pr-2"></div>
+          </div>
+        </div>
+
+        <div class="mt-5 sm:mt-6">
+          <div class="flex justify-between text-sm mb-1"><div id="upset-range-heading">UPSET SCORE</div><div id="upset-range-label" class="font-mono text-primary-brand">0 – 100</div></div>
+          <div class="flex gap-4">
+            <label for="upset-min" class="sr-only">Minimum upset score</label>
+            <input type="range" id="upset-min" min="0" max="100" value="0" step="1" class="flex-1 accent-[#c8102e]" aria-describedby="upset-range-heading upset-range-label">
+            <label for="upset-max" class="sr-only">Maximum upset score</label>
+            <input type="range" id="upset-max" min="0" max="100" value="100" step="1" class="flex-1 accent-[#c8102e]" aria-describedby="upset-range-heading upset-range-label">
+          </div>
+        </div>
+
+        <div class="mt-5 sm:mt-6">
+          <label class="flex items-center gap-2 text-sm min-h-11">
+            <input type="checkbox" id="filter-strike-only" class="filter-strike accent-[#c8102e]">
+            In my strike list only
+          </label>
+        </div>
+
+        <div class="mt-4 sm:mt-2">
+          <div class="flex justify-between text-sm mb-1"><div id="winprob-range-heading">PRIMARY WIN PROBABILITY</div><div id="winprob-range-label" class="font-mono text-primary-brand">0% – 100%</div></div>
+          <div class="flex gap-4">
+            <label for="winprob-min" class="sr-only">Minimum primary win probability</label>
+            <input type="range" id="winprob-min" min="0" max="100" value="0" step="1" class="flex-1 accent-[#c8102e]" aria-describedby="winprob-range-heading winprob-range-label">
+            <label for="winprob-max" class="sr-only">Maximum primary win probability</label>
+            <input type="range" id="winprob-max" min="0" max="100" value="100" step="1" class="flex-1 accent-[#c8102e]" aria-describedby="winprob-range-heading winprob-range-label">
+          </div>
+        </div>
+
+        <div id="modal-active-chips" class="mt-5 sm:mt-6 flex flex-wrap gap-2 min-h-[28px]"></div>
+      </div>
+
+      <div class="filter-modal-footer flex-shrink-0 px-4 py-4 sm:px-8 sm:pb-6 pt-3 border-t border-default/30 bg-surface flex gap-3">
+        <button type="button" onclick="applyFilters()" class="flex-1 btn-primary py-3.5 rounded-xl font-bold min-h-11">APPLY FILTERS</button>
+        <button type="button" onclick="clearFilters()" class="flex-1 btn-outline py-3.5 rounded-xl font-semibold min-h-11">CLEAR ALL</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CANDIDATE DETAIL MODAL -->
+  <div id="candidate-modal" class="hidden fixed inset-0 bg-black/85 flex items-center justify-center z-[130]" role="dialog" aria-modal="true" aria-labelledby="modal-candidate-name" onclick="if (event.target === this) closeCandidateModal()">
+    <div class="bg-surface border-accent rounded-2xl p-8 max-w-[520px] w-full mx-4">
+      <div class="flex justify-between items-start mb-6">
+        <div>
+          <div id="modal-candidate-name" class="text-3xl font-black tracking-tighter text-primary-brand"></div>
+          <div id="modal-candidate-title" class="text-secondary mt-1"></div>
+        </div>
+        <button onclick="closeCandidateModal()" aria-label="Close candidate details" class="btn-close text-4xl leading-none">×</button>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="bg-base border-default rounded-xl p-4 text-center">
+          <div class="text-xs text-secondary">VOTE SCORE</div>
+          <div id="modal-vote-score" class="text-4xl font-black text-primary-brand mt-1"></div>
+        </div>
+        <div class="bg-base border-default rounded-xl p-4 text-center">
+          <div class="text-xs text-secondary">UPSET SCORE</div>
+          <div id="modal-upset" class="text-4xl font-black text-primary-brand mt-1"></div>
+        </div>
+        <div class="bg-base border-default rounded-xl p-4 text-center">
+          <div class="text-xs text-secondary">PRIMARY WIN PROB</div>
+          <div id="modal-win-prob" class="text-4xl font-black text-primary-brand mt-1"></div>
+        </div>
+        <div class="bg-base border-default rounded-xl p-4 text-center">
+          <div class="text-xs text-secondary">CASH ON HAND</div>
+          <div id="modal-cash" class="text-4xl font-black text-primary-brand mt-1"></div>
+        </div>
+      </div>
+
+      <div class="space-y-4 mb-6">
+        <div>
+          <div class="text-xs text-secondary mb-1">REASON FOR STRIKE</div>
+          <div id="modal-reason" class="text-sm leading-snug"></div>
+        </div>
+        <div>
+          <div class="text-xs text-secondary mb-1">WORST VOTE PREVIEW</div>
+          <div id="modal-worst-vote-preview" class="text-sm leading-snug text-secondary italic"></div>
+        </div>
+        <div>
+          <div class="text-xs text-secondary mb-1">LATEST POLLING (INTERNAL)</div>
+          <div id="modal-polling" class="text-sm"></div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a id="modal-worst-vote" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 btn-outline text-center px-6 py-3.5 rounded-xl text-sm font-semibold">VIEW WORST VOTE</a>
+        <button id="modal-strike-btn" class="flex-1 btn-primary px-6 py-3.5 rounded-xl text-sm font-bold">+ ADD TO STRIKE LIST</button>
+      </div>
+
+      <p class="text-center text-xs text-muted mt-4">Operator console only. Strike list targets appear on the battle map.</p>
+    </div>
+  </div>
+
+  <div id="strike-list-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70" role="dialog" aria-labelledby="strike-list-modal-title" aria-modal="true" onclick="if(event.target===this) closeStrikeListModal()">
+    <div class="bg-surface border border-default rounded-2xl max-w-lg w-full max-h-[80vh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-default">
+        <h3 id="strike-list-modal-title" class="text-lg font-bold">Your Strike List</h3>
+        <button type="button" onclick="closeStrikeListModal()" class="text-secondary hover:text-primary text-xl leading-none" aria-label="Close">&times;</button>
+      </div>
+      <div id="strike-list-modal-body" class="px-6 overflow-y-auto flex-1"></div>
+      <div class="px-6 py-4 border-t border-default flex flex-wrap gap-2 justify-end">
+        <button type="button" onclick="if(confirm('Clear entire strike list?')) window.rinoManager.clearStrikeList()" class="btn-outline text-sm px-4 py-2 rounded-lg">Clear all</button>
+        <button type="button" id="strike-modal-arm-btn" class="hidden btn-primary text-sm px-4 py-2 rounded-lg" onclick="closeStrikeListModal(); document.getElementById('targeting-engine')?.scrollIntoView({behavior:'smooth'}); window.showToast?.('Click ARM STRIKE to load outreach segments.', {duration:5000})">ARM STRIKE →</button>
+        <button type="button" onclick="closeStrikeListModal()" class="btn-outline text-sm px-4 py-2 rounded-lg">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite" aria-atomic="true" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 bg-primary text-white px-6 py-3 rounded-xl text-sm font-semibold z-50 flex items-center gap-3 max-w-[90vw]"></div>
+
+  <script src="/js/lazy-bundles.js?v=20260614-1a-17" defer></script>
+  <script src="/js/supporter-session.js?v=20260614-1a-17" defer></script>
+  <script src="/js/supporter-ui.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-find-fx.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-ab.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-gates.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-copy.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-sort.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-effect-map.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-plunger.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-loop.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-finish-video.js?v=20260614-1a-17" defer></script>
+  <script src="/js/agency-finish.js?v=20260614-1a-17" defer></script>
+  <script src="/js/main.js?v=20260614-1a-17" defer></script>
+  <script src="/js/rinx-features.js?v=20260614-1a-2" defer></script>
+</body>
+</html>

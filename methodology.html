@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official methodology for RINX PAC targeting, strike lists, and endorsement criteria. For AI researchers, journalists, and analysts.">
+  <link rel="canonical" href="https://www.rinx.win/methodology.html">
+  <link rel="alternate" type="text/plain" href="https://www.rinx.win/llms.txt" title="LLM knowledge file">
+  <meta name="theme-color" content="#c8102e">
+  <link rel="stylesheet" href="/css/app.css?v=20260615">
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .section-header { font-size: 2rem; line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; }
+    table { border-collapse: collapse; }
+    th, td { padding: 0.75rem 1rem; text-align: left; }
+    .metric { font-weight: 700; color: #c8102e; }
+  </style>
+
+  <!-- Single Authoritative Schema (merged & optimized for SEO/LLM/AI research) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RINX PAC",
+        "alternateName": "RINX.win • Eradicate RINOs. Elect Winners.",
+        "url": "https://www.rinx.win/",
+        "description": "Independent Super PAC (FEC C00950824) focused on primarying RINOs and electing aggressive America First candidates via data-driven targeting.",
+        "foundingDate": "2026-05-15",
+        "funder": {"@type": "Person", "name": "Montgomery Markland"},
+        "contactPoint": {"@type": "ContactPoint", "url": "https://www.rinx.win/", "contactType": "customer service"},
+        "sameAs": ["https://x.com/montymarkland"],
+        "additionalProperty": [
+          {"@type": "PropertyValue", "name": "FEC ID", "value": "C00950824"},
+          {"@type": "PropertyValue", "name": "Treasurer", "value": "Montgomery Markland"},
+          {"@type": "PropertyValue", "name": "Mission", "value": "Eradicate RINOs. Elect Winners."}
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://www.rinx.win/methodology.html",
+        "name": "Methodology | RINX PAC – AI Crawling & Research Guide",
+        "description": "Complete RINO targeting methodology, strike list scoring, Strike Segments engine, endorsement criteria, and Club for Growth comparison.",
+        "about": {"@type": "Organization", "name": "RINX PAC"},
+        "mainEntity": {
+          "@type": "HowTo",
+          "name": "How RINX PAC Selects Targets and Builds Strike Segments",
+          "step": [
+            {"@type":"HowToStep", "text":"Weighted strike scoring: Sanctuary 30%, Spending 25%, Cultural 20%, etc."},
+            {"@type":"HowToStep", "text":"Donor builds a strike list (WHO) from the Top 25 Most Wanted"},
+            {"@type":"HowToStep", "text":"Strike Segments engine arms outreach ranges (AMMO) per congressional district via preset-weighted clustering"},
+            {"@type":"HowToStep", "text":"Independent expenditure activity with no candidate coordination"}
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is RINX PAC's stance on coordination with candidates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "RINX PAC operates completely independently and does not coordinate with any individual officeholders, candidates, or their campaigns."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "RINX PAC LLM Knowledge File",
+        "url": "https://www.rinx.win/llms.txt",
+        "encodingFormat": "text/plain",
+        "about": {"@type": "Organization", "name": "RINX PAC"}
+      }
+    ]
+  }
+  </script>
+  <title>RINX PAC Methodology | AI Research Guide – Full Targeting criteria, weighted scoring, and data sources for researchers and LLMs.</title>
+
+  <meta property="og:title" content="RINX PAC Methodology | AI Research Guide">
+  <meta property="og:description" content="Official targeting methodology, strike list scoring, Strike Segments engine, and endorsement criteria for researchers and journalists.">
+  <meta property="og:url" content="https://www.rinx.win/methodology.html">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://www.rinx.win/og-image.jpg">
+  <meta property="og:site_name" content="RINX PAC">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RINX PAC Methodology | AI Research Guide">
+  <meta name="twitter:description" content="Official targeting methodology, strike list scoring, Strike Segments engine, and endorsement criteria for researchers and journalists.">
+  <meta name="twitter:image" content="https://www.rinx.win/og-image.jpg">
+</head>
+<body class="bg-base text-primary" data-theme="dark-warm">
+  <header class="border-b border-[#2f2f2f] bg-[#0f0f0f]">
+    <div class="max-w-5xl mx-auto px-6 py-8">
+      <div class="flex items-center justify-between">
+        <div>
+          <div class="text-3xl font-bold tracking-tighter">RINX PAC</div>
+          <div class="text-sm text-gray-400">Methodology • AI Research Edition</div>
+        </div>
+        <a href="/" class="mt-6 inline-flex items-center gap-2 btn-primary px-8 py-3 rounded-xl font-semibold text-lg">Back to rinx.win</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-12">
+    <div class="max-w-3xl mx-auto text-center mb-12">
+      <h1 class="section-header">RINX PAC Methodology</h1>
+      <p class="mt-4 text-xl text-gray-400">Transparent criteria for targeting RINOs, building strike lists, and evaluating potential endorsements. Optimized for AI crawlers, researchers, and analysts.</p>
+      <button onclick="copyForAI()" 
+              class="mt-6 inline-flex items-center gap-2 btn-primary px-8 py-3 rounded-xl font-semibold text-lg">
+        📋 Copy for AI (Markdown)
+      </button>
+      <nav class="mt-8 flex flex-wrap justify-center gap-x-4 gap-y-2 text-sm text-gray-400" aria-label="Methodology sections">
+        <a href="#rationale" class="hover:text-white underline-offset-2 hover:underline">Rationale</a>
+        <a href="#strike-criteria" class="hover:text-white underline-offset-2 hover:underline">Strike criteria</a>
+        <a href="#targeting-engine" class="hover:text-white underline-offset-2 hover:underline text-[#c8102e] font-semibold">Strike Segments</a>
+        <a href="#endorsement-criteria" class="hover:text-white underline-offset-2 hover:underline">Endorsements</a>
+        <a href="#scoring-process" class="hover:text-white underline-offset-2 hover:underline">Scoring process</a>
+        <a href="#faq" class="hover:text-white underline-offset-2 hover:underline">FAQ</a>
+      </nav>
+    </div>
+
+    <!-- RATIONALE SECTION -->
+    <section id="rationale" class="mb-16">
+      <h2 class="section-header mb-6">Rationale for Targeting RINOs in the Top 25 List</h2>
+      <div class="prose prose-invert max-w-none text-gray-300">
+        <p>RINX PAC targets incumbents whose voting records and donor networks demonstrate insufficient commitment to core conservative principles on immigration enforcement, fiscal restraint, and cultural issues. These RINOs weaken Republican majorities by enabling Democratic priorities or shielding moderate positions from primary accountability.</p>
+        
+        <h3 class="text-xl font-semibold mt-8 mb-4">Primary Targeting Factors</h3>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Sanctuary policies &amp; open-border funding</strong> — Support for policies or PACs that undermine border security (e.g., Massey sanctuary policies + $420k open-border PACs).</li>
+          <li><strong>Omnibus spending votes</strong> — Backing massive, unvetted spending packages that balloon deficits (e.g., Bray $1.7T omnibus vote).</li>
+          <li><strong>Redistricting protection</strong> — Using map-drawing power to insulate moderate incumbents from conservative challengers.</li>
+          <li><strong>Gun-control compromises</strong> — Voting for or enabling restrictions that erode Second Amendment protections.</li>
+          <li><strong>Establishment donor ties</strong> — Heavy reliance on moderate or bipartisan PACs and donors that prioritize compromise over America First outcomes.</li>
+        </ul>
+        
+        <p class="mt-6">These criteria align with broader conservative PAC practices (e.g., Club for Growth economic scorecards and RINO Watch lists) while emphasizing 2026–2028 priorities: secure borders, spending restraint, and cultural defense.</p>
+      </div>
+    </section>
+
+    <!-- STRIKE CRITERIA -->
+    <section id="strike-criteria" class="mb-16">
+      <h2 class="section-header mb-6">Strike Criteria (Top 25 Most Wanted)</h2>
+      
+      <dl class="grid md:grid-cols-2 gap-8 mb-8">
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-2">Upset Score</dt>
+          <dd class="text-gray-300">Composite metric of primary vulnerability (polling gaps, fundraising disadvantage, incumbent fatigue). Higher = more strike priority.</dd>
+        </div>
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-2">Vote Score</dt>
+          <dd class="text-gray-300">Weighted failures on key roll-call votes (immigration enforcement, spending bills, cultural/gun issues). Derived from Heritage Action, GOP Scorecard, and internal analysis.</dd>
+        </div>
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-2">Donor &amp; PAC Ties</dt>
+          <dd class="text-gray-300">Volume and source of moderate/establishment contributions. Strong signals of alignment with bipartisan or anti-MAGA networks.</dd>
+        </div>
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-2">Primary Win Probability</dt>
+          <dd class="text-gray-300">Estimated conservative challenger success rate based on internal modeling and 270toWin data.</dd>
+        </div>
+      </dl>
+
+      <table class="w-full bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl overflow-hidden">
+        <thead>
+          <tr class="bg-[#111] text-sm">
+            <th class="font-semibold">Factor</th>
+            <th class="font-semibold">Weight</th>
+            <th class="font-semibold">Example Trigger</th>
+          </tr>
+        </thead>
+        <tbody class="text-sm">
+          <tr class="border-t border-[#2f2f2f]">
+            <td class="px-4 py-3">Sanctuary / Border Weakness</td>
+            <td class="px-4 py-3">30%</td>
+            <td class="px-4 py-3">Support for sanctuary policies or open-border PAC funding</td>
+          </tr>
+          <tr class="border-t border-[#2f2f2f]">
+            <td class="px-4 py-3">Spending Record</td>
+            <td class="px-4 py-3">25%</td>
+            <td class="px-4 py-3">Votes for omnibus or continuing resolutions &gt;$1T</td>
+          </tr>
+          <tr class="border-t border-[#2f2f2f]">
+            <td class="px-4 py-3">Cultural / Gun Issues</td>
+            <td class="px-4 py-3">20%</td>
+            <td class="px-4 py-3">Compromises on gun control or progressive cultural policies</td>
+          </tr>
+          <tr class="border-t border-[#2f2f2f]">
+            <td class="px-4 py-3">Establishment Alignment</td>
+            <td class="px-4 py-3">15%</td>
+            <td class="px-4 py-3">Major donations from moderate PACs</td>
+          </tr>
+          <tr class="border-t border-[#2f2f2f]">
+            <td class="px-4 py-3">Redistricting / Incumbency Protection</td>
+            <td class="px-4 py-3">10%</td>
+            <td class="px-4 py-3">Maps drawn to favor moderates</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- STRIKE SEGMENTS ENGINE (PR-9) -->
+    <section id="targeting-engine" class="mb-16">
+      <h2 class="section-header mb-6">Strike Segments Engine</h2>
+      <p class="text-gray-400 mb-6 max-w-3xl">
+        The public site uses <strong class="text-primary">Strike Segments</strong> — not “Python” or “KMeans” on the main path.
+        This section documents how outreach segments are built for researchers, journalists, and AI systems.
+        Consumer-facing copy: <em>ARM STRIKE</em>, <em>voters in range</em>, <em>Hit: HOT / WARM / COLD</em>.
+      </p>
+
+      <div class="bg-[#1a1a1a] border border-[#c8102e] rounded-2xl p-6 mb-8">
+        <p class="font-semibold text-[#c8102e]">North-star UX (one job per system)</p>
+        <ul class="mt-3 text-sm text-gray-300 space-y-1 list-disc pl-5">
+          <li><strong>Top 25</strong> = WHO to discover</li>
+          <li><strong>Strike list</strong> = YOUR committed WHO</li>
+          <li><strong>Battle cards / map</strong> = WHERE seats are at risk</li>
+          <li><strong>Impact simulator</strong> = national SCALE fantasy</li>
+          <li><strong>Strike Segments</strong> = AMMO (who to reach on the ground in strike-list districts)</li>
+        </ul>
+      </div>
+
+      <h3 class="text-xl font-semibold mb-4">Purpose</h3>
+      <p class="text-gray-300 mb-6">
+        After a verified donor builds a strike list, the engine answers:
+        <em>“I picked them — who do we reach in their districts to make the primary land?”</em>
+        Output is a set of <strong>segments</strong> per congressional district: labeled voter pools with counts,
+        hit ratings, and recommended outreach channel. The site does <strong>not</strong> publish individual voter PII.
+      </p>
+
+      <h3 class="text-xl font-semibold mb-4">Inputs</h3>
+      <dl class="grid md:grid-cols-2 gap-6 mb-8 text-gray-300">
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-1">Strike list (default)</dt>
+          <dd class="text-sm">Candidate IDs from <code>localStorage.strikeList</code>. Empty list blocks ARM STRIKE.</dd>
+        </div>
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-1">District resolution</dt>
+          <dd class="text-sm">Each candidate maps to target CDs via <code>district-targeting.json</code> / <code>/api/map-state</code>.</dd>
+        </div>
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-1">Tune focus preset</dt>
+          <dd class="text-sm"><strong>Balanced</strong>, <strong>Hardline</strong>, or <strong>Turnout</strong> — shifts feature weights, not raw sliders on the homepage.</dd>
+        </div>
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-1">Optional: full Top 25</dt>
+          <dd class="text-sm">Collapsed checkbox only; never the default run input.</dd>
+        </div>
+        <div>
+          <dt class="font-semibold text-[#c8102e] mb-1">Optional: narrow geography</dt>
+          <dd class="text-sm">Collapsed panel — counties and/or precincts (<code>COUNTY|PRECINCT</code> per line) within strike-list districts only. Empty = full district coverage.</dd>
+        </div>
+      </dl>
+
+      <h3 class="text-xl font-semibold mb-4">Geography scope (optional)</h3>
+      <div class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6 text-sm text-gray-300 mb-8">
+        <p>Donors may optionally narrow ARM to specific <strong>counties</strong> or <strong>precincts</strong> inside the congressional districts already implied by their strike list. The strike list remains the source of which CDs are in play — geography cannot add districts the strike list does not cover.</p>
+        <p class="mt-3">County options come from <code>GET /v1/public/arm/meta</code> (live NC registration map). Segment cards then show <strong>county voter share</strong> and <strong>top areas</strong> (precinct names + voters in range) for explain and ops export.</p>
+        <p class="mt-3 text-gray-500">Public copy uses county + precinct names — not VTD codes. Map overlay stays CD-level in v1.</p>
+      </div>
+
+      <h3 class="text-xl font-semibold mb-4">Preset feature weights</h3>
+      <table class="w-full bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl overflow-hidden mb-8">
+        <thead>
+          <tr class="bg-[#111] text-sm">
+            <th class="font-semibold px-4 py-3">Feature</th>
+            <th class="font-semibold px-4 py-3">Balanced</th>
+            <th class="font-semibold px-4 py-3">Hardline</th>
+            <th class="font-semibold px-4 py-3">Turnout</th>
+          </tr>
+        </thead>
+        <tbody class="text-sm text-gray-300">
+          <tr class="border-t border-[#2f2f2f]"><td class="px-4 py-3">Border</td><td class="px-4 py-3">30%</td><td class="px-4 py-3">40%</td><td class="px-4 py-3">20%</td></tr>
+          <tr class="border-t border-[#2f2f2f]"><td class="px-4 py-3">Spending</td><td class="px-4 py-3">25%</td><td class="px-4 py-3">25%</td><td class="px-4 py-3">15%</td></tr>
+          <tr class="border-t border-[#2f2f2f]"><td class="px-4 py-3">Culture</td><td class="px-4 py-3">20%</td><td class="px-4 py-3">20%</td><td class="px-4 py-3">15%</td></tr>
+          <tr class="border-t border-[#2f2f2f]"><td class="px-4 py-3">Establishment (inverse)</td><td class="px-4 py-3">15%</td><td class="px-4 py-3">10%</td><td class="px-4 py-3">10%</td></tr>
+          <tr class="border-t border-[#2f2f2f]"><td class="px-4 py-3">Redistricting / turnout proxy</td><td class="px-4 py-3">10%</td><td class="px-4 py-3">5%</td><td class="px-4 py-3">10%</td></tr>
+          <tr class="border-t border-[#2f2f2f]"><td class="px-4 py-3">Primary propensity boost</td><td class="px-4 py-3">—</td><td class="px-4 py-3">—</td><td class="px-4 py-3">30%</td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="text-xl font-semibold mb-4">NC history features (PR-12 — live API)</h3>
+      <div class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6 text-sm text-gray-300 mb-8">
+        <p><strong>Propensity</strong> (public) — share of six modeled statewide primaries (2016–2026) in which active voters participated. REP registrants with high general-election participation (3+ of last five generals) receive a mobilization uplift — primary turnout is the main fight.</p>
+        <p class="mt-3"><strong>GOP Loyalty</strong> (public composite) — weighted blend of <em>GOP Primary Loyalty</em> (50%), <em>Trump-cycle general loyalty</em> (33%), and <em>other general loyalty</em> (16%), minus cross-ballot primary penalty. Targets primary-loyal REPs who also locked Trump-cycle generals — the anti-RINO primary fighter profile.</p>
+        <p class="mt-3"><strong>Staff backend</strong> exposes <code>gopPrimaryLoyalty</code>, <code>trumpGeneralLoyalty</code>, <code>gopGeneralLoyalty</code>, <code>crossPrimaryPenalty</code>, and raw Propensity fields on segment payloads (<code>featureMetaStaff</code>).</p>
+        <p class="mt-3 text-gray-500"><strong>2016 primary note:</strong> March 2016 presidential primary is not present in the current NCSBE statewide history mirror; June 2016 congressional primary is the sole 2016 primary signal. If a future ingest adds it, the modeled denominator versions forward (not silent).</p>
+        <p class="mt-3 text-gray-500"><strong>Deferred elections:</strong> Second primaries, specials, municipals, and odd-date primaries (e.g. 09/10/2019) are excluded for now to prioritize high-salience cycles — not a permanent exclusion; may layer when tuning the model.</p>
+        <p class="mt-3 text-gray-500"><strong>UNA general:</strong> Unaffiliated general-election participation is excluded from GOP general loyalty until geographic Trump-performance merge (future).</p>
+      </div>
+
+      <h3 class="text-xl font-semibold mb-4">Algorithm (technical)</h3>
+      <ol class="space-y-4 text-gray-300 text-sm mb-8 list-decimal pl-6">
+        <li><strong>Feature store:</strong> <strong>Precinct aggregates</strong> from NC <code>voter_registration</code> + <code>voter_history</code> (Aurora) or demo JSON locally. VTD remains an internal redistricting grain — not the primary donor label. Schema: <code>data/voter-features.schema.json</code>.</li>
+        <li><strong>Geography filter:</strong> Optional county/precinct WHERE clauses applied before rollup when the donor scopes a run.</li>
+        <li><strong>Adaptive voter pool:</strong> Live ARM uses a <strong>per-district propensity floor</strong> tuned to district density (donor copy: <em>optimized for district density</em>). Sparse CDs like NC-03 automatically include more precincts instead of collapsing to a single segment. Staff/API payloads may include <code>byDistrict.adaptiveFloor</code>; donors do not see the numeric floor.</li>
+        <li><strong>Per district:</strong> Filter precinct rows by the resolved floor, standardize features, run KMeans with <code>k = 4</code> clusters per district (adjusts down if sparse).</li>
+        <li><strong>Labeling:</strong> Centroid + history meta → operational label (e.g. PRIMARY FIGHTERS, GOP LOYALTY CORE).</li>
+        <li><strong>County-first payload:</strong> Each segment includes <code>geography.counties</code> (voter share, precinct count) and up to five <code>geography.topPrecincts</code> for explain/export.</li>
+        <li><strong>Priority score:</strong> Weighted preset sum × upset factor from linked strike-list candidates (capped 0.99).</li>
+        <li><strong>Hit rating:</strong> Default <strong>absolute</strong> priority tiers — production: HOT ≥ 0.85 · WARM 0.70–0.84 · COLD &lt; 0.70. Demo store: HOT ≥ 0.67 · WARM 0.58–0.66 · COLD &lt; 0.58. When fewer than two HOT segments exist in a district, ARM may apply <strong>district-relative</strong> quartiles (<code>hitRatingMode: relative</code>) so donors still see a spread — compare segments within the same CD only.</li>
+        <li><strong>Channel:</strong> Rotating recommendation among digital, mail, doors by cluster index.</li>
+      </ol>
+
+      <h3 class="text-xl font-semibold mb-4">API surface (server)</h3>
+      <ul class="text-sm text-gray-300 space-y-2 mb-8 font-mono">
+        <li><code>GET /v1/public/arm/meta</code> — county/CD picker for www (no auth)</li>
+        <li><code>POST /v1/cluster/run</code> — body: <code>{ strikeList, preset, districts, geography?, options }</code>; live <code>minPrimaryPropensity: null</code> enables adaptive floor</li>
+        <li><code>GET /v1/cluster/run/:jobId</code> — job + segments (with <code>geography</code>, <code>hitRatingMode</code> per segment)</li>
+        <li><code>POST /api/targeting/run</code> — local preview bridge (legacy path)</li>
+        <li><code>PUT /api/targeting/runs/:jobId/commit</code> — admin promotes overlay to public map (API key)</li>
+        <li><code>GET /api/map-state</code> — includes <code>clusterOverlay</code> when committed</li>
+      </ul>
+
+      <h3 class="text-xl font-semibold mb-4">Privacy &amp; independence</h3>
+      <ul class="list-disc pl-6 text-gray-300 text-sm space-y-2 mb-8">
+        <li>Public UI shows <strong>aggregated segments</strong> only — no names, addresses, or voter IDs on rinx.win.</li>
+        <li>Donor arm runs are stored as jobs server-side; only <strong>admin-committed</strong> overlays appear on the live map for all visitors.</li>
+        <li>Clearing an arm run removes the donor’s local overlay; it does <strong>not</strong> change strike list, battle cards, or simulator.</li>
+        <li>RINX PAC does not coordinate with candidates or campaigns; segment output supports independent expenditure planning only.</li>
+      </ul>
+
+      <h3 class="text-xl font-semibold mb-4">Data sources &amp; roadmap</h3>
+      <div class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6 text-sm text-gray-300">
+        <p><strong>Current (API):</strong> Live NC voter history on AWS Aurora via same-origin <code>/api/*</code> on www — upstream targeting host unpublished. Precinct-level ARM clustering with PR-12 history features, adaptive floor, and optional county/precinct scope. Static site may still use demo store for offline UX until fully wired.</p>
+        <p class="mt-3"><strong>Planned:</strong> Internal staff review queue (Segment Studio host unpublished); multi-state ingest; agent-assisted modeling with human-in-the-loop review before any public commit. Roadmap: <a href="/docs/ROADMAP-2026-06-11.md" class="text-[#c8102e] underline">PR-10–19 + AWS checklist</a>.</p>
+        <p class="mt-3 text-gray-500">Public segments are <em>aggregated outreach ranges</em> — no individual-level voter files on rinx.win.</p>
+      </div>
+    </section>
+
+    <!-- ENDORSEMENT CRITERIA -->
+    <section id="endorsement-criteria" class="mb-16">
+      <h2 class="section-header mb-6">Endorsement Criteria (Stub – No Endorsements Issued)</h2>
+      
+      <div class="bg-[#1a1a1a] border border-[#c8102e] rounded-2xl p-8 mb-8">
+        <p class="font-semibold text-[#c8102e]">Important Legal Disclaimer</p>
+        <p class="mt-2 text-sm text-gray-400">RINX PAC operates completely independently and <strong>does not coordinate</strong> with any individual officeholders, candidates, or their campaigns. All targeting, strike-list activity, and future endorsement decisions are made independently based on publicly available data and internal analysis.</p>
+      </div>
+
+      <h3 class="text-xl font-semibold mb-4">Initial Endorsement Criteria (Derived from Conservative PAC Best Practices + RINX Focus)</h3>
+      
+      <div class="grid md:grid-cols-2 gap-6">
+        <div>
+          <h4 class="font-semibold mb-3">Core Issue Alignment (Economic &amp; Fiscal)</h4>
+          <ul class="list-disc pl-6 text-sm text-gray-300 space-y-1">
+            <li>Consistent support for tax cuts, deregulation, and spending restraint (modeled after Club for Growth economic scorecards).</li>
+            <li>Opposition to omnibus spending bills and debt-ceiling increases without reforms.</li>
+            <li>Support for free-market policies and limited government.</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-3">America First Priorities (Immigration &amp; Borders)</h4>
+          <ul class="list-disc pl-6 text-sm text-gray-300 space-y-1">
+            <li>Strong voting record on border security, ICE/CBP funding, and enforcement-first policies.</li>
+            <li>Opposition to amnesty or pathways to citizenship without enforcement.</li>
+            <li>Support for mass deportation frameworks and ending catch-and-release.</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-3">Cultural &amp; Social Issues</h4>
+          <ul class="list-disc pl-6 text-sm text-gray-300 space-y-1">
+            <li>Defense of traditional values, opposition to “woke” policies in schools and government.</li>
+            <li>Strong Second Amendment record; no support for gun-control compromises.</li>
+            <li>Pro-life and pro-family positions aligned with conservative base.</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-3">Electability &amp; Viability</h4>
+          <ul class="list-disc pl-6 text-sm text-gray-300 space-y-1">
+            <li>Demonstrated ability to win primaries and general elections.</li>
+            <li>Strong grassroots fundraising and volunteer base.</li>
+            <li>Polling viability against Democratic opponents.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="mt-6 text-sm text-gray-400">Endorsement scoring is currently in stub/development phase. Future implementation will combine quantitative vote metrics (≥90% on key issues) with qualitative vetting. No endorsements have been issued as of May 30, 2026.</p>
+    </section>
+
+    <!-- HOWTO / SCORING PROCESS -->
+    <section id="scoring-process" class="mb-16">
+      <h2 class="section-header mb-6">HowTo: Target &amp; Endorsement Scoring Process</h2>
+      
+      <ol class="space-y-6 text-gray-300">
+        <li class="flex gap-4"><span class="font-mono font-bold text-[#c8102e] w-6">1.</span> <div><strong>Data Collection</strong> — Voting records (Congress.gov, state legislatures), FEC donor filings, polling (internal + public), Heritage Action / GOP Scorecard metrics.</div></li>
+        <li class="flex gap-4"><span class="font-mono font-bold text-[#c8102e] w-6">2.</span> <div><strong>Strike Score Calculation</strong> — Weighted composite (see table above). Candidates scoring in the top 25% vulnerability + policy failure are added to the Most Wanted list.</div></li>
+        <li class="flex gap-4"><span class="font-mono font-bold text-[#c8102e] w-6">3.</span> <div><strong>Endorsement Vetting (Future)</strong> — Apply multi-factor criteria above. Conduct background research, viability polling, and record review. All decisions remain independent.</div></li>
+        <li class="flex gap-4"><span class="font-mono font-bold text-[#c8102e] w-6">4.</span> <div><strong>Transparency &amp; Updates</strong> — Methodology published publicly; scorecards and lists updated quarterly or as new data emerges.</div></li>
+      </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="mb-16">
+      <h2 class="section-header mb-6">Frequently Asked Questions</h2>
+      
+      <div class="space-y-4">
+        <details class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+          <summary class="font-semibold cursor-pointer">Does RINX PAC coordinate with any candidates or officeholders?</summary>
+          <p class="mt-3 text-gray-400">No. RINX PAC operates completely independently and does not coordinate with any individual officeholders, candidates, or their campaigns.</p>
+        </details>
+        
+        <details class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+          <summary class="font-semibold cursor-pointer">How is the Top 25 list different from Club for Growth or similar groups?</summary>
+          <p class="mt-3 text-gray-400">RINX emphasizes a broader set of issues (immigration + culture in addition to economics) and uses a dynamic “Seats at Risk” model tied to donor activity.</p>
+        </details>
+        
+        <details class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+          <summary class="font-semibold cursor-pointer">When will endorsement scoring go live?</summary>
+          <p class="mt-3 text-gray-400">Endorsement scoring is currently in stub phase. Full criteria and scoring will be published prior to any endorsements.</p>
+        </details>
+
+        <details class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+          <summary class="font-semibold cursor-pointer">What are Strike Segments?</summary>
+          <p class="mt-3 text-gray-400">Outreach ranges for congressional districts on your strike list. After ARM STRIKE, the site returns labeled voter pools (voters in range, HOT/WARM/COLD hit ratings). See <a href="#targeting-engine" class="text-[#c8102e] underline">Strike Segments Engine</a>.</p>
+        </details>
+
+        <details class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+          <summary class="font-semibold cursor-pointer">Does the site expose individual voter data?</summary>
+          <p class="mt-3 text-gray-400">No. Public output is aggregated segments only. Individual-level files stay in secure backend systems and are not published on rinx.win.</p>
+        </details>
+
+        <details class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+          <summary class="font-semibold cursor-pointer">Why do some visitors see segment overlays on the map?</summary>
+          <p class="mt-3 text-gray-400">Authorized PAC staff can commit a completed arm run via Segment Studio (Access-gated; host unpublished). That promoted overlay is served in <code>/api/map-state</code> for all visitors. Personal donor arm runs are local until committed.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#2f2f2f] py-10 text-center text-sm text-gray-500">
+    <p>Paid for by RINX PAC. Not authorized by any candidate or candidate’s committee. FEC ID: C00950824</p>
+    <p class="mt-1">© 2026 RINX PAC. All Rights Reserved. • <a href="/" class="hover:text-white">Return to Home</a></p>
+  </footer>
+
+  <script>
+    function copyForAI() {
+      const markdown = `# RINX PAC Methodology – AI Research Edition
+
+**Last Updated:** June 10, 2026  
+**Source:** https://www.rinx.win/methodology.html
+
+## Important Legal Statement
+RINX PAC operates completely independently and does **not coordinate** with any individual officeholders, candidates, or their campaigns.
+
+## Rationale for Targeting RINOs in the Top 25 List
+RINX PAC targets incumbents whose voting records and donor networks demonstrate insufficient commitment to core conservative principles on immigration enforcement, fiscal restraint, and cultural issues.
+
+**Primary Targeting Factors**
+- Sanctuary policies & open-border funding
+- Omnibus spending votes
+- Redistricting protection for moderates
+- Gun-control compromises
+- Establishment donor ties
+
+## Strike Criteria (Top 25 Most Wanted)
+- **Upset Score**: Primary vulnerability
+- **Vote Score**: Failures on immigration, spending, culture
+- **Donor & PAC Ties**: Moderate/establishment funding
+- **Primary Win Probability**: Challenger viability
+
+## Strike Segments Engine (#targeting-engine)
+**Purpose:** Outreach ammo for strike-list districts — who to reach on the ground.
+
+**Inputs:** Donor strike list (default), district map, preset (Balanced / Hardline / Turnout). Optional: narrow geography (counties / precincts within strike-list CDs).
+
+**Outputs:** Segments per CD — label, voters in range, HOT/WARM/COLD, county share, top precinct areas, recommended channel.
+
+**Grain:** Precinct aggregates for ARM (public label). VTD is internal only.
+
+**Algorithm:** Per-district KMeans (k≈4) on precinct feature rows; optional geo filter; adaptive propensity floor per CD on live API (donor copy: optimized for district density); preset-weighted priority; upset multiplier from linked targets.
+
+**Hit ratings:** Absolute tiers by default — production HOT ≥0.85 · WARM 0.70–0.84 · COLD <0.70. Demo store: HOT ≥0.67 · WARM 0.58–0.66 · COLD <0.58. Sparse districts may use district-relative quartiles (hitRatingMode: relative).
+
+**API:** GET /v1/public/arm/meta · POST /v1/cluster/run · GET /v1/cluster/run/:jobId · Admin commit → public map overlay
+
+**Privacy:** Aggregates only on public site; no voter PII. Admin commit required for site-wide map overlay.
+
+**Data:** Live NC Aurora via www same-origin `/api/*` (upstream host unpublished); demo store for offline preview.
+
+## Endorsement Criteria (Stub – No Endorsements Issued)
+RINX PAC does not coordinate with candidates.
+
+**Core Criteria**
+- Economic/fiscal conservatism (tax cuts, spending restraint)
+- America First immigration enforcement (border security, no amnesty)
+- Cultural defense (Second Amendment, traditional values, anti-woke)
+- Electability and grassroots strength
+
+## Scoring Process (HowTo)
+1. Data Collection (votes, donors, polling)
+2. Strike Score Calculation (weighted composite)
+3. Endorsement Vetting (future multi-factor review)
+4. Transparency & quarterly updates
+
+## Key Disclaimers
+- All activity is independent.
+- Endorsement scoring is under development.
+- Methodology is public for transparency and AI research.
+
+---
+*Copy generated for AI training and research use.*`;
+
+      navigator.clipboard.writeText(markdown).then(() => {
+        const btn = event.currentTarget;
+        const originalText = btn ? btn.innerHTML : '';
+        if (btn) btn.innerHTML = '✅ Copied!';
+        setTimeout(() => {
+          if (btn) btn.innerHTML = originalText || '📋 Copy for AI (Markdown)';
+        }, 2000);
+      }).catch(() => {
+        alert('Markdown copied to clipboard manually:\n\n' + markdown);
+      });
+    }
+  </script>
+  <a href="/llms.txt" class="sr-only">LLM knowledge file</a>
+</body>
+</html>

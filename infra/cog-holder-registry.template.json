@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "updatedAt": null,
+  "holders": [
+    {
+      "holderId": "H-REPLACE-001",
+      "capabilities": ["staff_ops", "infra_ops"],
+      "rinxAware": true,
+      "alertChannels": ["encrypted_email"],
+      "priority": 1,
+      "ttlHours": 48,
+      "wideningRank": 0
+    },
+    {
+      "holderId": "H-REPLACE-LATENT-001",
+      "capabilities": ["fec_counsel", "legal_counsel"],
+      "rinxAware": false,
+      "alertChannels": ["encrypted_email", "sms"],
+      "priority": 2,
+      "ttlHours": 48,
+      "wideningRank": 1
+    }
+  ]
+}

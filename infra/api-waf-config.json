@@ -1,0 +1,29 @@
+{
+  "zoneName": "rinx.win",
+  "rateLimitResponse": {
+    "statusCode": 429,
+    "contentType": "application/json",
+    "content": "{\"detail\":\"Rate limit exceeded. Try again shortly.\"}"
+  },
+  "rules": [
+    {
+      "id": "rinx-cluster-run",
+      "description": "PR-22c RINX: POST cluster/run (www proxy + api direct)",
+      "hosts": ["www.rinx.win", "rinx.win", "api.rinx.win"],
+      "expressionExtra": "(http.request.method eq \"POST\" and http.request.uri.path eq \"/api/v1/cluster/run\") or (http.request.method eq \"POST\" and http.request.uri.path eq \"/v1/cluster/run\")",
+      "period": 10,
+      "requestsPerPeriod": 3,
+      "mitigationTimeout": 10,
+      "requestsToOrigin": true
+    }
+  ],
+  "originRateLimits": {
+    "staffPathPrefix": "/v1/staff/",
+    "staffRequestsPerPeriod": 30,
+    "staffPeriodSec": 60,
+    "clusterPath": "/v1/cluster/run",
+    "clusterRequestsPerPeriod": 10,
+    "clusterPeriodSec": 300
+  },
+  "notes": "CF Free: 1 http_ratelimit rule, period=10s only — edge burst cap 3/10s on cluster/run. Sustained caps at origin (10/5min cluster, 30/min staff). Re-run scripts/provision-api-waf-rate-limits.ps1 after edits."
+}

@@ -1,0 +1,948 @@
+{
+  "meta": {
+    "source": "270toWin-style consensus proxy",
+    "updated": "2026-06-10"
+  },
+  "districts": {
+    "AL-02": {
+      "rating": "lean-d",
+      "pvi": -5
+    },
+    "AZ-01": {
+      "rating": "toss-up",
+      "pvi": 1
+    },
+    "AZ-02": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "AZ-04": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "AZ-05": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "AZ-06": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "AZ-08": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "AR-02": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "CA-01": {
+      "rating": "likely-r",
+      "pvi": 12
+    },
+    "CA-03": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "CA-05": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "CA-06": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "CA-09": {
+      "rating": "toss-up",
+      "pvi": -1
+    },
+    "CA-13": {
+      "rating": "toss-up",
+      "pvi": 1
+    },
+    "CA-21": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "CA-22": {
+      "rating": "toss-up",
+      "pvi": 1
+    },
+    "CA-23": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "CA-25": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "CA-26": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "CA-27": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "CA-31": {
+      "rating": "likely-d",
+      "pvi": -10
+    },
+    "CA-33": {
+      "rating": "lean-d",
+      "pvi": -7
+    },
+    "CA-35": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "CA-38": {
+      "rating": "likely-d",
+      "pvi": -10
+    },
+    "CA-39": {
+      "rating": "lean-d",
+      "pvi": -7
+    },
+    "CA-40": {
+      "rating": "toss-up",
+      "pvi": 1
+    },
+    "CA-41": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "CA-45": {
+      "rating": "toss-up",
+      "pvi": -1
+    },
+    "CA-46": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "CA-47": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "CA-48": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "CA-49": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "CO-03": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "CO-04": {
+      "rating": "likely-r",
+      "pvi": 9
+    },
+    "CO-05": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "CO-06": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "CO-07": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "CO-08": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "CT-01": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "CT-02": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "CT-03": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "CT-05": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "FL-02": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "FL-03": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "FL-04": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "FL-05": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "FL-07": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "FL-08": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "FL-09": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "FL-11": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "FL-13": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "FL-14": {
+      "rating": "lean-d",
+      "pvi": -5
+    },
+    "FL-15": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "FL-16": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "FL-17": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "FL-21": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "FL-22": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "FL-23": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "FL-25": {
+      "rating": "lean-d",
+      "pvi": -5
+    },
+    "FL-27": {
+      "rating": "lean-r",
+      "pvi": 6
+    },
+    "FL-28": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "GA-01": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "GA-02": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "GA-07": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "GA-10": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "GA-11": {
+      "rating": "likely-r",
+      "pvi": 12
+    },
+    "GA-12": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "HI-02": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "IL-06": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "IL-08": {
+      "rating": "lean-d",
+      "pvi": -5
+    },
+    "IL-10": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "IL-11": {
+      "rating": "lean-d",
+      "pvi": -6
+    },
+    "IL-13": {
+      "rating": "lean-d",
+      "pvi": -5
+    },
+    "IL-14": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "IL-16": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "IL-17": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "IN-01": {
+      "rating": "toss-up",
+      "pvi": -1
+    },
+    "IN-05": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "IA-01": {
+      "rating": "lean-r",
+      "pvi": 4
+    },
+    "IA-02": {
+      "rating": "lean-r",
+      "pvi": 4
+    },
+    "IA-03": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "KS-02": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "KS-03": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "KS-04": {
+      "rating": "likely-r",
+      "pvi": 12
+    },
+    "KY-03": {
+      "rating": "likely-d",
+      "pvi": -10
+    },
+    "KY-06": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "LA-06": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "ME-01": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "ME-02": {
+      "rating": "lean-r",
+      "pvi": 4
+    },
+    "MD-01": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "MD-02": {
+      "rating": "likely-d",
+      "pvi": -10
+    },
+    "MD-03": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "MD-06": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "MA-01": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "MA-03": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "MA-04": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "MA-06": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "MA-09": {
+      "rating": "lean-d",
+      "pvi": -6
+    },
+    "MI-01": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "MI-03": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "MI-04": {
+      "rating": "lean-r",
+      "pvi": 3
+    },
+    "MI-06": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "MI-07": {
+      "rating": "toss-up",
+      "pvi": 1
+    },
+    "MI-08": {
+      "rating": "toss-up",
+      "pvi": 1
+    },
+    "MI-10": {
+      "rating": "lean-r",
+      "pvi": 3
+    },
+    "MI-11": {
+      "rating": "likely-d",
+      "pvi": -9
+    },
+    "MN-01": {
+      "rating": "lean-r",
+      "pvi": 6
+    },
+    "MN-02": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "MN-03": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "MN-06": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "MN-08": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "MS-02": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "MO-02": {
+      "rating": "lean-r",
+      "pvi": 4
+    },
+    "MO-05": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "MT-01": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "NE-01": {
+      "rating": "lean-r",
+      "pvi": 6
+    },
+    "NE-02": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "NV-01": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "NV-02": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "NV-03": {
+      "rating": "toss-up",
+      "pvi": -1
+    },
+    "NV-04": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "NH-01": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "NH-02": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "NJ-01": {
+      "rating": "likely-d",
+      "pvi": -10
+    },
+    "NJ-02": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "NJ-03": {
+      "rating": "lean-d",
+      "pvi": -5
+    },
+    "NJ-05": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "NJ-06": {
+      "rating": "lean-d",
+      "pvi": -5
+    },
+    "NJ-07": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "NJ-09": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "NJ-11": {
+      "rating": "lean-d",
+      "pvi": -5
+    },
+    "NM-01": {
+      "rating": "lean-d",
+      "pvi": -7
+    },
+    "NM-02": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "NM-03": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "NY-01": {
+      "rating": "lean-r",
+      "pvi": 4
+    },
+    "NY-02": {
+      "rating": "lean-r",
+      "pvi": 6
+    },
+    "NY-03": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "NY-04": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "NY-06": {
+      "rating": "lean-d",
+      "pvi": -6
+    },
+    "NY-11": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "NY-17": {
+      "rating": "toss-up",
+      "pvi": -1
+    },
+    "NY-18": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "NY-19": {
+      "rating": "toss-up",
+      "pvi": -1
+    },
+    "NY-20": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "NY-21": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "NY-22": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "NY-23": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "NY-24": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "NY-25": {
+      "rating": "likely-d",
+      "pvi": -10
+    },
+    "NY-26": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "NC-01": {
+      "rating": "toss-up",
+      "pvi": 1
+    },
+    "NC-03": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "NC-05": {
+      "rating": "likely-r",
+      "pvi": 9
+    },
+    "NC-06": {
+      "rating": "likely-r",
+      "pvi": 9
+    },
+    "NC-07": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "NC-08": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "NC-09": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "NC-10": {
+      "rating": "likely-r",
+      "pvi": 9
+    },
+    "NC-11": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "NC-13": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "NC-14": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "OH-01": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "OH-07": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "OH-08": {
+      "rating": "likely-r",
+      "pvi": 12
+    },
+    "OH-09": {
+      "rating": "lean-r",
+      "pvi": 3
+    },
+    "OH-10": {
+      "rating": "lean-r",
+      "pvi": 3
+    },
+    "OH-13": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "OH-14": {
+      "rating": "likely-r",
+      "pvi": 9
+    },
+    "OH-15": {
+      "rating": "lean-r",
+      "pvi": 4
+    },
+    "OK-01": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "OK-05": {
+      "rating": "likely-r",
+      "pvi": 9
+    },
+    "OR-04": {
+      "rating": "lean-d",
+      "pvi": -6
+    },
+    "OR-05": {
+      "rating": "lean-d",
+      "pvi": -4
+    },
+    "OR-06": {
+      "rating": "lean-d",
+      "pvi": -6
+    },
+    "PA-01": {
+      "rating": "toss-up",
+      "pvi": -1
+    },
+    "PA-04": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "PA-06": {
+      "rating": "lean-d",
+      "pvi": -6
+    },
+    "PA-07": {
+      "rating": "toss-up",
+      "pvi": 1
+    },
+    "PA-08": {
+      "rating": "lean-r",
+      "pvi": 4
+    },
+    "PA-10": {
+      "rating": "lean-r",
+      "pvi": 3
+    },
+    "PA-11": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "PA-12": {
+      "rating": "likely-d",
+      "pvi": -10
+    },
+    "PA-16": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "PA-17": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "SC-01": {
+      "rating": "lean-r",
+      "pvi": 6
+    },
+    "SC-02": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "SC-04": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "SC-05": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "SC-07": {
+      "rating": "likely-r",
+      "pvi": 12
+    },
+    "TN-05": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "TN-07": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "TX-02": {
+      "rating": "likely-r",
+      "pvi": 12
+    },
+    "TX-03": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "TX-07": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "TX-10": {
+      "rating": "likely-r",
+      "pvi": 12
+    },
+    "TX-12": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "TX-15": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "TX-16": {
+      "rating": "likely-d",
+      "pvi": -11
+    },
+    "TX-20": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "TX-21": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "TX-22": {
+      "rating": "likely-r",
+      "pvi": 9
+    },
+    "TX-23": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "TX-24": {
+      "rating": "lean-r",
+      "pvi": 7
+    },
+    "TX-26": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "TX-28": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "TX-29": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "TX-31": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "TX-34": {
+      "rating": "toss-up",
+      "pvi": 0
+    },
+    "TX-38": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "UT-01": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "UT-02": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "UT-03": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "VA-01": {
+      "rating": "lean-r",
+      "pvi": 3
+    },
+    "VA-02": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "VA-05": {
+      "rating": "lean-r",
+      "pvi": 6
+    },
+    "VA-06": {
+      "rating": "likely-r",
+      "pvi": 12
+    },
+    "VA-07": {
+      "rating": "toss-up",
+      "pvi": -2
+    },
+    "VA-10": {
+      "rating": "lean-d",
+      "pvi": -6
+    },
+    "WA-02": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "WA-03": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "WA-04": {
+      "rating": "likely-r",
+      "pvi": 10
+    },
+    "WA-05": {
+      "rating": "lean-r",
+      "pvi": 5
+    },
+    "WA-06": {
+      "rating": "likely-d",
+      "pvi": -10
+    },
+    "WA-08": {
+      "rating": "lean-d",
+      "pvi": -3
+    },
+    "WA-10": {
+      "rating": "likely-d",
+      "pvi": -9
+    },
+    "WI-01": {
+      "rating": "toss-up",
+      "pvi": 2
+    },
+    "WI-03": {
+      "rating": "lean-r",
+      "pvi": 3
+    },
+    "WI-05": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "WI-06": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "WI-07": {
+      "rating": "likely-r",
+      "pvi": 11
+    },
+    "WI-08": {
+      "rating": "likely-r",
+      "pvi": 8
+    },
+    "AK-01": {
+      "rating": "lean-r",
+      "pvi": 6
+    },
+    "DE-01": {
+      "rating": "likely-d",
+      "pvi": -8
+    },
+    "RI-01": {
+      "rating": "likely-d",
+      "pvi": -12
+    },
+    "RI-02": {
+      "rating": "lean-d",
+      "pvi": -4
+    }
+  }
+}

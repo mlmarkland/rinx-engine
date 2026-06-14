@@ -1,0 +1,9 @@
+{
+  "hostname": "ops.rinx.win",
+  "applicationName": "RINX Ops Studio",
+  "sessionDuration": "24h",
+  "emailDomains": ["rinx.win"],
+  "allowEmails": [],
+  "zoneName": "rinx.win",
+  "notes": "PR-22b Cloudflare Access allowlist. Add contractor emails to allowEmails; re-run provision-ops-cloudflare-access.ps1."
+}

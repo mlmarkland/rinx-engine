@@ -1,0 +1,49 @@
+name: Engineering task
+description: Roadmap / LATEST-STATUS work item (Task 13, PR-12.5, PR-17, …)
+title: "[Task] "
+labels: ["type:task", "status:ready", "source:manual"]
+body:
+  - type: markdown
+    values:
+      - value: |
+          Link to `infra/LATEST-STATUS.json` step. Use a `queue:*` label when creating the issue.
+
+  - type: input
+    id: step_id
+    attributes:
+      label: Step ID
+      placeholder: "pr-1a-2-metrics-failure-loop | pr-12.5 | pr-17-donor-ingest"
+    validations:
+      required: true
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal (one paragraph)
+    validations:
+      required: true
+
+  - type: textarea
+    id: exit_criteria
+    attributes:
+      label: Exit criteria / tests
+      placeholder: "e.g. node scripts/test-www-flows.mjs green; agency-metrics.js ships"
+    validations:
+      required: true
+
+  - type: textarea
+    id: spec_links
+    attributes:
+      label: Spec / plan paths in repo
+      placeholder: "docs/superpowers/plans/..."
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P0
+        - P1
+        - P2
+    validations:
+      required: true

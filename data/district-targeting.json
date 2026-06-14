@@ -1,0 +1,603 @@
+{
+  "meta": {
+    "source": "top25rinos.json",
+    "updated": "2026-06-11",
+    "congress": 118
+  },
+  "byCandidateId": {
+    "1": {
+      "id": 1,
+      "name": "Susan Collins",
+      "state": "ME",
+      "chamber": "U.S. Senate",
+      "upset": 0.89,
+      "targetScope": "state-senate",
+      "targetDistricts": [
+        "ME-02"
+      ],
+      "district": null
+    },
+    "2": {
+      "id": 2,
+      "name": "Maria Elvira Salazar",
+      "state": "FL",
+      "chamber": "U.S. House",
+      "upset": 0.87,
+      "targetScope": "district",
+      "targetDistricts": [
+        "FL-27"
+      ],
+      "district": "FL-27"
+    },
+    "3": {
+      "id": 3,
+      "name": "Ken Calvert",
+      "state": "CA",
+      "chamber": "U.S. House",
+      "upset": 0.82,
+      "targetScope": "district",
+      "targetDistricts": [
+        "CA-41"
+      ],
+      "district": "CA-41"
+    },
+    "4": {
+      "id": 4,
+      "name": "Larry Bucshon",
+      "state": "IN",
+      "chamber": "U.S. House",
+      "upset": 0.83,
+      "targetScope": "district",
+      "targetDistricts": [
+        "IN-08"
+      ],
+      "district": "IN-08"
+    },
+    "5": {
+      "id": 5,
+      "name": "Shane Massey",
+      "state": "SC",
+      "chamber": "State Senate",
+      "upset": 0.85,
+      "targetScope": "state-leg",
+      "targetDistricts": [
+        "SC-01",
+        "SC-02",
+        "SC-04"
+      ],
+      "district": null
+    },
+    "6": {
+      "id": 6,
+      "name": "Rodric Bray",
+      "state": "IN",
+      "chamber": "State Senate",
+      "upset": 0.83,
+      "targetScope": "state-leg",
+      "targetDistricts": [
+        "IN-05",
+        "IN-02",
+        "IN-04"
+      ],
+      "district": null
+    },
+    "8": {
+      "id": 8,
+      "name": "Mike Kelly",
+      "state": "PA",
+      "chamber": "U.S. House",
+      "upset": 0.77,
+      "targetScope": "district",
+      "targetDistricts": [
+        "PA-16"
+      ],
+      "district": "PA-16"
+    },
+    "9": {
+      "id": 9,
+      "name": "Ann Wagner",
+      "state": "MO",
+      "chamber": "U.S. House",
+      "upset": 0.75,
+      "targetScope": "district",
+      "targetDistricts": [
+        "MO-02"
+      ],
+      "district": "MO-02"
+    },
+    "10": {
+      "id": 10,
+      "name": "David Schweikert",
+      "state": "AZ",
+      "chamber": "U.S. House",
+      "upset": 0.74,
+      "targetScope": "district",
+      "targetDistricts": [
+        "AZ-01"
+      ],
+      "district": "AZ-01"
+    },
+    "11": {
+      "id": 11,
+      "name": "Mike Simpson",
+      "state": "ID",
+      "chamber": "U.S. House",
+      "upset": 0.73,
+      "targetScope": "district",
+      "targetDistricts": [
+        "ID-02"
+      ],
+      "district": "ID-02"
+    },
+    "12": {
+      "id": 12,
+      "name": "Chris Smith",
+      "state": "NJ",
+      "chamber": "U.S. House",
+      "upset": 0.72,
+      "targetScope": "district",
+      "targetDistricts": [
+        "NJ-04"
+      ],
+      "district": "NJ-04"
+    },
+    "13": {
+      "id": 13,
+      "name": "Greg Pence",
+      "state": "IN",
+      "chamber": "U.S. House",
+      "upset": 0.71,
+      "targetScope": "district",
+      "targetDistricts": [
+        "IN-06"
+      ],
+      "district": "IN-06"
+    },
+    "14": {
+      "id": 14,
+      "name": "Victoria Spartz",
+      "state": "IN",
+      "chamber": "U.S. House",
+      "upset": 0.7,
+      "targetScope": "district",
+      "targetDistricts": [
+        "IN-05"
+      ],
+      "district": "IN-05"
+    },
+    "15": {
+      "id": 15,
+      "name": "Jim Lucas",
+      "state": "IN",
+      "chamber": "State House",
+      "upset": 0.69,
+      "targetScope": "state-leg",
+      "targetDistricts": [
+        "IN-05",
+        "IN-02",
+        "IN-04"
+      ],
+      "district": null
+    },
+    "16": {
+      "id": 16,
+      "name": "Mitch Carmichael",
+      "state": "WV",
+      "chamber": "State Senate",
+      "upset": 0.68,
+      "targetScope": "state-leg",
+      "targetDistricts": [
+        "WV-02",
+        "WV-01"
+      ],
+      "district": null
+    },
+    "17": {
+      "id": 17,
+      "name": "Mark Obenshain",
+      "state": "VA",
+      "chamber": "State Senate",
+      "upset": 0.67,
+      "targetScope": "state-leg",
+      "targetDistricts": [
+        "VA-02",
+        "VA-01",
+        "VA-05"
+      ],
+      "district": null
+    },
+    "18": {
+      "id": 18,
+      "name": "John Braun",
+      "state": "WA",
+      "chamber": "State Senate",
+      "upset": 0.66,
+      "targetScope": "state-leg",
+      "targetDistricts": [
+        "WA-03",
+        "WA-05",
+        "WA-04"
+      ],
+      "district": null
+    },
+    "21": {
+      "id": 21,
+      "name": "Rodney Davis",
+      "state": "IL",
+      "chamber": "U.S. House",
+      "upset": 0.64,
+      "targetScope": "district",
+      "targetDistricts": [
+        "IL-13"
+      ],
+      "district": "IL-13"
+    },
+    "22": {
+      "id": 22,
+      "name": "Tom Reed",
+      "state": "NY",
+      "chamber": "U.S. House",
+      "upset": 0.63,
+      "targetScope": "district",
+      "targetDistricts": [
+        "NY-23"
+      ],
+      "district": "NY-23"
+    },
+    "23": {
+      "id": 23,
+      "name": "Peter King",
+      "state": "NY",
+      "chamber": "U.S. House",
+      "upset": 0.62,
+      "targetScope": "district",
+      "targetDistricts": [
+        "NY-02"
+      ],
+      "district": "NY-02"
+    },
+    "24": {
+      "id": 24,
+      "name": "Jeff Fortenberry",
+      "state": "NE",
+      "chamber": "U.S. House",
+      "upset": 0.61,
+      "targetScope": "district",
+      "targetDistricts": [
+        "NE-01"
+      ],
+      "district": "NE-01"
+    },
+    "25": {
+      "id": 25,
+      "name": "Mike Braun",
+      "state": "IN",
+      "chamber": "State Senate",
+      "upset": 0.6,
+      "targetScope": "state-leg",
+      "targetDistricts": [
+        "IN-05",
+        "IN-02",
+        "IN-04"
+      ],
+      "district": null
+    },
+    "27": {
+      "id": 27,
+      "name": "Shelley Moore Capito",
+      "state": "WV",
+      "chamber": "U.S. Senate",
+      "upset": 0.77,
+      "targetScope": "state-senate",
+      "targetDistricts": [
+        "WV-02",
+        "WV-01"
+      ],
+      "district": null
+    },
+    "28": {
+      "id": 28,
+      "name": "Brian Fitzpatrick",
+      "state": "PA",
+      "chamber": "U.S. House",
+      "upset": 0.75,
+      "targetScope": "district",
+      "targetDistricts": [
+        "PA-01"
+      ],
+      "district": "PA-01"
+    },
+    "29": {
+      "id": 29,
+      "name": "Gregory Murphy",
+      "state": "NC",
+      "chamber": "U.S. House",
+      "upset": 0.72,
+      "targetScope": "district",
+      "targetDistricts": [
+        "NC-03"
+      ],
+      "district": "NC-03"
+    },
+    "30": {
+      "id": 30,
+      "name": "Chuck Edwards",
+      "state": "NC",
+      "chamber": "U.S. House",
+      "upset": 0.64,
+      "targetScope": "district",
+      "targetDistricts": [
+        "NC-11"
+      ],
+      "district": "NC-11"
+    }
+  },
+  "byDistrict": {
+    "IL-13": {
+      "candidateIds": [
+        21
+      ],
+      "names": [
+        "Rodney Davis"
+      ]
+    },
+    "NY-23": {
+      "candidateIds": [
+        22
+      ],
+      "names": [
+        "Tom Reed"
+      ]
+    },
+    "NY-02": {
+      "candidateIds": [
+        23
+      ],
+      "names": [
+        "Peter King"
+      ]
+    },
+    "NE-01": {
+      "candidateIds": [
+        24
+      ],
+      "names": [
+        "Jeff Fortenberry"
+      ]
+    },
+    "CA-41": {
+      "candidateIds": [
+        3
+      ],
+      "names": [
+        "Ken Calvert"
+      ]
+    },
+    "SC-01": {
+      "candidateIds": [
+        5
+      ],
+      "names": [
+        "Shane Massey"
+      ]
+    },
+    "SC-02": {
+      "candidateIds": [
+        5
+      ],
+      "names": [
+        "Shane Massey"
+      ]
+    },
+    "SC-04": {
+      "candidateIds": [
+        5
+      ],
+      "names": [
+        "Shane Massey"
+      ]
+    },
+    "ME-02": {
+      "candidateIds": [
+        1
+      ],
+      "names": [
+        "Susan Collins"
+      ]
+    },
+    "IN-05": {
+      "candidateIds": [
+        6,
+        25,
+        15,
+        14
+      ],
+      "names": [
+        "Rodric Bray",
+        "Mike Braun",
+        "Jim Lucas",
+        "Victoria Spartz"
+      ]
+    },
+    "IN-02": {
+      "candidateIds": [
+        6,
+        25,
+        15
+      ],
+      "names": [
+        "Rodric Bray",
+        "Mike Braun",
+        "Jim Lucas"
+      ]
+    },
+    "IN-04": {
+      "candidateIds": [
+        6,
+        25,
+        15
+      ],
+      "names": [
+        "Rodric Bray",
+        "Mike Braun",
+        "Jim Lucas"
+      ]
+    },
+    "FL-27": {
+      "candidateIds": [
+        2
+      ],
+      "names": [
+        "Maria Elvira Salazar"
+      ]
+    },
+    "AZ-01": {
+      "candidateIds": [
+        10
+      ],
+      "names": [
+        "David Schweikert"
+      ]
+    },
+    "WV-02": {
+      "candidateIds": [
+        16,
+        27
+      ],
+      "names": [
+        "Mitch Carmichael",
+        "Shelley Moore Capito"
+      ]
+    },
+    "WV-01": {
+      "candidateIds": [
+        16,
+        27
+      ],
+      "names": [
+        "Mitch Carmichael",
+        "Shelley Moore Capito"
+      ]
+    },
+    "IN-08": {
+      "candidateIds": [
+        4
+      ],
+      "names": [
+        "Larry Bucshon"
+      ]
+    },
+    "VA-02": {
+      "candidateIds": [
+        17
+      ],
+      "names": [
+        "Mark Obenshain"
+      ]
+    },
+    "VA-01": {
+      "candidateIds": [
+        17
+      ],
+      "names": [
+        "Mark Obenshain"
+      ]
+    },
+    "VA-05": {
+      "candidateIds": [
+        17
+      ],
+      "names": [
+        "Mark Obenshain"
+      ]
+    },
+    "IN-06": {
+      "candidateIds": [
+        13
+      ],
+      "names": [
+        "Greg Pence"
+      ]
+    },
+    "PA-16": {
+      "candidateIds": [
+        8
+      ],
+      "names": [
+        "Mike Kelly"
+      ]
+    },
+    "ID-02": {
+      "candidateIds": [
+        11
+      ],
+      "names": [
+        "Mike Simpson"
+      ]
+    },
+    "WA-03": {
+      "candidateIds": [
+        18
+      ],
+      "names": [
+        "John Braun"
+      ]
+    },
+    "WA-05": {
+      "candidateIds": [
+        18
+      ],
+      "names": [
+        "John Braun"
+      ]
+    },
+    "WA-04": {
+      "candidateIds": [
+        18
+      ],
+      "names": [
+        "John Braun"
+      ]
+    },
+    "MO-02": {
+      "candidateIds": [
+        9
+      ],
+      "names": [
+        "Ann Wagner"
+      ]
+    },
+    "NJ-04": {
+      "candidateIds": [
+        12
+      ],
+      "names": [
+        "Chris Smith"
+      ]
+    },
+    "PA-01": {
+      "candidateIds": [
+        28
+      ],
+      "names": [
+        "Brian Fitzpatrick"
+      ]
+    },
+    "NC-03": {
+      "candidateIds": [
+        29
+      ],
+      "names": [
+        "Gregory Murphy"
+      ]
+    },
+    "NC-11": {
+      "candidateIds": [
+        30
+      ],
+      "names": [
+        "Chuck Edwards"
+      ]
+    }
+  }
+}

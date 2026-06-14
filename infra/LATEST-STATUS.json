@@ -1,0 +1,145 @@
+{
+  "documentVersion": "1.29.0",
+  "lastUpdated": "2026-06-14T05:25:00Z",
+  "lastUpdatedLocal": "2026-06-14 — Task 12 shipped (PR-12a/b/c); asset 1a-14 live; pendingBattleMapSync TDZ fix",
+  "project": "RINX PAC — rinx.win",
+  "continuityMode": "standby",
+  "productFrame": {
+    "name": "1A Agency Console",
+    "summary": "Voter-facing independent expenditure console with FIND · FIX · FINISH workflow, dual supporter and operator paths, and live North Carolina outreach segmentation.",
+    "publicSpec": "C:\\dev\\rinx\\docs\\superpowers\\specs\\2026-06-14-1a-agency-pinball-loop-design.md",
+    "implementationPlan": "C:\\dev\\rinx\\docs\\superpowers\\plans\\2026-06-14-1a-agency-pinball-loop.md",
+    "contextHandoff": "C:\\dev\\rinx\\docs\\CONTEXT-PORT.md"
+  },
+  "campaignMode": {
+    "active": "campaign-1-primary-2028",
+    "target": "2028 GOP primaries — accountability and challenger support",
+    "guide": "C:\\dev\\rinx\\docs\\CAMPAIGN-MODES.md"
+  },
+  "completedSteps": [
+    "pr-1a-1-agency-loop",
+    "pr-1a-1b-hero-find-cta",
+    "pr-1a-1c-find-kinetic-fx",
+    "pr-1a-1e-attention-loop-timing",
+    "pr-1a-2-finish-portfolio",
+    "pr-1a-4-operator-doctrine",
+    "pr-1a-3-effect-map",
+    "pr-1a-2b-finish-ab",
+    "pr-1a-2c-finish-video",
+    "pr-1a-www-regression-1a12",
+    "pr-1a-2d-www-flow-audit",
+    "pr-12a-supporter-session-api",
+    "pr-12b-paywall-client-ui",
+    "pr-12c-deploy-verify",
+    "pr-cog-violence-continuity",
+    "pr-20d-saved-segments",
+    "pr-22c-waf-rate-limits",
+    "pr-21a-arm-geo",
+    "pr-21b-coi-tier-b",
+    "pr-16-hitl-commit"
+  ],
+  "lastStep": {
+    "id": "pr-12c-deploy-verify",
+    "title": "PR-12c — Deploy Task 12 + live verify",
+    "status": "completed",
+    "completedAt": "2026-06-14T05:25:00Z",
+    "actor": "eng",
+    "notes": "Migration 015 applied; API ECS redeployed (supporterSessions:true); www CF deploy f758442a asset 1a-14; test-supporter-session-api 6/6 via proxy; test-www-flows four-cell matrix green. Hotfix: pendingBattleMapSync hoisted in main.js (TDZ crash on session hydrate)."
+  },
+  "currentStep": {
+    "id": "pr-1a-2-metrics-failure-loop",
+    "title": "Task 13 — Metrics + failure loop",
+    "status": "pending",
+    "actor": "eng",
+    "notes": "Attention timing, drop-off tracking per 1A plan."
+  },
+  "nextStep": {
+    "id": "pr-1a-2-metrics-failure-loop",
+    "title": "Task 13 — Metrics + failure loop",
+    "notes": "Attention timing, drop-off tracking per 1A plan; optional agency-metrics.js batch flush."
+  },
+  "parallelStep": {
+    "id": "pr-17-donor-ingest",
+    "title": "PR-17 — Donor and site-action ingest",
+    "notes": "Closes supporter behavior loop for staff visibility; Summer 2026 target."
+  },
+  "parallelStepAlt": {
+    "id": "pr-16-5-crowd-merge",
+    "title": "PR-16.5 — Reflexive crowd overlay merge",
+    "notes": "Principal lane; feeds EFFECT MAP when ready."
+  },
+  "deferredStep": {
+    "id": "pr-14.2-nocodb-staff",
+    "title": "PR-14.2 — nocoDB staff UX redesign",
+    "notes": "Paused until Markland redesign sign-off."
+  },
+  "continuity": {
+    "spec": "C:\\dev\\rinx\\docs\\superpowers\\specs\\2026-06-16-violence-continuity-cog-design.md",
+    "runbook": "C:\\dev\\rinx\\infra\\COG-RUNBOOK.md",
+    "swarmContract": "C:\\dev\\rinx\\infra\\SWARM-ORCHESTRATOR-CONTRACT.md",
+    "holderRegistrySecret": "rinx/cog-registry",
+    "stateS3Key": "ops/cog/state.json",
+    "traceS3Prefix": "ops/cog/trace",
+    "principalOffline": [
+      "Populate rinx/cog-registry from infra/cog-holder-registry.template.json",
+      "Cron: node scripts/cog-heartbeat.mjs (daily while principal alive)",
+      "Initial: node scripts/cog-publish-trace.mjs"
+    ]
+  },
+  "surfaces": {
+    "www": {
+      "host": "https://www.rinx.win",
+      "hosting": "Cloudflare Pages (rinx-win-main, branch main)",
+      "lastDeployPreview": "f758442a",
+      "assetVersion": "20260614-1a-14",
+      "notes": "Task 12 paywall + supporter session v0 live; patron/mode chips; server ARM gate; test-www-flows.mjs green on production."
+    },
+    "ops": {
+      "host": "https://ops.rinx.win",
+      "hosting": "Cloudflare Pages (rinx-win-main alias rinx-ops-main)",
+      "app": "Segment Studio v0.3.0",
+      "access": "Cloudflare Access — RINX Ops Studio"
+    },
+    "api": {
+      "host": "https://api.rinx.win",
+      "hosting": "ECS Fargate rinx-staging-targeting-api",
+      "supporterRoutes": "/v1/public/supporter/{session,me,verify}",
+      "cogRoutes": "/v1/internal/cog/{status,gates,activate,standby,heartbeat,resolve,widen,satisfy,trace/publish,trace/verify}"
+    }
+  },
+  "sessionRecovery": {
+    "bootstrapOrder": [
+      "C:\\dev\\rinx\\infra\\LATEST-STATUS.json",
+      "C:\\dev\\rinx\\docs\\CONTEXT-PORT.md",
+      "C:\\dev\\rinx\\infra\\COG-RUNBOOK.md",
+      "C:\\dev\\rinx\\infra\\SWARM-ORCHESTRATOR-CONTRACT.md",
+      "C:\\dev\\rinx\\docs\\superpowers\\plans\\2026-06-14-1a-agency-pinball-loop.md",
+      "C:\\dev\\rinx\\docs\\superpowers\\specs\\2026-06-14-operator-doctrine-design.md",
+      "C:\\dev\\rinx\\.grok\\skills\\rinx-pac\\SKILL.md",
+      "C:\\dev\\rinx\\.grok\\rules\\agency-console.md",
+      "C:\\dev\\rinx\\AGENTS.md"
+    ],
+    "contextPort": "C:\\dev\\rinx\\docs\\CONTEXT-PORT.md",
+    "agencyRules": "C:\\dev\\rinx\\.grok\\rules\\agency-console.md",
+    "publishScript": "C:\\dev\\rinx\\scripts\\publish-ops-docs.ps1",
+    "wwwTests": [
+      "node scripts/test-agency-loop.mjs",
+      "node scripts/test-www-flows.mjs",
+      "node scripts/test-mobile-e2e.mjs",
+      "node scripts/test-supporter-session-api.mjs",
+      "node scripts/smoke-www-proxy.mjs",
+      "node scripts/test-map-boot.mjs"
+    ],
+    "issueTracking": {
+      "repo": "mlmarkland/rinx-engine",
+      "guide": ".github/ISSUE_TRACKING.md",
+      "labels": ".github/labels.json",
+      "setupScript": "scripts/setup-github-issues.ps1",
+      "e2eIssueScript": "scripts/file-e2e-issue.mjs"
+    },
+    "continuityTests": [
+      "node scripts/continuity-smoke.mjs",
+      "python -m unittest test_cog_resolver.py"
+    ]
+  }
+}

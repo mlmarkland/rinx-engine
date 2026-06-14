@@ -1,0 +1,167 @@
+{
+  "ok": true,
+  "state": "NC",
+  "congressionalDistricts": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+  ],
+  "countiesByCd": {
+    "01": [
+      "BEAUFORT",
+      "BERTIE",
+      "CAMDEN",
+      "CARTERET",
+      "CHOWAN",
+      "CRAVEN",
+      "CURRITUCK",
+      "DARE",
+      "EDGECOMBE",
+      "GATES",
+      "GRANVILLE",
+      "HALIFAX",
+      "HERTFORD",
+      "HYDE",
+      "MARTIN",
+      "NASH",
+      "NORTHAMPTON",
+      "ONSLOW",
+      "PAMLICO",
+      "PASQUOTANK",
+      "PERQUIMANS",
+      "TYRRELL",
+      "VANCE",
+      "WARREN",
+      "WASHINGTON"
+    ],
+    "02": [
+      "WAKE"
+    ],
+    "03": [
+      "DUPLIN",
+      "GREENE",
+      "JONES",
+      "LENOIR",
+      "ONSLOW",
+      "PITT",
+      "SAMPSON",
+      "WAYNE",
+      "WILSON"
+    ],
+    "04": [
+      "CHATHAM",
+      "DURHAM",
+      "ORANGE",
+      "WAKE"
+    ],
+    "05": [
+      "ALEXANDER",
+      "ALLEGHANY",
+      "ASHE",
+      "CALDWELL",
+      "GUILFORD",
+      "ROCKINGHAM",
+      "STOKES",
+      "SURRY",
+      "WATAUGA",
+      "WILKES"
+    ],
+    "06": [
+      "CABARRUS",
+      "DAVIDSON",
+      "DAVIE",
+      "FORSYTH",
+      "GUILFORD",
+      "ROWAN"
+    ],
+    "07": [
+      "BLADEN",
+      "BRUNSWICK",
+      "COLUMBUS",
+      "CUMBERLAND",
+      "NEW HANOVER",
+      "PENDER",
+      "ROBESON",
+      "SAMPSON"
+    ],
+    "08": [
+      "ANSON",
+      "CABARRUS",
+      "MECKLENBURG",
+      "MONTGOMERY",
+      "RICHMOND",
+      "ROBESON",
+      "SCOTLAND",
+      "STANLY",
+      "UNION"
+    ],
+    "09": [
+      "ALAMANCE",
+      "CHATHAM",
+      "CUMBERLAND",
+      "GUILFORD",
+      "HOKE",
+      "MOORE",
+      "RANDOLPH"
+    ],
+    "10": [
+      "CATAWBA",
+      "FORSYTH",
+      "IREDELL",
+      "LINCOLN",
+      "YADKIN"
+    ],
+    "11": [
+      "AVERY",
+      "BUNCOMBE",
+      "CHEROKEE",
+      "CLAY",
+      "GRAHAM",
+      "HAYWOOD",
+      "HENDERSON",
+      "JACKSON",
+      "MACON",
+      "MADISON",
+      "MCDOWELL",
+      "MITCHELL",
+      "POLK",
+      "SWAIN",
+      "TRANSYLVANIA",
+      "YANCEY"
+    ],
+    "12": [
+      "MECKLENBURG"
+    ],
+    "13": [
+      "CASWELL",
+      "FRANKLIN",
+      "GRANVILLE",
+      "HARNETT",
+      "JOHNSTON",
+      "LEE",
+      "PERSON",
+      "WAKE"
+    ],
+    "14": [
+      "BURKE",
+      "CLEVELAND",
+      "GASTON",
+      "MECKLENBURG",
+      "POLK",
+      "RUTHERFORD"
+    ]
+  },
+  "precinctLabel": "Precinct",
+  "geoHelp": "Select counties within your strike-list districts. Precinct: COUNTY|PRECINCT per line."
+}

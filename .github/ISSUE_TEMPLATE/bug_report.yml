@@ -1,0 +1,83 @@
+name: Bug report
+description: Production or test failure on rinx.win
+title: "[Bug] "
+labels: ["type:bug", "status:triage", "source:manual"]
+body:
+  - type: markdown
+    values:
+      - value: |
+          **Authoritative queue:** `infra/LATEST-STATUS.json` — add a `queue:*` label if this maps to a roadmap step.
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Surface
+      options:
+        - www.rinx.win
+        - api.rinx.win
+        - ops.rinx.win
+        - infra (AWS / CF / Aurora)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - "P0 — blocks principal / donors / live ARM"
+        - "P1 — important this sprint"
+        - "P2 — backlog"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: areas
+    attributes:
+      label: Area (select all that apply)
+      options:
+        - label: mobile
+        - label: patron / verification
+        - label: ARM STRIKE / segments
+        - label: map / geo
+        - label: agency loop (FIND·FIX·FINISH)
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open www on iPhone SE… 2. Tap ARM STRIKE…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: input
+    id: asset_version
+    attributes:
+      label: www asset version (if known)
+      placeholder: "e.g. 20260614-1a-17 — from lazy-bundles.js?v= or Settings"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console / network / Sentry link
+      description: Paste errors, `cluster/run` status, or Sentry issue URL
+
+  - type: input
+    id: status_step
+    attributes:
+      label: LATEST-STATUS step ID (optional)
+      placeholder: "e.g. pr-1a-2-metrics-failure-loop"

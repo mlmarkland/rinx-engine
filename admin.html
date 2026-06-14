@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - RINX PAC</title>
+  <link rel="stylesheet" href="/css/app.css?v=20260615">
+</head>
+<body class="bg-[#0f0f0f] text-white">
+  <div class="max-w-4xl mx-auto p-8">
+    <h1 class="text-3xl font-bold mb-6">RINX PAC Admin Panel</h1>
+
+    <div id="login-screen">
+      <div class="max-w-sm">
+        <input type="password" id="admin-pass" placeholder="Enter admin password" class="w-full bg-[#1a1a1a] border border-[#2f2f2f] rounded-xl px-4 py-3 mb-4">
+        <button onclick="login()" class="w-full bg-[#c8102e] py-3 rounded-xl font-semibold">Login</button>
+      </div>
+    </div>
+
+    <div id="admin-panel" class="hidden space-y-10">
+      <div class="flex justify-between items-center flex-wrap gap-3">
+        <div>
+          <h2 class="text-xl">Admin Tools</h2>
+          <p id="admin-build-info" class="text-xs text-gray-500 mt-1">Build: loading…</p>
+        </div>
+        <button onclick="logout()" class="text-sm px-4 py-2 border border-[#2f2f2f] rounded-lg">Logout</button>
+      </div>
+
+      <section class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+        <h3 class="text-lg font-semibold mb-2">PVI Overrides (live API)</h3>
+        <p class="text-xs text-gray-500 mb-4">Push district PVI overrides to <code>/api/pvi/overrides</code>. Merged into the battle map at runtime.</p>
+        <div class="grid sm:grid-cols-2 gap-3 mb-4">
+          <input type="password" id="api-key" placeholder="X-RINX-API-Key" class="bg-[#0f0f0f] border border-[#2f2f2f] rounded-xl px-4 py-2 text-sm">
+          <button onclick="loadPviOverrides()" class="border border-[#2f2f2f] rounded-xl py-2 text-sm">Reload overrides</button>
+        </div>
+        <div class="flex flex-wrap gap-3 mb-4">
+          <input type="text" id="pvi-cd" placeholder="CD-ID (e.g. IN-08)" class="bg-[#0f0f0f] border border-[#2f2f2f] rounded-xl px-4 py-2 text-sm w-36 uppercase">
+          <input type="number" id="pvi-value" placeholder="PVI (-20 to 20)" class="bg-[#0f0f0f] border border-[#2f2f2f] rounded-xl px-4 py-2 text-sm w-40">
+          <input type="text" id="pvi-note" placeholder="Note (optional)" class="flex-1 min-w-[12rem] bg-[#0f0f0f] border border-[#2f2f2f] rounded-xl px-4 py-2 text-sm">
+          <button onclick="savePviOverride()" class="bg-[#c8102e] px-5 py-2 rounded-xl text-sm font-semibold">Save override</button>
+        </div>
+        <pre id="pvi-status" class="text-xs text-gray-400 mb-3"></pre>
+        <textarea id="pvi-editor" class="w-full h-48 bg-[#0f0f0f] border border-[#2f2f2f] font-mono text-xs p-4 rounded-xl" readonly></textarea>
+      </section>
+
+      <section class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+        <h3 class="text-lg font-semibold mb-2">Strike Segments — commit to public map (PR-8)</h3>
+        <p class="text-xs text-gray-500 mb-4">
+          Promote a completed arm run to the live battle map overlay via
+          <code>PUT /api/targeting/runs/:jobId/commit</code>. Requires the same API key as PVI overrides.
+          Donor arm runs stay private until you commit here.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-4">
+          <button onclick="loadTargetingAdmin()" class="border border-[#2f2f2f] rounded-xl py-2 px-4 text-sm">Reload runs</button>
+          <button onclick="clearSegmentOverlay()" class="border border-[#2f2f2f] rounded-xl py-2 px-4 text-sm text-yellow-300">Clear public overlay</button>
+        </div>
+        <div id="targeting-overlay-status" class="text-xs text-gray-400 mb-3">No overlay loaded.</div>
+        <div class="overflow-x-auto mb-4">
+          <table class="w-full text-left text-xs">
+            <thead>
+              <tr class="text-gray-500 border-b border-[#2f2f2f]">
+                <th class="py-2 pr-3">Job</th>
+                <th class="py-2 pr-3">Completed</th>
+                <th class="py-2 pr-3">Preset</th>
+                <th class="py-2 pr-3">Segments</th>
+                <th class="py-2 pr-3">Districts</th>
+                <th class="py-2">Action</th>
+              </tr>
+            </thead>
+            <tbody id="targeting-runs-body"></tbody>
+          </table>
+        </div>
+        <pre id="targeting-job-preview" class="text-xs text-gray-400 bg-[#0f0f0f] border border-[#2f2f2f] rounded-xl p-4 max-h-48 overflow-auto">Select a run to preview.</pre>
+      </section>
+
+      <section class="bg-[#1a1a1a] border border-[#2f2f2f] rounded-2xl p-6">
+        <h3 class="text-lg font-semibold mb-2">Endorsements (live API)</h3>
+        <p class="text-xs text-gray-500 mb-4">Edit and push to <code>/api/endorsements</code>. Requires API key.</p>
+        <div class="flex flex-wrap gap-3 mb-4">
+          <button onclick="loadEndorsementsAdmin()" class="border border-[#2f2f2f] rounded-xl py-2 px-4 text-sm">Reload</button>
+          <button onclick="saveEndorsementsAdmin()" class="bg-[#c8102e] px-5 py-2 rounded-xl text-sm font-semibold">Save to server</button>
+        </div>
+        <pre id="endorsements-status" class="text-xs text-gray-400 mb-3"></pre>
+        <textarea id="endorsements-editor" class="w-full h-64 bg-[#0f0f0f] border border-[#2f2f2f] font-mono text-xs p-4 rounded-xl"></textarea>
+      </section>
+
+      <section>
+        <h3 class="text-lg font-semibold mb-4">Edit Top 25 RINOs (JSON)</h3>
+        <textarea id="json-editor" class="w-full h-[500px] bg-[#1a1a1a] border border-[#2f2f2f] font-mono text-sm p-4 rounded-2xl"></textarea>
+        <div class="mt-4 flex gap-4">
+          <button onclick="saveAndDownload()" class="px-6 py-3 bg-[#c8102e] rounded-xl font-semibold">Save &amp; Download Updated JSON</button>
+          <button onclick="resetToDefault()" class="px-6 py-3 border border-[#2f2f2f] rounded-xl">Reset to Default</button>
+        </div>
+        <p class="text-xs text-gray-500 mt-3">After downloading, replace top25rinos.json on your server, then run <code>node scripts/enrich-targeting.mjs</code> to refresh district targeting.</p>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const PASSWORD = "rinx2026";
+
+    function login() {
+      if (document.getElementById("admin-pass").value === PASSWORD) {
+        document.getElementById("login-screen").classList.add("hidden");
+        document.getElementById("admin-panel").classList.remove("hidden");
+        loadDefaultJSON();
+        loadBuildInfo();
+        loadPviOverrides();
+        loadTargetingAdmin();
+        loadEndorsementsAdmin();
+      } else {
+        alert("Incorrect password");
+      }
+    }
+
+    function logout() {
+      document.getElementById("admin-panel").classList.add("hidden");
+      document.getElementById("login-screen").classList.remove("hidden");
+      document.getElementById("admin-pass").value = "";
+    }
+
+    function apiKey() {
+      return document.getElementById("api-key").value.trim() || "rinx-dev-key";
+    }
+
+    async function loadBuildInfo() {
+      const el = document.getElementById("admin-build-info");
+      if (!el) return;
+      try {
+        const res = await fetch("/BUILD.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("BUILD.json not found");
+        const build = await res.json();
+        el.textContent = `Build: ${build.release || "rc"} · ${build.builtAt || "—"} · ${build.source || "dev/rinx"}`;
+      } catch (e) {
+        el.textContent = "Build: local dev (no BUILD.json)";
+      }
+    }
+
+    function setPviStatus(msg) {
+      document.getElementById("pvi-status").textContent = msg;
+    }
+
+    async function loadPviOverrides() {
+      try {
+        const res = await fetch("/api/pvi/overrides");
+        const data = await res.json();
+        document.getElementById("pvi-editor").value = JSON.stringify(data, null, 2);
+        const count = Object.keys(data.overrides || {}).length;
+        setPviStatus(`Loaded ${count} override(s)${data.meta?.updated ? ` · updated ${data.meta.updated}` : ""}`);
+      } catch (e) {
+        setPviStatus("Failed to load overrides: " + e.message);
+      }
+    }
+
+    async function savePviOverride() {
+      const cdId = document.getElementById("pvi-cd").value.trim().toUpperCase();
+      const pvi = Number(document.getElementById("pvi-value").value);
+      const note = document.getElementById("pvi-note").value.trim();
+      if (!/^[A-Z]{2}-\d{2}$/.test(cdId)) {
+        alert("CD-ID must look like IN-08");
+        return;
+      }
+      if (!Number.isFinite(pvi)) {
+        alert("Enter a numeric PVI");
+        return;
+      }
+      try {
+        const res = await fetch(`/api/pvi/overrides/${cdId}`, {
+          method: "PATCH",
+          headers: {
+            "Content-Type": "application/json",
+            "X-RINX-API-Key": apiKey()
+          },
+          body: JSON.stringify({ pvi, note })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || res.statusText);
+        setPviStatus(`Saved ${cdId} → PVI ${pvi}`);
+        await loadPviOverrides();
+      } catch (e) {
+        setPviStatus("Save failed: " + e.message);
+      }
+    }
+
+    function loadDefaultJSON() {
+      fetch('top25rinos.json')
+        .then(r => r.text())
+        .then(text => {
+          document.getElementById("json-editor").value = text;
+        })
+        .catch(() => {
+          document.getElementById("json-editor").value = "[]";
+        });
+    }
+
+    function saveAndDownload() {
+      try {
+        const json = document.getElementById("json-editor").value;
+        JSON.parse(json);
+        const blob = new Blob([json], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'top25rinos.json';
+        a.click();
+        URL.revokeObjectURL(url);
+        alert("Updated JSON downloaded. Upload to your server.");
+      } catch (e) {
+        alert("Invalid JSON. Please fix errors.");
+      }
+    }
+
+    function resetToDefault() {
+      if (confirm("Reset to default candidates?")) {
+        loadDefaultJSON();
+      }
+    }
+
+    function setEndorsementsStatus(msg) {
+      document.getElementById("endorsements-status").textContent = msg;
+    }
+
+    async function loadEndorsementsAdmin() {
+      try {
+        const res = await fetch("/api/endorsements");
+        const data = await res.json();
+        const list = Array.isArray(data) ? data : (data.endorsements || []);
+        document.getElementById("endorsements-editor").value = JSON.stringify(list, null, 2);
+        setEndorsementsStatus(`Loaded ${list.length} endorsement(s)`);
+      } catch (e) {
+        setEndorsementsStatus("Failed: " + e.message);
+      }
+    }
+
+    function setTargetingStatus(msg) {
+      document.getElementById("targeting-overlay-status").textContent = msg;
+    }
+
+    function formatTs(iso) {
+      if (!iso) return "—";
+      try {
+        return new Date(iso).toLocaleString();
+      } catch {
+        return iso;
+      }
+    }
+
+    async function loadTargetingAdmin() {
+      const tbody = document.getElementById("targeting-runs-body");
+      const preview = document.getElementById("targeting-job-preview");
+      try {
+        const [overlayRes, runsRes] = await Promise.all([
+          fetch("/api/targeting/overlay", { headers: { "X-RINX-API-Key": apiKey() } }),
+          fetch("/api/targeting/runs", { headers: { "X-RINX-API-Key": apiKey() } })
+        ]);
+        const overlay = await overlayRes.json();
+        const runsData = await runsRes.json();
+        if (!overlayRes.ok) throw new Error(overlay.error || overlayRes.statusText);
+        if (!runsRes.ok) throw new Error(runsData.error || runsRes.statusText);
+
+        const activeId = overlay.activeJobId || null;
+        if (activeId && overlay.activeJob) {
+          const j = overlay.activeJob;
+          setTargetingStatus(
+            `Public overlay: ${activeId} · committed ${formatTs(overlay.committedAt)} · `
+            + `${j.summary?.segmentCount || 0} segments · ${(j.summary?.totalVoters || 0).toLocaleString()} voters · `
+            + `${(j.districts || []).length} districts`
+          );
+        } else {
+          setTargetingStatus("No public segment overlay committed.");
+        }
+
+        const runs = runsData.runs || [];
+        if (!runs.length) {
+          tbody.innerHTML = '<tr><td colspan="6" class="py-4 text-gray-500">No completed arm runs yet. Run smoke test or arm on the site first.</td></tr>';
+          preview.textContent = "No runs to preview.";
+          return;
+        }
+
+        tbody.innerHTML = runs.map((run) => {
+          const isActive = run.jobId === activeId;
+          const seg = run.summary?.segmentCount ?? "—";
+          const dist = (run.districts || []).length;
+          return `<tr class="border-b border-[#2f2f2f] ${isActive ? "bg-[#2a1520]" : ""}">
+            <td class="py-2 pr-3 font-mono">${run.jobId}${isActive ? " ★" : ""}</td>
+            <td class="py-2 pr-3">${formatTs(run.completedAt)}</td>
+            <td class="py-2 pr-3">${run.preset || "balanced"}</td>
+            <td class="py-2 pr-3">${seg}</td>
+            <td class="py-2 pr-3">${dist}</td>
+            <td class="py-2">
+              <button onclick="previewTargetingRun('${run.jobId}')" class="text-xs underline mr-2">Preview</button>
+              <button onclick="commitTargetingRun('${run.jobId}')" class="text-xs bg-[#c8102e] px-2 py-1 rounded ${isActive ? "opacity-60" : ""}" ${isActive ? "disabled" : ""}>Commit</button>
+            </td>
+          </tr>`;
+        }).join("");
+      } catch (e) {
+        setTargetingStatus("Failed to load: " + e.message);
+        tbody.innerHTML = "";
+        preview.textContent = e.message;
+      }
+    }
+
+    async function previewTargetingRun(jobId) {
+      const preview = document.getElementById("targeting-job-preview");
+      try {
+        const res = await fetch(`/api/targeting/run/${jobId}`);
+        const job = await res.json();
+        if (!res.ok) throw new Error(job.error || res.statusText);
+        const top = (job.segments || []).slice(0, 5).map((s) =>
+          `${s.label} · ${s.cdId} · ${(s.voterCount || 0).toLocaleString()} · ${s.hitRating}`
+        );
+        preview.textContent = [
+          `Job: ${job.jobId}`,
+          `Strike list: [${(job.strikeList || []).join(", ")}]`,
+          `Districts: ${(job.districts || []).join(", ")}`,
+          `Summary: ${job.summary?.segmentCount || 0} segments · ${(job.summary?.totalVoters || 0).toLocaleString()} voters`,
+          "",
+          "Top segments:",
+          ...top,
+          (job.segments || []).length > 5 ? `… +${job.segments.length - 5} more` : ""
+        ].join("\n");
+      } catch (e) {
+        preview.textContent = "Preview failed: " + e.message;
+      }
+    }
+
+    async function commitTargetingRun(jobId) {
+      let msg = `Commit ${jobId} to the public battle map overlay?`;
+      try {
+        const res = await fetch(`/api/targeting/run/${jobId}`);
+        const job = await res.json();
+        if (res.ok) {
+          const dist = (job.districts || []).length;
+          const seg = job.summary?.segmentCount || (job.segments || []).length;
+          const voters = (job.summary?.totalVoters || 0).toLocaleString();
+          msg = `Commit ${jobId} to the public battle map?\n\n${dist} districts · ${seg} segments · ${voters} voters in range`;
+        }
+      } catch (e) { /* use default msg */ }
+      if (!confirm(msg)) return;
+      try {
+        const res = await fetch(`/api/targeting/runs/${jobId}/commit`, {
+          method: "PUT",
+          headers: { "X-RINX-API-Key": apiKey() }
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || res.statusText);
+        setTargetingStatus(`Committed ${data.activeJobId} at ${formatTs(data.committedAt)}`);
+        await loadTargetingAdmin();
+      } catch (e) {
+        alert("Commit failed: " + e.message);
+      }
+    }
+
+    async function clearSegmentOverlay() {
+      if (!confirm("Remove the public segment overlay from the battle map?")) return;
+      try {
+        const res = await fetch("/api/targeting/overlay", {
+          method: "DELETE",
+          headers: { "X-RINX-API-Key": apiKey() }
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || res.statusText);
+        setTargetingStatus("Public overlay cleared.");
+        await loadTargetingAdmin();
+      } catch (e) {
+        alert("Clear failed: " + e.message);
+      }
+    }
+
+    async function saveEndorsementsAdmin() {
+      try {
+        const raw = document.getElementById("endorsements-editor").value;
+        const list = JSON.parse(raw);
+        if (!Array.isArray(list)) throw new Error("JSON must be an array");
+        const res = await fetch("/api/endorsements", {
+          method: "PUT",
+          headers: {
+            "Content-Type": "application/json",
+            "X-RINX-API-Key": apiKey()
+          },
+          body: JSON.stringify({ endorsements: list })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || res.statusText);
+        setEndorsementsStatus(`Saved ${data.count} endorsement(s) at ${data.updated}`);
+      } catch (e) {
+        setEndorsementsStatus("Save failed: " + e.message);
+      }
+    }
+  </script>
+</body>
+</html>

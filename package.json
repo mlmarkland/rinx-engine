@@ -1,0 +1,20 @@
+{
+  "name": "rinx-pac-site",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./css/tailwind-src.css -o ./css/tailwind.css --minify",
+    "build:app-css": "node scripts/build-app-css.mjs",
+    "build:deploy": "node scripts/build-deploy.mjs",
+    "build:ops-studio": "node scripts/build-ops-studio.mjs",
+    "deploy:cloudflare": "node scripts/deploy-cloudflare.mjs",
+    "build:geojson": "node scripts/simplify-geojson.mjs",
+    "build:hero-video": "node scripts/encode-hero-video.mjs"
+  },
+  "devDependencies": {
+    "@turf/simplify": "^7.3.5",
+    "autoprefixer": "^10.4.21",
+    "leaflet": "^1.9.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17"
+  }
+}

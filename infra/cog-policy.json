@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "ackTimeoutMinutes": 120,
+  "defaultTtlHours": 48,
+  "deadMan": {
+    "heartbeatIntervalHours": 24,
+    "missThreshold": 3,
+    "autoActivate": true
+  },
+  "breakGlass": {
+    "staffKeyTtlHours": 72,
+    "autoCommitOverlay": false
+  },
+  "alertTemplates": {
+    "continuity_gate_fec_treasurer_sign": "Independent expenditure infrastructure continuity: FEC signatory action required. Gate {gate_id}. Attempt {attempt_id}. TTL {ttl_hours}h.",
+    "continuity_gate_anedot_owner": "Independent expenditure infrastructure continuity: payment processor account action required. Gate {gate_id}. Attempt {attempt_id}.",
+    "continuity_gate_aws_root": "Independent expenditure infrastructure continuity: cloud account owner action required. Gate {gate_id}. Attempt {attempt_id}.",
+    "continuity_gate_cf_account_owner": "Independent expenditure infrastructure continuity: CDN/DNS account owner action required. Gate {gate_id}. Attempt {attempt_id}.",
+    "continuity_gate_banking_pac": "Independent expenditure infrastructure continuity: depository/wire action required. Gate {gate_id}. Attempt {attempt_id}.",
+    "continuity_gate_legal_le": "Independent expenditure infrastructure continuity: legal/law-enforcement liaison required. Gate {gate_id}. Attempt {attempt_id}.",
+    "continuity_gate_staff_key_rotate": "Independent expenditure infrastructure continuity: staff credential rotation required. Gate {gate_id}. Attempt {attempt_id}.",
+    "continuity_gate_default": "Independent expenditure infrastructure continuity: human attestation required. Gate {gate_id}. Attempt {attempt_id}. TTL {ttl_hours}h."
+  },
+  "machinePlaneChecklist": [
+    "curl -sf https://api.rinx.win/v1/health",
+    "curl -sf https://www.rinx.win/api/v1/public/map-state",
+    "node scripts/smoke-www-proxy.mjs",
+    "node scripts/continuity-smoke.mjs"
+  ]
+}

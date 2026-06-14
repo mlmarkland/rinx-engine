@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rinx.win/schemas/cluster-manifest.json",
+  "title": "RINX Strike Segment Manifest",
+  "type": "object",
+  "required": ["jobId", "status", "segments", "summary"],
+  "properties": {
+    "jobId": { "type": "string" },
+    "status": { "enum": ["queued", "running", "complete", "failed"] },
+    "strikeList": { "type": "array", "items": { "type": "integer" } },
+    "preset": { "enum": ["balanced", "hardline", "turnout"] },
+    "districts": { "type": "array", "items": { "type": "string" } },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "totalVoters": { "type": "integer" },
+        "districtCount": { "type": "integer" },
+        "segmentCount": { "type": "integer" },
+        "topSegmentId": { "type": "string" }
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "cdId", "voterCount", "hitRating", "priorityScore", "explain"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "cdId": { "type": "string" },
+          "voterCount": { "type": "integer" },
+          "hitRating": { "enum": ["HOT", "WARM", "COLD"] },
+          "priorityScore": { "type": "number" },
+          "recommendedChannel": { "enum": ["digital", "mail", "doors"] },
+          "linkedCandidates": { "type": "array" },
+          "explain": { "type": "array", "items": { "type": "string" } },
+          "centroid": { "type": "object" }
+        }
+      }
+    },
+    "byDistrict": { "type": "object" }
+  }
+}

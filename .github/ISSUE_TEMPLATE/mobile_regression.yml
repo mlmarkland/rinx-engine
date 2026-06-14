@@ -1,0 +1,66 @@
+name: Mobile regression
+description: iPhone / Android / touch — often patron or ARM path
+title: "[Mobile] "
+labels: ["type:regression", "area:mobile", "status:triage", "source:manual"]
+body:
+  - type: markdown
+    values:
+      - value: |
+          Run before filing: `node scripts/test-mobile-e2e.mjs` and `node scripts/test-www-flows.mjs`
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device / viewport
+      options:
+        - iPhone SE (375×667)
+        - iPhone 12/13/14 (390×844)
+        - iPad
+        - Android phone
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Safari (iOS)
+        - Chrome (mobile)
+        - In-app browser (iMessage / Mail / Twitter)
+        - Playwright (headless)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: flow
+    attributes:
+      label: Broken flow
+      options:
+        - label: agency sort modal / operator role
+        - label: patron verification / bootstrap URL
+        - label: settings drawer
+        - label: Top 25 / strike list
+        - label: ARM STRIKE → FINISH
+        - label: battle map
+        - label: donate / Anedot return
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Repro steps
+    validations:
+      required: true
+
+  - type: textarea
+    id: patron_state
+    attributes:
+      label: Patron state (from Settings drawer)
+      placeholder: "Operator console? ✓ Patron? Live ammunition or Preview?"
+
+  - type: textarea
+    id: test_output
+    attributes:
+      label: Playwright output (paste if run)
+      render: shell
