@@ -44,16 +44,20 @@ Manifest: [`.github/roadmap-items.json`](roadmap-items.json)
 | Feature | Status |
 |---------|--------|
 | **Repo ↔ Project link** | `mlmarkland/rinx-engine` linked to Project #2 |
-| **Roadmap issues** | ~39 issues (epics + PRs + backlog) |
+| **Roadmap issues** | ~39 issues (epics + PRs + backlog) + infra tracking #48–#55 |
 | **Milestones** | 1A shipped · Task 12 · Q2 2026 · Summer 2026 · Deferred |
 | **Labels** | 38 — type, priority, surface, area, queue, lifecycle, roadmap |
 | **Issue templates** | Bug · Mobile regression · Engineering task · Ops incident |
 | **E2E auto-file** | `scripts/file-e2e-issue.mjs` |
-| **Actions CI** | Deferred — deploy via Cloudflare/AWS scripts |
+| **Lifecycle column sync** | `node scripts/setup-project-github.mjs --sync-lifecycle` (labels → Project column) |
+| **Built-in project workflows** | Sub-issues, item closed, PR linked/merged — enabled |
+| **Actions CI** | Deferred — #50; deploy via Cloudflare/AWS scripts |
 
 ---
 
 ## Recommended Project views
+
+**CLI limitation:** `gh project` has no view-create command; GraphQL exposes no `createProjectV2View` mutation. Views must be created in the Project UI (tracked in #48).
 
 Create these in Project → **+ New view**:
 
@@ -68,10 +72,13 @@ Create these in Project → **+ New view**:
 
 ### Project automations (Settings → Workflows)
 
+Built-in workflows are on; **custom label → Status rules** are UI-only (tracked in #49).
+
 - Issue **closed** → Status **Done**
 - Label `lifecycle:in-progress` added → Status **In Progress**
 - Label `priority:P0` added → Status **Todo** (or pin to top)
 - PR **linked** to issue → Status **In Progress**
+- New `mlmarkland/rinx-engine` issues → auto-add to project (filter: `repo:mlmarkland/rinx-engine is:issue`)
 
 ---
 
@@ -138,12 +145,30 @@ node scripts/test-www-flows.mjs 2>&1 | node scripts/file-e2e-issue.mjs
 
 ---
 
+## Infra backlog (GitHub platform)
+
+| Issue | Task |
+|-------|------|
+| [#48](https://github.com/mlmarkland/rinx-engine/issues/48) | Project views (UI) |
+| [#49](https://github.com/mlmarkland/rinx-engine/issues/49) | Label-driven workflow automations (UI) |
+| [#50](https://github.com/mlmarkland/rinx-engine/issues/50) | Actions CI — E2E on PR (no deploy) |
+| [#51](https://github.com/mlmarkland/rinx-engine/issues/51) | Branch protection on `main` |
+| [#52](https://github.com/mlmarkland/rinx-engine/issues/52) | Sentry ↔ GitHub |
+| [#53](https://github.com/mlmarkland/rinx-engine/issues/53) | Epic sub-issues |
+| [#54](https://github.com/mlmarkland/rinx-engine/issues/54) | GitHub Releases for deploy tags |
+| [#55](https://github.com/mlmarkland/rinx-engine/issues/55) | CodeQL (optional) |
+
+**Skipped (agreed):** Wiki, Discussions, GitHub Actions deploy.
+
+---
+
 ## Scripts
 
 | Script | Purpose |
 |--------|---------|
 | `scripts/bootstrap-rinx-engine-github.ps1` | One-time repo + project bootstrap |
 | `scripts/setup-github-issues.ps1` | Labels, templates, optional seed |
+| `scripts/setup-project-github.mjs` | Project audit, lifecycle sync, file tracking issues |
 | `scripts/sync-roadmap-github.mjs` | **Full roadmap → issues + project** |
 | `scripts/file-e2e-issue.mjs` | Auto-file from Playwright FAIL lines |
 
