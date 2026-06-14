@@ -38,7 +38,7 @@ When a user donates on `rinx.win` through **Anedot**, their donation and identit
 | Anedot | Webhook `POST` → API Gateway or ALB route | Signed payload verification; idempotency key = Anedot transaction ID |
 | Manual / batch | S3 drop or staff upload | Reconciliation and backfill |
 
-**Proposed endpoint:** `POST /v1/ingest/anedot/webhook` (new service or extend targeting-api with separate task definition).
+**Endpoint (live stub):** `POST /v1/ingest/anedot/webhook` on targeting-api — `validation_stub` mode until PR-17 full ingest. Configure Anedot dashboard webhook to `https://api.rinx.win/v1/ingest/anedot/webhook`. Exploration: `docs/ANEDOT-ZAPIER-EXPLORATION.md` (Zapier interim use cases; prefer native webhook over Zapier for production).
 
 ### 2.3 Identity resolution pipeline
 

@@ -24,20 +24,22 @@ Consumer vocabulary: ARM STRIKE, segments, voters in range, Hit HOT/WARM/COLD. D
 
 ## Current engineering focus
 
-Read **`infra/LATEST-STATUS.json`** at session start (v1.24.0). Session recovery: `docs/CONTEXT-PORT.md` · `.grok/skills/rinx-pac/SKILL.md` · `.grok/rules/agency-console.md`.
+Read **`infra/SESSION-LATEST.json`** then **`infra/LATEST-STATUS.json`** at session start (v1.30.0). Session recovery: `SESSION-RETURN.md` · `docs/CONTEXT-PORT.md` · `.grok/skills/rinx-pac/SKILL.md` · `.grok/rules/agency-console.md`. Grok session: `019ec48a-d8d7-79a0-b3cd-4fe3153ba78d`.
 
 **www product frame:** **1A Agency Console** — FIND · FIX · FINISH · STACK with dual gradient (operator vs legacy supporter).
 
 | Priority | Work |
 |----------|------|
-| **Now (eng)** | **PR-1A-2c** — agentic video FINISH stub (`docs/superpowers/plans/2026-06-14-1a-agency-pinball-loop.md`) |
-| **Next** | Task 12 paywall audit (spec §7) · optional `agency-metrics.js` batch flush |
-| **Parallel** | PR-17 donor ingest · PR-16.5 crowd merge (principal) |
-| **Done (1A www)** | PR-1A-1 loop · PR-1A-2 FINISH · PR-1A-4 operator doctrine · PR-1A-3 EFFECT MAP + STACK · PR-1A-2b FINISH A/B metrics |
-| **Done (infra)** | PR-21a/b geo · PR-16 HITL · PR-20a/b/c Studio · PR-22b/c hardening |
-| **Paused** | nocoDB staff UX (PR-14.2b–14.2e deferred; design ref: `docs/PR-14.2-staff-plane-redesign.md`) |
+| **Now (eng)** | **Task 13** — metrics + failure loop (`docs/superpowers/plans/2026-06-14-1a-agency-pinball-loop.md`) |
+| **Next** | Merge PR [#57](https://github.com/mlmarkland/rinx-engine/pull/57) · PR-17 full Anedot ingest · optional `anedot-pages.json` |
+| **Parallel** | PR-17 donor ingest (webhook stub live) · PR-16.5 crowd merge (principal) |
+| **Done (patron)** | Task 12 PR-12a/b/c — supporter session + paywall |
+| **Done (Anedot)** | Webhook validation stub · exploration doc · PR #57 open |
+| **Done (1A www)** | PR-1A-1…2d · operator doctrine · EFFECT MAP · FINISH A/B |
+| **Done (infra)** | PR-21a/b geo · PR-16 HITL · PR-20 Studio · PR-22b/c · COG |
+| **Paused** | nocoDB staff UX (PR-14.2; design ref: `docs/PR-14.2-staff-plane-redesign.md`) |
 
-**Live www:** asset `20260614-1a-9` · deploy preview `bb1254ea`
+**Live www:** asset `20260614-1a-14` · **Anedot webhook:** `https://api.rinx.win/v1/ingest/anedot/webhook`
 
 ## Hard guardrails
 

@@ -32,7 +32,8 @@
     { "id": "pr-16", "title": "PR-16 — HITL commit gate", "lifecycle": "done", "type": "task", "surfaces": ["ops", "api", "www"], "areas": ["map", "arm"], "milestone": "1A Agency Console — shipped" },
     { "id": "pr-16.5", "title": "PR-16.5 — Reflexive crowd overlay merge", "lifecycle": "designed", "type": "task", "priority": "P1", "surfaces": ["www"], "areas": ["map"], "queue": "pr-16.5", "milestone": "Summer 2026", "body": "Principal lane; feeds EFFECT MAP STACK signal." },
 
-    { "id": "pr-17", "title": "PR-17 — Donor & site-action ingest", "lifecycle": "designed", "type": "task", "priority": "P1", "surfaces": ["api", "infra"], "areas": ["patron"], "queue": "pr-17", "milestone": "Summer 2026", "body": "Anedot webhook, donor_verifications, staff visibility." },
+    { "id": "pr-17", "title": "PR-17 — Donor & site-action ingest", "lifecycle": "partial", "type": "task", "priority": "P1", "surfaces": ["api", "infra"], "areas": ["patron"], "queue": "pr-17", "milestone": "Summer 2026", "body": "Webhook validation stub live at /v1/ingest/anedot/webhook. Full ingest + donor_verifications pending. See docs/ANEDOT-ZAPIER-EXPLORATION.md." },
+    { "id": "doc-anedot-zapier", "title": "Docs — Anedot + Zapier exploration", "lifecycle": "partial", "type": "task", "priority": "P2", "surfaces": ["api", "www"], "areas": ["patron"], "milestone": "Summer 2026", "body": "docs/ANEDOT-ZAPIER-EXPLORATION.md. PR #57 open on branch docs/anedot-zapier-exploration." },
 
     { "id": "pr-18", "title": "PR-18 — Email ops package (SES)", "lifecycle": "designed", "type": "task", "priority": "P2", "surfaces": ["www", "api"], "milestone": "Deferred / future", "body": "Replace local-stub Email my strike list. Depends PR-7 (done) + SES." },
     { "id": "pr-19", "title": "PR-19 — Agent assist v0", "lifecycle": "designed", "type": "task", "priority": "P2", "surfaces": ["ops", "api"], "milestone": "Deferred / future", "body": "Suggest never auto-commit. After PR-16." },

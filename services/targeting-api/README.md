@@ -69,6 +69,20 @@ When Aurora is configured, every `POST /v1/cluster/run` upserts `staff_ops.rinx_
 
 Tests: `python -m unittest test_pr21a_arm_geo.py` · live matrix: `node scripts/stress-arm-geo.mjs`
 
+## Anedot webhook (validation stub — PR-17)
+
+Configure Anedot dashboard webhook URL: `https://api.rinx.win/v1/ingest/anedot/webhook`
+
+| Method | Path | Purpose |
+|--------|------|---------|
+| `POST` | `/v1/ingest/anedot/webhook` | Anedot donation events (stub returns 200; full ingest PR-17) |
+| `GET` | `/v1/ingest/anedot/webhook` | URL validation / health probe |
+| `HEAD` | `/v1/ingest/anedot/webhook` | Anedot preflight |
+
+Secret: AWS SM `rinx-anedot-webhook` (env `RINX_ANEDOT_WEBHOOK_SECRET_ID`). Exploration: `docs/ANEDOT-ZAPIER-EXPLORATION.md`.
+
+Tests: `python -m unittest test_anedot_webhook.py`
+
 ## PR-16 — ARM review & public map commit
 
 Apply migrations before deploy:

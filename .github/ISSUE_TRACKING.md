@@ -44,7 +44,8 @@ Manifest: [`.github/roadmap-items.json`](roadmap-items.json)
 | Feature | Status |
 |---------|--------|
 | **Repo ↔ Project link** | `mlmarkland/rinx-engine` linked to Project #2 |
-| **Roadmap issues** | ~39 issues (epics + PRs + backlog) + infra tracking #48–#55 |
+| **Roadmap issues** | ~39 issues (epics + PRs + backlog) + infra tracking #48–#56 |
+| **Anedot exploration** | PR [#57](https://github.com/mlmarkland/rinx-engine/pull/57) · `docs/ANEDOT-ZAPIER-EXPLORATION.md` · session `infra/SESSION-LATEST.json` |
 | **Milestones** | 1A shipped · Task 12 · Q2 2026 · Summer 2026 · Deferred |
 | **Labels** | 38 — type, priority, surface, area, queue, lifecycle, roadmap |
 | **Issue templates** | Bug · Mobile regression · Engineering task · Ops incident |

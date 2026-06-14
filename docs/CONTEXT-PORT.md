@@ -1,7 +1,8 @@
 # RINX — Context port for new sessions
 
-**Generated:** 2026-06-13 (handoff — PR-1A-2d www flow audit shipped; Task 12 paywall next)
+**Generated:** 2026-06-14 (handoff — Task 12 shipped; Anedot webhook stub + Zapier exploration PR #57)
 **Repo:** `C:\dev\rinx`  
+**Grok session ID:** `019ec48a-d8d7-79a0-b3cd-4fe3153ba78d` — see `infra/SESSION-LATEST.json` · `SESSION-RETURN.md`  
 **Use:** Paste the [bootstrap prompt](#bootstrap-prompt-for-new-session) into a fresh Grok/Cursor session, or attach this file.
 
 ---
@@ -10,7 +11,9 @@
 
 ```
 You are continuing work on RINX PAC (rinx.win). Read these first:
-- C:\dev\rinx\infra\LATEST-STATUS.json (machine-readable current step — v1.27.0; continuityMode)
+- C:\dev\rinx\infra\SESSION-LATEST.json (Grok session 019ec48a-d8d7-79a0-b3cd-4fe3153ba78d + Anedot/Zapier open work)
+- C:\dev\rinx\infra\LATEST-STATUS.json (machine-readable current step — v1.30.0; continuityMode)
+- C:\dev\rinx\docs\ANEDOT-ZAPIER-EXPLORATION.md (ten Zapier use cases; programmatic page/embed answer)
 - C:\dev\rinx\infra\COG-RUNBOOK.md (principal dead / unreachable — read if continuityMode active)
 - C:\dev\rinx\infra\SWARM-ORCHESTRATOR-CONTRACT.md (Grok swarm machine plane)
 - C:\dev\rinx\docs\CONTEXT-PORT.md (this handoff)
@@ -23,7 +26,8 @@ You are continuing work on RINX PAC (rinx.win). Read these first:
 Rules:
 - nocoDB is PAUSED until PR-14.2 design sign-off. Do not provision or iterate staff.rinx.win UX.
 - www product frame: **1A Agency Console** — dual gradient: operator (FIND·FIX·FINISH·STACK) vs legacy supporter (CONTRIBUTE).
-- PR-1A-1 through PR-1A-2d DONE on www (incl. operator doctrine, EFFECT MAP, FINISH A/B, video stub, flow audit). Current eng step: **Task 12 paywall audit** (spec §7). Parallel: PR-17 donor ingest.
+- PR-1A-1 through PR-1A-2d DONE on www. **Task 12 paywall + supporter session SHIPPED** (PR-12a/b/c). Current eng step: **Task 13 metrics + failure loop**. Parallel: **PR-17 donor ingest** (Anedot webhook validation stub live).
+- **Anedot:** POST/GET/HEAD https://api.rinx.win/v1/ingest/anedot/webhook (stub). Secret SM `rinx-anedot-webhook`. www = link-only to secure.anedot.com/rinx/donate-1. **Zapier cannot create action pages.** Agent can wire www links/embeds after human creates page in Anedot. PR #57 open: docs/anedot-zapier-exploration.
 - **Violence continuity COG SHIPPED** — API `/v1/internal/cog/*`, dead-man heartbeat, minimum-sufficient holder resolver, Merkle trace. If principal unreachable: activate continuity → swarm runs machine plane → humans only for KYC gates.
 - Public www: staff hostnames obfuscated on crawl path; donor API via same-origin /api proxy; 429 retry in targeting-engine.js.
 - ARM review primary: ops.rinx.win → ARM Review (bulk apply → commit). Break-glass: review-arm-job.ps1 + rinx/staff-api-key.
@@ -61,21 +65,23 @@ RINX PAC (`www.rinx.win`) is an **independent expenditure console** for America 
 
 ---
 
-## 2. Where we are (2026-06-13)
+## 2. Where we are (2026-06-14)
 
 | Item | Status |
 |------|--------|
-| **Last completed (infra)** | **PR-COG** — violence continuity: API resolver, runbook, swarm contract, Merkle trace |
-| **Last completed (www)** | **PR-1A-2d** — Playwright flow audit; modal touch targets; FINISH Top 25 targets; ARM hint |
-| **Also on www** | PR-1A-2c video stub · 1a-12 map/hero/modal regression fix · PR-1A-2b FINISH A/B · PR-1A-4 doctrine · PR-1A-3 EFFECT MAP · PR-1A-1 loop |
-| **Live deploy** | www asset `20260614-1a-13` · CF preview `2fc8f2b4` · git `4b7eeaa` |
+| **Last completed (docs)** | **Anedot + Zapier exploration** — `docs/ANEDOT-ZAPIER-EXPLORATION.md` · PR [#57](https://github.com/mlmarkland/rinx-engine/pull/57) |
+| **Last completed (api)** | **Anedot webhook validation stub** — `/v1/ingest/anedot/webhook` + SM `rinx-anedot-webhook` |
+| **Last completed (www)** | **Task 12** — PR-12a/b/c supporter session + paywall; asset `20260614-1a-14` |
+| **Also on www** | PR-1A-1…2d · COG shipped · PR-21a geo · PR-22c WAF |
+| **Live deploy** | www asset `20260614-1a-14` · CF preview `f758442a` |
 | **continuityMode** | `standby` (see `LATEST-STATUS.json`; S3 mirror `ops/cog/state.json`) |
-| **Current eng step** | **Task 12** — paywall audit (spec §7): align free vs verified gates; remove hardcoded `isDonor=true` |
-| **Next** | Task 13 — metrics + failure loop |
+| **Current eng step** | **Task 13** — metrics + failure loop |
+| **Next** | Merge PR #57 · PR-17 full ingest · optional `anedot-pages.json` manifest |
 | **Parallel** | PR-17 donor ingest · PR-16.5 crowd overlay (principal) |
 | **Paused** | PR-14.2 nocoDB staff UX |
+| **Grok session** | `019ec48a-d8d7-79a0-b3cd-4fe3153ba78d` → `infra/SESSION-LATEST.json` |
 
-**Authoritative status:** `infra/LATEST-STATUS.json` (v1.27.0)
+**Authoritative status:** `infra/LATEST-STATUS.json` (v1.30.0)
 
 ### 1A Agency Console — shipped slices
 
@@ -95,7 +101,34 @@ RINX PAC (`www.rinx.win`) is an **independent expenditure console** for America 
 
 ---
 
-## 3. PR-22c — WAF + rate limits (shipped 2026-06-13)
+## 3. Anedot + Zapier (2026-06-14)
+
+**Exploration doc:** `docs/ANEDOT-ZAPIER-EXPLORATION.md` · **PR:** [#57](https://github.com/mlmarkland/rinx-engine/pull/57)
+
+| Piece | State |
+|-------|-------|
+| **Webhook URL (give Anedot dashboard)** | `https://api.rinx.win/v1/ingest/anedot/webhook` |
+| **Handler** | `services/targeting-api/anedot_webhook.py` — `validation_stub` until PR-17 |
+| **Secret** | AWS SM `rinx-anedot-webhook` (JSON key `rinx-anedot-webhook`); ECS env `RINX_ANEDOT_WEBHOOK_SECRET_ID` |
+| **www donate** | Link-only → `https://secure.anedot.com/rinx/donate-1` (+ amount/recurring query params) |
+| **Patron verify (interim)** | Anedot return `?donated=1` → `js/supporter-session.js` → `POST /v1/public/supporter/verify` |
+| **Zapier** | Triggers only (donation, refund, submission). Ten staff/interim use cases in exploration doc. |
+| **Programmatic action pages** | **No** — `anedot_owner` human creates pages in Anedot UI |
+| **Programmatic www wiring** | **Yes** — agent PR for links/embeds after human provides slug or embed snippet |
+
+**Verify:**
+
+```powershell
+curl -s https://api.rinx.win/v1/ingest/anedot/webhook
+curl -sI https://api.rinx.win/v1/ingest/anedot/webhook
+cd C:\dev\rinx\services\targeting-api && python -m unittest test_anedot_webhook.py
+```
+
+**COG:** `anedot_owner` gate — agents must not impersonate Anedot account owner (`infra/cog-gate-catalog.json`).
+
+---
+
+## 4. PR-22c — WAF + rate limits (shipped 2026-06-13)
 
 **Spec:** `docs/PR-22-infra-hardening.md` §22c
 
@@ -114,7 +147,7 @@ RINX PAC (`www.rinx.win`) is an **independent expenditure console** for America 
 
 ---
 
-## 4. PR-20d — saved segment definitions (shipped 2026-06-14)
+## 5. PR-20d — saved segment definitions (shipped 2026-06-14)
 
 **Spec:** `docs/PR-20-segment-studio.md`
 
@@ -129,7 +162,7 @@ RINX PAC (`www.rinx.win`) is an **independent expenditure console** for America 
 
 ---
 
-## 5. PR-21a — donor ARM geography (shipped)
+## 6. PR-21a — donor ARM geography (shipped)
 
 **Spec:** `docs/PR-21a-arm-geo-scope.md`
 
@@ -160,7 +193,7 @@ cd C:\dev\rinx\services\targeting-api && python -m unittest test_pr21a_arm_geo.p
 
 ---
 
-## 6. PR-16 polish — staff map commit (reference)
+## 7. PR-16 polish — staff map commit (reference)
 
 ### Studio ARM Review (`ops.rinx.win`)
 
@@ -182,7 +215,7 @@ cd C:\dev\rinx\services\targeting-api && python -m unittest test_pr21a_arm_geo.p
 
 ---
 
-## 7. Three staff surfaces
+## 8. Three staff surfaces
 
 ```
 A. Workflow cockpit — staff.rinx.win/nocodb (PAUSED)
@@ -192,7 +225,7 @@ C. API / CLI — api.rinx.win, scripts (break-glass)
 
 ---
 
-## 8. AWS quick reference
+## 9. AWS quick reference
 
 | Resource | Value |
 |----------|-------|
@@ -206,10 +239,11 @@ C. API / CLI — api.rinx.win, scripts (break-glass)
 
 ---
 
-## 9. Staff / public API (key endpoints)
+## 10. Staff / public API (key endpoints)
 
 | Endpoint | Purpose |
 |----------|---------|
+| `POST/GET/HEAD /v1/ingest/anedot/webhook` | Anedot webhook (validation stub; PR-17 full ingest) |
 | `GET /v1/public/arm/meta` | Donor county/CD picker |
 | `POST /v1/cluster/run` | Donor ARM (optional `geography`) |
 | `GET /v1/cluster/run/{id}` | Poll job + segments |
@@ -224,7 +258,7 @@ C. API / CLI — api.rinx.win, scripts (break-glass)
 
 ---
 
-## 10. Deploy runbook
+## 11. Deploy runbook
 
 ```powershell
 # API (no local Docker — CodeBuild pushes ECR image)
@@ -256,7 +290,7 @@ cd C:\dev\rinx\services\targeting-api && python -m unittest test_pr21a_arm_geo.p
 
 ---
 
-## 11. Key code paths
+## 12. Key code paths
 
 | Path | Purpose |
 |------|---------|
@@ -271,6 +305,7 @@ cd C:\dev\rinx\services\targeting-api && python -m unittest test_pr21a_arm_geo.p
 | `services/targeting-api/rate_limit.py` | Origin rate-limit middleware (PR-22c) |
 | `services/targeting-api/staff_ops.py` | Definitions CRUD, recent exports (PR-20d) |
 | `services/targeting-api/arm_geo.py` | Geography validation (Q2) |
+| `services/targeting-api/anedot_webhook.py` | Anedot webhook validation stub |
 | `services/targeting-api/arm_meta.py` | Public arm meta |
 | `services/targeting-api/precinct_features.py` | Precinct rollup SQL |
 | `services/targeting-api/cluster.py` | Adaptive floor, segment geography |
@@ -283,7 +318,7 @@ cd C:\dev\rinx\services\targeting-api && python -m unittest test_pr21a_arm_geo.p
 
 ---
 
-## 12. Infra hardening backlog (advisory — not yet implemented)
+## 13. Infra hardening backlog (advisory — not yet implemented)
 
 From 2026-06-13 infra review. Spec: `docs/PR-22-infra-hardening.md` (22d–22g).
 
@@ -299,7 +334,7 @@ From 2026-06-13 infra review. Spec: `docs/PR-22-infra-hardening.md` (22d–22g).
 
 ---
 
-## 13. Violence continuity (COG) — principal unreachable
+## 14. Violence continuity (COG) — principal unreachable
 
 **Spec:** `docs/superpowers/specs/2026-06-16-violence-continuity-cog-design.md` (shipped 2026-06-16)
 
@@ -322,7 +357,7 @@ If the principal is dead or unreachable 72h+, the machine plane keeps running. H
 
 ---
 
-## 14. What NOT to do
+## 15. What NOT to do
 
 - Do not re-provision nocoDB without PR-14.2 sign-off
 - Do not use client-only dismiss as badge truth
@@ -334,12 +369,15 @@ If the principal is dead or unreachable 72h+, the machine plane keeps running. H
 
 ---
 
-## 15. Document index
+## 16. Document index
 
 | Path | Contents |
 |------|----------|
+| `SESSION-RETURN.md` | One-page Grok session resume (session ID) |
+| `infra/SESSION-LATEST.json` | Machine-readable session capture + Anedot open work |
 | `docs/CONTEXT-PORT.md` | This handoff |
-| `infra/LATEST-STATUS.json` | Current/next step + continuityMode (JSON v1.27.0) |
+| `docs/ANEDOT-ZAPIER-EXPLORATION.md` | Zapier use cases; programmatic page/embed feasibility |
+| `infra/LATEST-STATUS.json` | Current/next step + continuityMode (JSON v1.30.0) |
 | `infra/COG-RUNBOOK.md` | Principal unreachable / violence continuity playbook |
 | `infra/SWARM-ORCHESTRATOR-CONTRACT.md` | Grok swarm machine-plane contract |
 | `docs/superpowers/specs/2026-06-16-violence-continuity-cog-design.md` | COG design spec (shipped) |
@@ -358,20 +396,21 @@ If the principal is dead or unreachable 72h+, the machine plane keeps running. H
 
 ---
 
-## 16. Session recovery checklist
+## 17. Session recovery checklist
 
-1. Read `infra/LATEST-STATUS.json` → `sessionRecovery.bootstrapOrder`
-2. Run `/rinx-pac` or paste bootstrap prompt above
-3. Verify queue: `GET /v1/staff/jobs/queue-summary` — expect **0** unless real donor ARM pending
-4. Verify www flows: `node scripts/test-www-flows.mjs` (Playwright — modal, map, ARM→FINISH, mobile, legacy)
-5. Verify www proxy: `node scripts/smoke-www-proxy.mjs`
-6. Verify ARM geo: `node scripts/stress-arm-geo.mjs` + `node scripts/test-targeting-geo-logic.mjs`
-7. Verify www map loads fully (no version mismatch in console; `RINX_ASSET_V` = `index.html` `?v=`)
-8. Agency loop: `node scripts/test-agency-loop.mjs`
-9. API unit tests: `python -m unittest test_pr21a_arm_geo.py test_pr16_staff_ops.py test_rate_limit.py test_pr20d_segment_definitions.py`
-10. Current step per `LATEST-STATUS.json`: **Task 12 paywall audit**; then Task 13 metrics; parallel PR-17 / PR-16.5
-11. Continuity smoke: `node scripts/continuity-smoke.mjs` + `python -m unittest test_cog_resolver.py` in `services/targeting-api`
-12. API deploy path: `codebuild-push-targeting-api.ps1` (not local Docker)
+1. Read `infra/SESSION-LATEST.json` (Grok session `019ec48a-d8d7-79a0-b3cd-4fe3153ba78d`) or `SESSION-RETURN.md`
+2. Read `infra/LATEST-STATUS.json` → `sessionRecovery.bootstrapOrder`
+3. Run `/rinx-pac` or paste bootstrap prompt above
+4. Verify queue: `GET /v1/staff/jobs/queue-summary` — expect **0** unless real donor ARM pending
+5. Verify Anedot webhook: `curl -s https://api.rinx.win/v1/ingest/anedot/webhook` + `python -m unittest test_anedot_webhook.py`
+6. Verify www flows: `node scripts/test-www-flows.mjs` (Playwright — modal, map, ARM→FINISH, mobile, legacy)
+7. Verify www proxy: `node scripts/smoke-www-proxy.mjs`
+8. Verify supporter session: `node scripts/test-supporter-session-api.mjs`
+9. Verify ARM geo: `node scripts/stress-arm-geo.mjs` + `node scripts/test-targeting-geo-logic.mjs`
+10. Agency loop: `node scripts/test-agency-loop.mjs`
+11. Current step per `LATEST-STATUS.json`: **Task 13 metrics**; parallel PR-17 / PR-16.5; open PR [#57](https://github.com/mlmarkland/rinx-engine/pull/57)
+12. Continuity smoke: `node scripts/continuity-smoke.mjs` + `python -m unittest test_cog_resolver.py` in `services/targeting-api`
+13. API deploy path: `codebuild-push-targeting-api.ps1` (not local Docker)
 
 **S3 mirror:** run `publish-ops-docs.ps1` after any handoff edit.
 

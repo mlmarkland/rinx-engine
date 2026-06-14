@@ -6,6 +6,8 @@
 | **Related** | PR-17 donor ingest · Task 12 supporter verify · webhook stub live |
 | **FEC** | RINX PAC · C00950824 · Independent expenditure only |
 | **Last updated** | 2026-06-14 |
+| **Session capture** | `infra/SESSION-LATEST.json` · Grok `019ec48a-d8d7-79a0-b3cd-4fe3153ba78d` |
+| **PR** | [#57](https://github.com/mlmarkland/rinx-engine/pull/57) |
 
 ---
 

@@ -1,0 +1,83 @@
+{
+  "documentVersion": "1.0.0",
+  "lastUpdated": "2026-06-14T10:30:00Z",
+  "lastUpdatedLocal": "2026-06-14 — Anedot webhook stub + Zapier exploration PR #57; session capture",
+  "grokSession": {
+    "sessionId": "019ec48a-d8d7-79a0-b3cd-4fe3153ba78d",
+    "workspacePath": "C:\\dev\\rinx",
+    "transcriptPath": "C:\\Users\\19727\\.grok\\sessions\\C%3A%5Cdev\\019ec48a-d8d7-79a0-b3cd-4fe3153ba78d\\updates.jsonl",
+    "resumeHint": "In Grok: open this workspace (C:\\dev\\rinx) and say: Run /rinx-pac — continue Anedot + PR-17 from SESSION-LATEST.json"
+  },
+  "sessionTopic": "Anedot webhook ingress + Zapier exploration + GitHub eng queue",
+  "lastCompletedInSession": [
+    "Anedot webhook validation stub deployed — POST/GET/HEAD https://api.rinx.win/v1/ingest/anedot/webhook",
+    "AWS secret rinx-anedot-webhook wired (ECS task def + IAM); health anedotWebhookSecretConfigured:true",
+    "GitHub Project #2 + issue tracking bootstrap (#48–#56); scripts/setup-project-github.mjs",
+    "docs/ANEDOT-ZAPIER-EXPLORATION.md — ten Zapier use cases; programmatic page/embed feasibility",
+    "PR #57 open — docs/anedot-zapier-exploration → main"
+  ],
+  "openWork": {
+    "pr57": {
+      "url": "https://github.com/mlmarkland/rinx-engine/pull/57",
+      "branch": "docs/anedot-zapier-exploration",
+      "title": "docs: Exploring Zapier + Anedot use cases",
+      "action": "Review and merge when ready"
+    },
+    "pr17": {
+      "id": "pr-17-donor-ingest",
+      "status": "designed",
+      "next": "Replace validation stub with signed ingest + donor_verifications + identity resolver",
+      "spec": "C:\\dev\\rinx\\infra\\FUTURE-ARCHITECTURE.md",
+      "exploration": "C:\\dev\\rinx\\docs\\ANEDOT-ZAPIER-EXPLORATION.md"
+    },
+    "humanAnedotOwner": [
+      "Confirm Anedot dashboard webhook URL points to api.rinx.win/v1/ingest/anedot/webhook",
+      "Create new action pages in Anedot UI when needed (agent cannot auto-create)",
+      "Optional: copy embed snippet for inline donate containers after page publish"
+    ],
+    "agentWwwWiring": [
+      "After human creates Anedot page slug: PR to update index.html / js/*.js / endorsements.json donate URLs",
+      "Proposed follow-up: anedot-pages.json manifest + build step (see exploration doc §5.1)"
+    ]
+  },
+  "keyDecisions": {
+    "zapierRole": "Interim only — Sheets/CRM/email before PR-17; not system of record",
+    "preferredIngest": "Anedot native webhook → api.rinx.win (not Zapier bridge long-term)",
+    "programmaticActionPages": false,
+    "programmaticWwwLinks": true,
+    "programmaticInlineEmbed": "Only after human provides Anedot share/embed snippet",
+    "cogGate": "anedot_owner required for Anedot account changes"
+  },
+  "anedot": {
+    "accountSlug": "rinx",
+    "defaultPage": "donate-1",
+    "defaultUrl": "https://secure.anedot.com/rinx/donate-1",
+    "webhookUrl": "https://api.rinx.win/v1/ingest/anedot/webhook",
+    "webhookSecretId": "rinx-anedot-webhook",
+    "webhookSecretJsonKey": "rinx-anedot-webhook",
+    "webhookMode": "validation_stub",
+    "webhookCode": "services/targeting-api/anedot_webhook.py",
+    "webhookTests": "services/targeting-api/test_anedot_webhook.py",
+    "wwwPattern": "link-only (no iframe/embeds today)",
+    "verifyReturn": "js/supporter-session.js verifyFromReturn → POST /v1/public/supporter/verify source=anedot_return"
+  },
+  "github": {
+    "repo": "mlmarkland/rinx-engine",
+    "project": "https://github.com/users/mlmarkland/projects/2",
+    "agentIdentityIssue": 56,
+    "explorationPr": 57
+  },
+  "bootstrapOrder": [
+    "C:\\dev\\rinx\\infra\\SESSION-LATEST.json",
+    "C:\\dev\\rinx\\infra\\LATEST-STATUS.json",
+    "C:\\dev\\rinx\\docs\\CONTEXT-PORT.md",
+    "C:\\dev\\rinx\\docs\\ANEDOT-ZAPIER-EXPLORATION.md",
+    "C:\\dev\\rinx\\.grok\\skills\\rinx-pac\\SKILL.md"
+  ],
+  "verifyCommands": [
+    "curl -s https://api.rinx.win/v1/ingest/anedot/webhook",
+    "curl -sI https://api.rinx.win/v1/ingest/anedot/webhook",
+    "cd C:\\dev\\rinx\\services\\targeting-api && python -m unittest test_anedot_webhook.py",
+    "node C:\\dev\\rinx\\scripts\\test-supporter-session-api.mjs"
+  ]
+}

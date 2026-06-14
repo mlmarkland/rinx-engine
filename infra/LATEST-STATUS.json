@@ -1,7 +1,7 @@
 {
-  "documentVersion": "1.29.0",
-  "lastUpdated": "2026-06-14T05:25:00Z",
-  "lastUpdatedLocal": "2026-06-14 — Task 12 shipped (PR-12a/b/c); asset 1a-14 live; pendingBattleMapSync TDZ fix",
+  "documentVersion": "1.30.0",
+  "lastUpdated": "2026-06-14T10:30:00Z",
+  "lastUpdatedLocal": "2026-06-14 — Anedot webhook stub live; Zapier exploration PR #57; SESSION-LATEST capture",
   "project": "RINX PAC — rinx.win",
   "continuityMode": "standby",
   "productFrame": {
@@ -36,15 +36,17 @@
     "pr-22c-waf-rate-limits",
     "pr-21a-arm-geo",
     "pr-21b-coi-tier-b",
-    "pr-16-hitl-commit"
+    "pr-16-hitl-commit",
+    "anedot-webhook-validation-stub",
+    "doc-anedot-zapier-exploration-pr57"
   ],
   "lastStep": {
-    "id": "pr-12c-deploy-verify",
-    "title": "PR-12c — Deploy Task 12 + live verify",
+    "id": "doc-anedot-zapier-exploration-pr57",
+    "title": "Anedot + Zapier exploration doc + PR #57",
     "status": "completed",
-    "completedAt": "2026-06-14T05:25:00Z",
+    "completedAt": "2026-06-14T10:30:00Z",
     "actor": "eng",
-    "notes": "Migration 015 applied; API ECS redeployed (supporterSessions:true); www CF deploy f758442a asset 1a-14; test-supporter-session-api 6/6 via proxy; test-www-flows four-cell matrix green. Hotfix: pendingBattleMapSync hoisted in main.js (TDZ crash on session hydrate)."
+    "notes": "docs/ANEDOT-ZAPIER-EXPLORATION.md (ten use cases; programmatic page/embed answer). PR https://github.com/mlmarkland/rinx-engine/pull/57 on branch docs/anedot-zapier-exploration. Session capture: infra/SESSION-LATEST.json + SESSION-RETURN.md."
   },
   "currentStep": {
     "id": "pr-1a-2-metrics-failure-loop",
@@ -61,7 +63,7 @@
   "parallelStep": {
     "id": "pr-17-donor-ingest",
     "title": "PR-17 — Donor and site-action ingest",
-    "notes": "Closes supporter behavior loop for staff visibility; Summer 2026 target."
+    "notes": "Webhook stub live at /v1/ingest/anedot/webhook (validation only). Exploration: docs/ANEDOT-ZAPIER-EXPLORATION.md. Prefer Anedot native webhook over Zapier for ingest. Summer 2026 target."
   },
   "parallelStepAlt": {
     "id": "pr-16-5-crowd-merge",
@@ -104,13 +106,27 @@
       "host": "https://api.rinx.win",
       "hosting": "ECS Fargate rinx-staging-targeting-api",
       "supporterRoutes": "/v1/public/supporter/{session,me,verify}",
+      "anedotWebhook": "POST/GET/HEAD /v1/ingest/anedot/webhook (validation_stub; secret rinx-anedot-webhook)",
       "cogRoutes": "/v1/internal/cog/{status,gates,activate,standby,heartbeat,resolve,widen,satisfy,trace/publish,trace/verify}"
+    },
+    "anedot": {
+      "defaultPage": "donate-1",
+      "defaultUrl": "https://secure.anedot.com/rinx/donate-1",
+      "wwwPattern": "link-only",
+      "explorationDoc": "C:\\dev\\rinx\\docs\\ANEDOT-ZAPIER-EXPLORATION.md"
     }
   },
   "sessionRecovery": {
+    "grokSessionId": "019ec48a-d8d7-79a0-b3cd-4fe3153ba78d",
+    "sessionLatest": "C:\\dev\\rinx\\infra\\SESSION-LATEST.json",
+    "sessionReturn": "C:\\dev\\rinx\\SESSION-RETURN.md",
+    "transcriptPath": "C:\\Users\\19727\\.grok\\sessions\\C%3A%5Cdev\\019ec48a-d8d7-79a0-b3cd-4fe3153ba78d\\updates.jsonl",
+    "openPr": "https://github.com/mlmarkland/rinx-engine/pull/57",
     "bootstrapOrder": [
+      "C:\\dev\\rinx\\infra\\SESSION-LATEST.json",
       "C:\\dev\\rinx\\infra\\LATEST-STATUS.json",
       "C:\\dev\\rinx\\docs\\CONTEXT-PORT.md",
+      "C:\\dev\\rinx\\docs\\ANEDOT-ZAPIER-EXPLORATION.md",
       "C:\\dev\\rinx\\infra\\COG-RUNBOOK.md",
       "C:\\dev\\rinx\\infra\\SWARM-ORCHESTRATOR-CONTRACT.md",
       "C:\\dev\\rinx\\docs\\superpowers\\plans\\2026-06-14-1a-agency-pinball-loop.md",
@@ -145,6 +161,10 @@
     "continuityTests": [
       "node scripts/continuity-smoke.mjs",
       "python -m unittest test_cog_resolver.py"
+    ],
+    "anedotTests": [
+      "curl -s https://api.rinx.win/v1/ingest/anedot/webhook",
+      "python -m unittest test_anedot_webhook.py"
     ]
   }
 }
