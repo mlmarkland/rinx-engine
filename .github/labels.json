@@ -29,6 +29,10 @@
   { "name": "source:e2e", "color": "362d59", "description": "From Playwright / CI test failure" },
   { "name": "source:manual", "color": "ffffff", "description": "Filed by hand" },
 
+  { "name": "owner:human", "color": "1d76db", "description": "Principal owns decision / review / merge" },
+  { "name": "agent:grok", "color": "7057ff", "description": "Grok agent should implement or investigate" },
+  { "name": "agent:blocked", "color": "000000", "description": "Agent waiting on human input or secret" },
+
   { "name": "status:triage", "color": "f9826c", "description": "Needs classification" },
   { "name": "status:ready", "color": "0e8a16", "description": "Spec clear; ready to implement" },
   { "name": "status:blocked", "color": "000000", "description": "Waiting on dependency or decision" },

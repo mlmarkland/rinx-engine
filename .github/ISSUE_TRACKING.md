@@ -95,6 +95,8 @@ Built-in workflows are on; **custom label → Status rules** are UI-only (tracke
 | `roadmap:` | 1a, infra, staff | Track grouping |
 | `source:` | sentry, e2e, manual | How we found it |
 | `status:` | triage, ready, blocked | Bug triage only |
+| `owner:` | human | Principal owns decision / merge |
+| `agent:` | grok, blocked | Agent queue / blocked on human |
 
 Sync labels: `pwsh scripts/setup-github-issues.ps1 -Repo mlmarkland/rinx-engine`
 
@@ -107,6 +109,14 @@ Sync labels: `pwsh scripts/setup-github-issues.ps1 -Repo mlmarkland/rinx-engine`
 1. Use issue template (or E2E auto-file).
 2. Add `status:triage` → triage → `status:ready` when actionable.
 3. Add to Project; set Status **Todo**.
+
+### Agent vs human ownership
+
+- **Assignee:** always `mlmarkland` (accountability).
+- **Agent work:** add `agent:grok`; Grok claims via comment + PR.
+- **Blocked on you:** add `agent:blocked`, remove when unblocked.
+- **Your decisions:** add `owner:human` on FEC, Anedot owner, deploy approval items.
+- Optional GitHub App `rinx-agent[bot]` for automated comments — see [#56](https://github.com/mlmarkland/rinx-engine/issues/56).
 
 ### Starting roadmap work
 
@@ -157,6 +167,7 @@ node scripts/test-www-flows.mjs 2>&1 | node scripts/file-e2e-issue.mjs
 | [#53](https://github.com/mlmarkland/rinx-engine/issues/53) | Epic sub-issues |
 | [#54](https://github.com/mlmarkland/rinx-engine/issues/54) | GitHub Releases for deploy tags |
 | [#55](https://github.com/mlmarkland/rinx-engine/issues/55) | CodeQL (optional) |
+| [#56](https://github.com/mlmarkland/rinx-engine/issues/56) | Agent identity — `agent:grok` labels + optional `rinx-agent` App |
 
 **Skipped (agreed):** Wiki, Discussions, GitHub Actions deploy.
 
