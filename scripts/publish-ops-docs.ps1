@@ -12,6 +12,7 @@ $files = @(
   'ARCHITECTURE-AND-OPS.md',
   'FUTURE-ARCHITECTURE.md',
   'LATEST-STATUS.json',
+  'SESSION-LATEST.json',
   'COG-RUNBOOK.md',
   'SWARM-ORCHESTRATOR-CONTRACT.md',
   'cog-policy.json',
@@ -25,7 +26,9 @@ $extraDocs = @(
   (Join-Path (Split-Path -Parent $InfraRoot) 'docs\PR-16-studio-hitl.md'),
   (Join-Path (Split-Path -Parent $InfraRoot) 'docs\PR-21a-arm-geo-scope.md'),
   (Join-Path (Split-Path -Parent $InfraRoot) 'docs\PR-22-infra-hardening.md'),
-  (Join-Path (Split-Path -Parent $InfraRoot) 'docs\CAMPAIGN-MODES.md')
+  (Join-Path (Split-Path -Parent $InfraRoot) 'docs\CAMPAIGN-MODES.md'),
+  (Join-Path (Split-Path -Parent $InfraRoot) 'docs\ANEDOT-ZAPIER-EXPLORATION.md'),
+  (Join-Path (Split-Path -Parent $InfraRoot) 'SESSION-RETURN.md')
 )
 
 foreach ($name in $files) {
@@ -51,6 +54,9 @@ Files in this prefix:
   ARCHITECTURE-AND-OPS.md  — full system architecture and runbook
   FUTURE-ARCHITECTURE.md   — Anedot ingest, event plane, agent swarm (spec)
   LATEST-STATUS.json       — last step / next step / continuityMode (machine-readable)
+  SESSION-LATEST.json      — Grok session ID + Anedot/Zapier open work
+  SESSION-RETURN.md        — one-page session resume
+  ANEDOT-ZAPIER-EXPLORATION.md — Zapier use cases; programmatic donate wiring
   COG-RUNBOOK.md           — principal unreachable / violence continuity playbook
   SWARM-ORCHESTRATOR-CONTRACT.md — Grok swarm machine-plane contract
   cog-policy.json          — dead-man, break-glass, alert templates
