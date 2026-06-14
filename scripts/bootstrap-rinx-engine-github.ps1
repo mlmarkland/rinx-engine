@@ -30,11 +30,14 @@ try {
       --description 'RINX PAC engineering — www, ops, API, infra (supersedes rinx-archive)' `
       --source . `
       --remote origin `
-      --disable-wiki `
-      --disable-discussions 2>&1 | Out-Host
+      --disable-wiki 2>&1 | Out-Host
     if ($LASTEXITCODE -ne 0) {
-      # Repo may already exist — wire remote only
-      git remote add origin "https://github.com/$Repo.git"
+      $exists = & $Gh repo view $Repo --json name -q .name 2>$null
+      if ($exists) {
+        git remote add origin "https://github.com/$Repo.git" 2>$null
+      } else {
+        throw "gh repo create failed for $Repo"
+      }
     }
   } else {
     Write-Host "Origin already set: $remote"
