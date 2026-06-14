@@ -15,21 +15,13 @@ class AnedotWebhookStubTests(unittest.TestCase):
         self.assertIn("PR-17", body["message"])
 
     def test_get_returns_json_stub(self) -> None:
-        request = MagicMock()
-        request.method = "GET"
-        result = asyncio.run(anedot_webhook_validation_stub(request))
+        result = asyncio.run(anedot_webhook_validation_stub())
         self.assertEqual(result, stub_payload())
 
-    def test_post_returns_json_stub(self) -> None:
-        request = MagicMock()
-        request.method = "POST"
-        result = asyncio.run(anedot_webhook_validation_stub(request))
-        self.assertEqual(result["mode"], STUB_MODE)
-
     def test_head_returns_empty_200(self) -> None:
-        request = MagicMock()
-        request.method = "HEAD"
-        result = asyncio.run(anedot_webhook_validation_stub(request))
+        from main import anedot_webhook_validation_head
+
+        result = asyncio.run(anedot_webhook_validation_head())
         self.assertEqual(result.status_code, 200)
 
 

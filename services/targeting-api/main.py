@@ -8,7 +8,7 @@ import time
 import uuid
 from typing import Any
 
-from fastapi import BackgroundTasks, Cookie, FastAPI, Header, HTTPException, Query, Request, Response
+from fastapi import BackgroundTasks, Cookie, FastAPI, Header, HTTPException, Query, Response
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
@@ -326,11 +326,16 @@ def health():
     }
 
 
-@app.api_route("/v1/ingest/anedot/webhook", methods=["GET", "POST", "HEAD"])
-async def anedot_webhook_validation_stub(request: Request):
+@app.head("/v1/ingest/anedot/webhook")
+async def anedot_webhook_validation_head():
+    """Anedot or load balancers may probe with HEAD."""
+    return Response(status_code=200)
+
+
+@app.get("/v1/ingest/anedot/webhook")
+@app.post("/v1/ingest/anedot/webhook")
+async def anedot_webhook_validation_stub():
     """Return 200 for Anedot dashboard URL validation. PR-17 adds signature verify + ingest."""
-    if request.method == "HEAD":
-        return Response(status_code=200)
     return stub_payload()
 
 
