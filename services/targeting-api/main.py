@@ -8,11 +8,12 @@ import time
 import uuid
 from typing import Any
 
-from fastapi import BackgroundTasks, Cookie, FastAPI, Header, HTTPException, Query, Response
+from fastapi import BackgroundTasks, Cookie, FastAPI, Header, HTTPException, Query, Request, Response
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+from anedot_webhook import STUB_MODE, stub_payload
 from cluster import feature_backend, run_cluster_job
 from rate_limit import OriginRateLimitMiddleware
 from segment_engine import (
@@ -321,7 +322,16 @@ def health():
         "segmentEngine": segment_engine_enabled(),
         "segmentEngineVersion": FILTER_VERSION,
         "featureSet": FEATURE_SET,
+        "anedotWebhook": STUB_MODE,
     }
+
+
+@app.api_route("/v1/ingest/anedot/webhook", methods=["GET", "POST", "HEAD"])
+async def anedot_webhook_validation_stub(request: Request):
+    """Return 200 for Anedot dashboard URL validation. PR-17 adds signature verify + ingest."""
+    if request.method == "HEAD":
+        return Response(status_code=200)
+    return stub_payload()
 
 
 @app.get("/v1/staff/health")
