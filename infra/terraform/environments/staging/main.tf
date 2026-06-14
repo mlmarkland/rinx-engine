@@ -29,6 +29,11 @@ data "aws_secretsmanager_secret" "staff_api_key" {
   name  = var.staff_api_key_secret_id
 }
 
+data "aws_secretsmanager_secret" "anedot_webhook" {
+  count = var.anedot_webhook_secret_id != "" ? 1 : 0
+  name  = var.anedot_webhook_secret_id
+}
+
 locals {
   name_prefix = "${var.project}-${var.environment}"
   image_uri   = "${aws_ecr_repository.targeting_api.repository_url}:${var.image_tag}"
@@ -310,6 +315,21 @@ resource "aws_iam_role_policy" "ecs_task_staff_exports_s3" {
   })
 }
 
+resource "aws_iam_role_policy" "ecs_task_anedot_webhook_secret" {
+  count = var.anedot_webhook_secret_id != "" ? 1 : 0
+  name  = "${local.name_prefix}-anedot-webhook-secret"
+  role  = aws_iam_role.ecs_task.id
+
+  policy = jsonencode({
+    Version = "2012-10-17"
+    Statement = [{
+      Effect   = "Allow"
+      Action   = ["secretsmanager:GetSecretValue"]
+      Resource = [data.aws_secretsmanager_secret.anedot_webhook[0].arn]
+    }]
+  })
+}
+
 resource "aws_ecs_task_definition" "targeting_api" {
   family                   = "${local.name_prefix}-targeting-api"
   requires_compatibilities = ["FARGATE"]
@@ -334,7 +354,8 @@ resource "aws_ecs_task_definition" "targeting_api" {
       { name = "RINX_DB_SECRET_ARN", value = var.db_secret_arn },
       { name = "RINX_DB_NAME", value = var.db_name },
       { name = "RINX_SOURCE_STATE", value = var.source_state },
-      { name = "AWS_REGION", value = var.region }
+      { name = "AWS_REGION", value = var.region },
+      { name = "RINX_ANEDOT_WEBHOOK_SECRET_ID", value = var.anedot_webhook_secret_id }
     ]
     secrets = var.staff_api_key_secret_id != "" ? [
       {

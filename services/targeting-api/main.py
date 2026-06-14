@@ -13,7 +13,7 @@ from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from anedot_webhook import STUB_MODE, stub_payload
+from anedot_webhook import STUB_MODE, stub_payload, webhook_secret_configured
 from cluster import feature_backend, run_cluster_job
 from rate_limit import OriginRateLimitMiddleware
 from segment_engine import (
@@ -323,6 +323,7 @@ def health():
         "segmentEngineVersion": FILTER_VERSION,
         "featureSet": FEATURE_SET,
         "anedotWebhook": STUB_MODE,
+        "anedotWebhookSecretConfigured": webhook_secret_configured(),
     }
 
 

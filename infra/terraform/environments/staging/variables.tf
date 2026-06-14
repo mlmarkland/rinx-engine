@@ -47,6 +47,12 @@ variable "staff_api_key_secret_id" {
   description = "Secrets Manager secret (JSON apiKey) for RINX_STAFF_API_KEY on targeting-api"
 }
 
+variable "anedot_webhook_secret_id" {
+  type        = string
+  default     = "rinx-anedot-webhook"
+  description = "Secrets Manager secret for Anedot webhook signing key (JSON key rinx-anedot-webhook)"
+}
+
 variable "db_name" {
   type    = string
   default = "postgres"

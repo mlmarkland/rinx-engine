@@ -106,7 +106,7 @@ State registration files refresh on a schedule (S3 → Aurora, PR-15). A donor m
 | SQS | Buffer webhooks; retry failed matches |
 | EventBridge | `rinx.donations`, `rinx.identity` events |
 | Step Functions | Optional orchestration for promotion + notify |
-| Secrets Manager | Anedot webhook secret |
+| Secrets Manager | `rinx-anedot-webhook` (JSON key `rinx-anedot-webhook`; env `RINX_ANEDOT_WEBHOOK_SECRET_ID`) |
 | S3 | Raw webhook payload archive (compliance) |
 
 ### 2.8 Donor data security — Anedot (strict handling)
