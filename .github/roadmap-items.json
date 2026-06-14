@@ -1,0 +1,66 @@
+{
+  "repo": "mlmarkland/rinx-engine",
+  "projectNumber": 2,
+  "milestones": [
+    { "title": "1A Agency Console — shipped", "description": "FIND·FIX·FINISH·STACK www frame (lifecycle:done items)" },
+    { "title": "Task 12 — Paywall", "description": "Supporter session + paywall client (lifecycle:done items)" },
+    { "title": "Q2 2026 — active queue", "description": "Task 13, PR-12.5, mobile E2E", "state": "open" },
+    { "title": "Summer 2026", "description": "PR-17 theater elimination, PR-16.5", "state": "open" },
+    { "title": "Deferred / future", "description": "PR-14.2, PR-18–19, PR-21", "state": "open" }
+  ],
+  "items": [
+    { "id": "epic-1a", "title": "[Epic] 1A Agency Console", "lifecycle": "partial", "type": "task", "priority": "P1", "surfaces": ["www"], "areas": ["agency"], "milestone": "1A Agency Console — shipped", "body": "www product frame: FIND·FIX·FINISH·STACK. Spec: `docs/superpowers/specs/2026-06-14-1a-agency-pinball-loop-design.md`", "children": ["pr-1a-1", "pr-1a-2", "pr-1a-3", "pr-1a-4", "pr-1a-2b", "pr-1a-2c", "pr-1a-2d", "task-13"] },
+
+    { "id": "pr-1a-1", "title": "PR-1A-1 — Agency loop skeleton", "lifecycle": "done", "type": "task", "surfaces": ["www"], "areas": ["agency"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-1a-2", "title": "PR-1A-2 — FINISH portfolio", "lifecycle": "done", "type": "task", "surfaces": ["www"], "areas": ["agency"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-1a-3", "title": "PR-1A-3 — EFFECT MAP + STACK", "lifecycle": "done", "type": "task", "surfaces": ["www"], "areas": ["agency", "map"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-1a-4", "title": "PR-1A-4 — Operator doctrine dual gradient", "lifecycle": "done", "type": "task", "surfaces": ["www"], "areas": ["agency"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-1a-2b", "title": "PR-1A-2b — FINISH A/B metrics", "lifecycle": "done", "type": "task", "surfaces": ["www"], "areas": ["agency"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-1a-2c", "title": "PR-1A-2c — Agentic video FINISH stub", "lifecycle": "stub", "type": "task", "priority": "P2", "surfaces": ["www"], "areas": ["agency"], "milestone": "Q2 2026 — active queue", "body": "No provider until principal picks. Stub only." },
+    { "id": "pr-1a-2d", "title": "PR-1A-2d — www flow audit", "lifecycle": "done", "type": "task", "surfaces": ["www"], "areas": ["agency"], "milestone": "1A Agency Console — shipped" },
+
+    { "id": "epic-strike", "title": "[Epic] Strike Segments PR-1–9", "lifecycle": "done", "type": "task", "surfaces": ["www", "api"], "areas": ["arm", "map"], "milestone": "1A Agency Console — shipped", "body": "Feature store, cluster API, Strike UI, map overlay, simulator, ops export." },
+    { "id": "epic-segment-engine", "title": "[Epic] Segment Engine PR-20", "lifecycle": "done", "type": "task", "surfaces": ["ops", "api"], "areas": ["arm"], "milestone": "1A Agency Console — shipped", "body": "PR-20a/b/c + hardening. Studio at ops.rinx.win." },
+
+    { "id": "pr-12a", "title": "PR-12a — Supporter session API", "lifecycle": "done", "type": "task", "surfaces": ["api"], "areas": ["patron"], "milestone": "Task 12 — Paywall" },
+    { "id": "pr-12b", "title": "PR-12b — Paywall client UI", "lifecycle": "done", "type": "task", "surfaces": ["www"], "areas": ["patron"], "milestone": "Task 12 — Paywall" },
+    { "id": "pr-12c", "title": "PR-12c — Deploy Task 12 + live verify", "lifecycle": "done", "type": "task", "surfaces": ["www", "api"], "areas": ["patron"], "milestone": "Task 12 — Paywall" },
+    { "id": "pr-12.5", "title": "PR-12.5 — Ops patron grants panel", "lifecycle": "pending", "type": "task", "priority": "P1", "surfaces": ["ops"], "areas": ["patron"], "queue": "pr-12.5", "milestone": "Q2 2026 — active queue", "existingIssue": 1 },
+
+    { "id": "task-13", "title": "Task 13 — Metrics + failure loop", "lifecycle": "pending", "type": "task", "priority": "P1", "surfaces": ["www"], "areas": ["agency"], "queue": "task-13", "milestone": "Q2 2026 — active queue", "existingIssue": 2, "body": "Current step per LATEST-STATUS. agency-metrics.js + drop-off tracking." },
+
+    { "id": "pr-16", "title": "PR-16 — HITL commit gate", "lifecycle": "done", "type": "task", "surfaces": ["ops", "api", "www"], "areas": ["map", "arm"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-16.5", "title": "PR-16.5 — Reflexive crowd overlay merge", "lifecycle": "designed", "type": "task", "priority": "P1", "surfaces": ["www"], "areas": ["map"], "queue": "pr-16.5", "milestone": "Summer 2026", "body": "Principal lane; feeds EFFECT MAP STACK signal." },
+
+    { "id": "pr-17", "title": "PR-17 — Donor & site-action ingest", "lifecycle": "designed", "type": "task", "priority": "P1", "surfaces": ["api", "infra"], "areas": ["patron"], "queue": "pr-17", "milestone": "Summer 2026", "body": "Anedot webhook, donor_verifications, staff visibility." },
+
+    { "id": "pr-18", "title": "PR-18 — Email ops package (SES)", "lifecycle": "designed", "type": "task", "priority": "P2", "surfaces": ["www", "api"], "milestone": "Deferred / future", "body": "Replace local-stub Email my strike list. Depends PR-7 (done) + SES." },
+    { "id": "pr-19", "title": "PR-19 — Agent assist v0", "lifecycle": "designed", "type": "task", "priority": "P2", "surfaces": ["ops", "api"], "milestone": "Deferred / future", "body": "Suggest never auto-commit. After PR-16." },
+
+    { "id": "pr-20d", "title": "PR-20d — Saved segment definitions", "lifecycle": "done", "type": "task", "surfaces": ["ops", "api"], "areas": ["arm"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-21a", "title": "PR-21a — Donor ARM county/precinct geo", "lifecycle": "done", "type": "task", "surfaces": ["www", "api"], "areas": ["arm", "map"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-21b", "title": "PR-21b — COI Tier B engine", "lifecycle": "done", "type": "task", "surfaces": ["ops", "api"], "areas": ["arm"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-21", "title": "PR-21 — 1Password Business staff vault", "lifecycle": "deferred", "type": "task", "priority": "P2", "surfaces": ["infra"], "milestone": "Deferred / future", "body": "Target ~Aug 2026. Vault staging: rinx/staff-end-user-vault." },
+
+    { "id": "pr-22b", "title": "PR-22b — Cloudflare Access on ops", "lifecycle": "done", "type": "task", "surfaces": ["ops", "infra"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-22c", "title": "PR-22c — WAF + rate limits", "lifecycle": "done", "type": "task", "surfaces": ["api", "infra"], "milestone": "1A Agency Console — shipped" },
+
+    { "id": "pr-13", "title": "PR-13 — ECS production IaC", "lifecycle": "partial", "type": "task", "priority": "P2", "surfaces": ["infra"], "milestone": "Deferred / future", "body": "API on ECS done. www stays Cloudflare. Terraform local state — remote backend pending." },
+    { "id": "pr-14", "title": "PR-14 — nocoDB staff ops plane", "lifecycle": "partial", "type": "task", "surfaces": ["infra"], "milestone": "Deferred / future", "body": "Infra shipped. UX paused for PR-14.2." },
+    { "id": "pr-14.1", "title": "PR-14.1 — nocoDB workflow MVP", "lifecycle": "partial", "type": "task", "surfaces": ["infra"], "milestone": "Deferred / future", "body": "Paused — spec gap. Backup: review-arm-job.ps1." },
+    { "id": "pr-14.2", "title": "PR-14.2 — nocoDB staff UX redesign", "lifecycle": "deferred", "type": "task", "priority": "P2", "surfaces": ["infra"], "milestone": "Deferred / future", "body": "Paused until Markland redesign sign-off. docs/PR-14.2-staff-plane-redesign.md" },
+
+    { "id": "pr-10", "title": "PR-10 — Aurora voter schema", "lifecycle": "done", "type": "task", "surfaces": ["api", "infra"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-11", "title": "PR-11 — targeting-api Aurora adapter", "lifecycle": "done", "type": "task", "surfaces": ["api"], "milestone": "1A Agency Console — shipped" },
+    { "id": "pr-12", "title": "PR-12 — NC voter history in clustering", "lifecycle": "done", "type": "task", "surfaces": ["api"], "milestone": "Task 12 — Paywall" },
+    { "id": "pr-15", "title": "PR-15 — NC ingest pipeline S3→Aurora", "lifecycle": "partial", "type": "task", "priority": "P2", "surfaces": ["infra"], "milestone": "Deferred / future" },
+
+    { "id": "pr-cog", "title": "PR — Violence continuity COG", "lifecycle": "done", "type": "task", "surfaces": ["api", "infra"], "milestone": "1A Agency Console — shipped", "body": "COG resolver, heartbeat, trace publish. infra/COG-RUNBOOK.md" },
+
+    { "id": "mobile-safari-anedot", "title": "Mobile — real Safari Anedot return flow", "lifecycle": "pending", "type": "task", "priority": "P2", "surfaces": ["www"], "areas": ["mobile", "patron"], "milestone": "Q2 2026 — active queue", "existingIssue": 4 },
+    { "id": "arm-rate-limit", "title": "ARM rate limit — E2E stagger / caps", "lifecycle": "pending", "type": "enhancement", "priority": "P2", "surfaces": ["api", "www"], "areas": ["arm"], "milestone": "Q2 2026 — active queue", "existingIssue": 3 },
+
+    { "id": "epic-polish", "title": "[Epic] 25 minor polishes", "lifecycle": "pending", "type": "enhancement", "priority": "P2", "surfaces": ["www"], "milestone": "Deferred / future", "body": "See docs/ROADMAP-2026-06-11.md §25 minor polishes." },
+    { "id": "infra-terraform-remote", "title": "Infra — Terraform remote state backend", "lifecycle": "pending", "type": "ops", "priority": "P2", "surfaces": ["infra"], "milestone": "Deferred / future", "body": "ROADMAP-REEVAL: local state drift risk." }
+  ]
+}

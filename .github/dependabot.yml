@@ -1,0 +1,32 @@
+# Security updates for dependencies — no auto-merge (private PAC repo).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    labels:
+      - type:ops
+      - surface:infra
+      - priority:P2
+
+  - package-ecosystem: npm
+    directory: /services/staff-studio
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    labels:
+      - type:ops
+      - surface:ops
+      - priority:P2
+
+  - package-ecosystem: pip
+    directory: /services/targeting-api
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    labels:
+      - type:ops
+      - surface:api
+      - priority:P2

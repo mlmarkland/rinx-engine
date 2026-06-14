@@ -2,133 +2,179 @@
 
 FEC: RINX PAC · C00950824 · Independent expenditure only.
 
-## What is GitHub Projects?
-
-**Projects** is GitHub’s built-in planning board (version 2 — often called “Projects” or “Project tables”). It is **not** the same as a repository or a milestone.
-
-| Concept | What it is |
-|---------|------------|
-| **Issue** | A single bug, task, or idea — with labels, comments, links to PRs |
-| **Pull request** | Code change; can “Fixes #12” to auto-close an issue |
-| **Project** | A **cross-repo dashboard** that collects issues and PRs into views (Board, Table, Roadmap) |
-
-Think of it as: **Issues = tickets**, **Projects = your kanban / sprint wall**.
-
-### Projects vs milestones vs LATEST-STATUS
-
-| Tool | Role for RINX |
-|------|----------------|
-| `infra/LATEST-STATUS.json` | **Authoritative eng queue** (machine + agent bootstrap) |
-| **GitHub Issues** | Human triage, discussion, links to PRs/Sentry, mobile repros |
-| **GitHub Projects** | Visual prioritization — what’s in flight this week |
-| **Milestones** | Optional date buckets (e.g. “June 2026 field season”) |
-
-**Rule:** When an issue maps to a roadmap step, add a `queue:*` label and mention the step ID from `LATEST-STATUS.json` in the body. Update `LATEST-STATUS.json` when work **starts/ships** — don’t duplicate the full queue in GitHub alone.
-
-### Project views (recommended)
-
-Create one project: **“RINX PAC — eng queue”**
-
-| View | Type | Setup |
-|------|------|--------|
-| **Triage** | Board | Columns: Triage → Ready → In progress → Verify → Done |
-| **Mobile** | Table | Filter: `label:area:mobile` |
-| **P0** | Table | Filter: `label:priority:P0` |
-| **Patron / ARM** | Table | Filter: `label:area:patron` OR `label:area:arm` |
-
-**Custom fields** (add in Project settings):
-
-- **Priority** — P0 / P1 / P2 (mirror labels)
-- **Queue** — Task 13 / PR-12.5 / PR-17 / PR-16.5
-- **Surface** — www / api / ops / infra
-
-### Automations (GitHub UI)
-
-In Project → Workflows:
-
-- When **label added** `priority:P0` → set Status **Ready**
-- When **issue closed** → set Status **Done**
-- When **PR linked** → set Status **In progress**
+**Repo:** https://github.com/mlmarkland/rinx-engine (private)  
+**Project:** https://github.com/users/mlmarkland/projects/2 — *RINX PAC — eng queue*
 
 ---
 
-## Labels
+## Two-layer status model (best practice)
 
-Defined in [`.github/labels.json`](labels.json). Sync with:
+Use **two different concepts** — do not overload one field:
 
-```powershell
-pwsh scripts/setup-github-issues.ps1 -Repo mlmarkland/rinx-engine
+| Layer | Field | Values | Meaning |
+|-------|-------|--------|---------|
+| **Roadmap lifecycle** | `lifecycle:*` label (+ Project **Lifecycle** column) | `done` · `partial` · `designed` · `stub` · `pending` · `deferred` · `in-progress` | Where this PR/task sits on the **roadmap** |
+| **Sprint workflow** | Project **Status** column | Todo · In Progress · Done | What we're doing **this week** |
+| **Triage** | `status:*` label | `triage` · `ready` · `blocked` | Bug/issue intake only |
+
+### Lifecycle definitions
+
+| Label | Use when |
+|-------|----------|
+| `lifecycle:done` | Shipped and verified (issue **closed**) |
+| `lifecycle:partial` | Infra or code exists; exit criteria not met |
+| `lifecycle:designed` | Spec/plan written; implementation not started |
+| `lifecycle:stub` | Placeholder only (e.g. PR-1A-2c video) |
+| `lifecycle:pending` | Queued — ready to schedule |
+| `lifecycle:deferred` | Explicitly paused (PR-14.2, PR-21, …) |
+| `lifecycle:in-progress` | Active eng work |
+
+**Rule:** `infra/LATEST-STATUS.json` remains the **agent bootstrap queue** (current/next step). GitHub holds the **full roadmap** + human discussion. Re-sync after queue changes:
+
+```bash
+node scripts/sync-roadmap-github.mjs
 ```
 
-### Label scheme
+Manifest: [`.github/roadmap-items.json`](roadmap-items.json)
+
+---
+
+## What is wired today
+
+| Feature | Status |
+|---------|--------|
+| **Repo ↔ Project link** | `mlmarkland/rinx-engine` linked to Project #2 |
+| **Roadmap issues** | ~39 issues (epics + PRs + backlog) |
+| **Milestones** | 1A shipped · Task 12 · Q2 2026 · Summer 2026 · Deferred |
+| **Labels** | 38 — type, priority, surface, area, queue, lifecycle, roadmap |
+| **Issue templates** | Bug · Mobile regression · Engineering task · Ops incident |
+| **E2E auto-file** | `scripts/file-e2e-issue.mjs` |
+| **Actions CI** | Deferred — deploy via Cloudflare/AWS scripts |
+
+---
+
+## Recommended Project views
+
+Create these in Project → **+ New view**:
+
+| View | Type | Filter / group |
+|------|------|----------------|
+| **Active queue** | Board | Group: Status · Filter: `is:open` + `-label:lifecycle:done` |
+| **Roadmap table** | Table | Show: Title, Lifecycle, Milestone, Labels · Sort: milestone |
+| **Done** | Table | Filter: `label:lifecycle:done` or `is:closed` |
+| **Deferred** | Table | Filter: `label:lifecycle:deferred` |
+| **Mobile** | Table | Filter: `label:area:mobile` |
+| **P0 / P1** | Table | Filter: `label:priority:P0` OR `label:priority:P1` |
+
+### Project automations (Settings → Workflows)
+
+- Issue **closed** → Status **Done**
+- Label `lifecycle:in-progress` added → Status **In Progress**
+- Label `priority:P0` added → Status **Todo** (or pin to top)
+- PR **linked** to issue → Status **In Progress**
+
+---
+
+## Label scheme
 
 | Prefix | Examples | Use |
 |--------|----------|-----|
-| `type:` | bug, regression, task, ops | What kind of work |
+| `type:` | bug, regression, task, epic, ops | Kind of work |
+| `lifecycle:` | done, partial, pending, deferred, … | **Roadmap state** |
 | `priority:` | P0, P1, P2 | Urgency |
-| `surface:` | www, api, ops, infra | Where it breaks |
+| `surface:` | www, api, ops, infra | Where |
 | `area:` | mobile, patron, arm, map, agency | Product area |
-| `queue:` | task-13, pr-12.5, pr-17 | Maps to roadmap |
+| `queue:` | task-13, pr-12.5, pr-17 | Maps to LATEST-STATUS step |
+| `roadmap:` | 1a, infra, staff | Track grouping |
 | `source:` | sentry, e2e, manual | How we found it |
-| `status:` | triage, ready, blocked | Triage state |
+| `status:` | triage, ready, blocked | Bug triage only |
+
+Sync labels: `pwsh scripts/setup-github-issues.ps1 -Repo mlmarkland/rinx-engine`
 
 ---
 
-## Issue templates
+## Workflows
 
-| Template | When to use |
-|----------|-------------|
-| Bug report | Production or test failure |
-| Mobile regression | iPhone SE / Safari / ARM / patron |
-| Engineering task | Task 13, PR-12.5, PR-17, … |
-| Ops incident | Deploy, ECS, Aurora, CF |
+### New bug / regression
 
-Templates live in [`.github/ISSUE_TEMPLATE/`](ISSUE_TEMPLATE/).
+1. Use issue template (or E2E auto-file).
+2. Add `status:triage` → triage → `status:ready` when actionable.
+3. Add to Project; set Status **Todo**.
 
----
+### Starting roadmap work
 
-## Agent / CI workflow
+1. Find issue (e.g. #2 Task 13).
+2. Set `lifecycle:in-progress`, Project Status **In Progress**.
+3. Update `infra/LATEST-STATUS.json` `currentStep`.
+4. Branch: `git checkout -b task-13-metrics`.
 
-### Filing from E2E failure
+### Shipping
+
+1. PR body: `Fixes #2`
+2. Close issue → `lifecycle:done` (sync script or manual).
+3. Update `LATEST-STATUS.json` `completedSteps`.
+4. Run `node scripts/sync-roadmap-github.mjs` to keep board current.
+
+### E2E failure → issue
 
 ```bash
-node scripts/test-www-flows.mjs || node scripts/file-e2e-issue.mjs
+node scripts/test-www-flows.mjs 2>&1 | node scripts/file-e2e-issue.mjs
 ```
-
-### Linking PRs
-
-```
-Fixes #12
-```
-
-### Sentry
-
-1. Enable GitHub integration in Sentry.
-2. On resolve: reference `Fixes #N`.
-3. Add label `source:sentry` when creating from Sentry.
 
 ---
 
-## One-time setup
+## Other GitHub features worth using (not yet enabled)
+
+| Feature | When to add | RINX use |
+|---------|-------------|----------|
+| **GitHub Actions** | When you want CI on PRs | Run `test-www-flows.mjs`, `test-mobile-e2e.mjs` on push |
+| **Branch protection** | Before collaborators | Require PR + passing checks on `main` |
+| **Dependabot** | Now (low cost) | Alert on npm/pip CVEs in `staff-studio`, `targeting-api` |
+| **Code scanning** | Optional | CodeQL on JS/Python |
+| **Sentry ↔ GitHub** | When Sentry project exists | Auto-link stack traces to issues |
+| **Sub-issues** | For epics (#5, #13, #14) | Break epics into trackable children |
+| **GitHub Releases** | Per www deploy | Tag `www-20260614-1a-17` with deploy notes |
+| **Wiki** | Skip | Docs live in repo `docs/` |
+
+---
+
+## Scripts
+
+| Script | Purpose |
+|--------|---------|
+| `scripts/bootstrap-rinx-engine-github.ps1` | One-time repo + project bootstrap |
+| `scripts/setup-github-issues.ps1` | Labels, templates, optional seed |
+| `scripts/sync-roadmap-github.mjs` | **Full roadmap → issues + project** |
+| `scripts/file-e2e-issue.mjs` | Auto-file from Playwright FAIL lines |
+
+---
+
+## Auth for agents (avoid repeated login prompts)
+
+See `docs/DEPLOY-rinx.win.md` for deploy; for GitHub:
 
 ```powershell
-# 1. Authenticate
-gh auth login
+# One-time — stores token in Windows Credential Manager (persists across sessions)
+gh auth login -h github.com -p https -w
+gh auth setup-git   # git push/pull uses gh token — no separate password
 
-# 2. Sync labels + Project (repo: mlmarkland/rinx-engine)
-pwsh scripts/setup-github-issues.ps1 -Repo mlmarkland/rinx-engine -CreateProject -SeedIssues
-
-# 3. Push changes
-git push -u origin main
+# Optional: refresh project scope (already done once)
+gh auth refresh -h github.com -s project,read:project
 ```
 
-Repository: **https://github.com/mlmarkland/rinx-engine** (private). Supersedes archived `rinx-archive`.
+**SSH vs HTTPS:** SSH keys eliminate password prompts for **git transport** only. The **GitHub CLI (`gh`)** uses its own OAuth token (keyring), not SSH. Best combo:
+
+1. `gh auth login` once → agent uses `gh` for issues/projects without re-approval
+2. `gh auth setup-git` → `git push` uses cached token
+3. **Optional** SSH key for git if you prefer `git@github.com:` remotes — still run `gh auth login` for API
+
+You should **not** need to re-approve device login unless the token expires or scopes change. If prompts recur, run `gh auth status` and `gh auth setup-git`.
 
 ---
 
-## Open backlog (seed with -SeedIssues)
+## Links
 
-- PR-12.5 ops patron grants
-- Task 13 metrics + failure loop
-- ARM rate-limit tuning / E2E stagger
-- Real Safari Anedot return checklist
+- Issues: https://github.com/mlmarkland/rinx-engine/issues
+- Project: https://github.com/users/mlmarkland/projects/2
+- Milestones: https://github.com/mlmarkland/rinx-engine/milestones
+- Supersedes archived `rinx-archive` (no connection to this repo)

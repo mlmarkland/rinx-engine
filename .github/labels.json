@@ -31,5 +31,18 @@
 
   { "name": "status:triage", "color": "f9826c", "description": "Needs classification" },
   { "name": "status:ready", "color": "0e8a16", "description": "Spec clear; ready to implement" },
-  { "name": "status:blocked", "color": "000000", "description": "Waiting on dependency or decision" }
+  { "name": "status:blocked", "color": "000000", "description": "Waiting on dependency or decision" },
+
+  { "name": "lifecycle:done", "color": "0e8a16", "description": "Shipped / complete / verified in production" },
+  { "name": "lifecycle:partial", "color": "bfd4f2", "description": "Started — infra or code exists but exit criteria not met" },
+  { "name": "lifecycle:designed", "color": "d4c5f9", "description": "Spec or plan written; implementation not started" },
+  { "name": "lifecycle:stub", "color": "fef2c0", "description": "Placeholder / scaffold only" },
+  { "name": "lifecycle:pending", "color": "fbca04", "description": "Queued — ready to schedule" },
+  { "name": "lifecycle:deferred", "color": "cccccc", "description": "Explicitly paused / future / blocked on principal decision" },
+  { "name": "lifecycle:in-progress", "color": "1d76db", "description": "Active eng work in flight" },
+
+  { "name": "type:epic", "color": "7057ff", "description": "Parent roadmap item grouping sub-tasks" },
+  { "name": "roadmap:1a", "color": "c2e0c6", "description": "1A Agency Console track" },
+  { "name": "roadmap:infra", "color": "666666", "description": "AWS / ECS / Aurora / Terraform track" },
+  { "name": "roadmap:staff", "color": "006b75", "description": "Staff plane / nocoDB / Segment Studio track" }
 ]
