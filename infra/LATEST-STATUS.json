@@ -132,9 +132,12 @@
     ],
     "issueTracking": {
       "repo": "mlmarkland/rinx-engine",
+      "url": "https://github.com/mlmarkland/rinx-engine",
+      "project": "https://github.com/users/mlmarkland/projects/2",
       "guide": ".github/ISSUE_TRACKING.md",
       "labels": ".github/labels.json",
       "setupScript": "scripts/setup-github-issues.ps1",
+      "bootstrapScript": "scripts/bootstrap-rinx-engine-github.ps1",
       "e2eIssueScript": "scripts/file-e2e-issue.mjs"
     },
     "continuityTests": [
