@@ -14,6 +14,8 @@ You are continuing work on RINX PAC (rinx.win). Read these first:
 - C:\dev\rinx\infra\SESSION-LATEST.json (Grok session 019ec48a-d8d7-79a0-b3cd-4fe3153ba78d + Anedot/Zapier open work)
 - C:\dev\rinx\infra\LATEST-STATUS.json (machine-readable current step — v1.30.0; continuityMode)
 - C:\dev\rinx\docs\ANEDOT-ZAPIER-EXPLORATION.md (ten Zapier use cases; programmatic page/embed answer)
+- C:\dev\rinx\docs\PRINCIPAL-AND-HITL.md (Principal / HITL / CoG — bidirectional with corporate migration plan)
+- C:\dev\rinx\docs\handoff\CORPORATE-AWS-PHASE3-HANDOFF.md (AWS satellite migration — WAIT for Malibu Phase 2)
 - C:\dev\rinx\infra\COG-RUNBOOK.md (principal dead / unreachable — read if continuityMode active)
 - C:\dev\rinx\infra\SWARM-ORCHESTRATOR-CONTRACT.md (Grok swarm machine plane)
 - C:\dev\rinx\docs\CONTEXT-PORT.md (this handoff)

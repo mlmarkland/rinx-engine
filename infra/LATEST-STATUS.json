@@ -1,7 +1,7 @@
 {
   "documentVersion": "1.30.0",
-  "lastUpdated": "2026-06-14T10:30:00Z",
-  "lastUpdatedLocal": "2026-06-14 — Anedot webhook stub live; Zapier exploration PR #57; SESSION-LATEST capture",
+  "lastUpdated": "2026-06-18T07:45:00Z",
+  "lastUpdatedLocal": "2026-06-18 — Corporate AWS Phase 3 handoff doc; blocked on Malibu Phase 2",
   "project": "RINX PAC — rinx.win",
   "continuityMode": "standby",
   "productFrame": {
@@ -74,6 +74,18 @@
     "id": "pr-14.2-nocodb-staff",
     "title": "PR-14.2 — nocoDB staff UX redesign",
     "notes": "Paused until Markland redesign sign-off."
+  },
+  "deferredStepCorporateAws": {
+    "id": "corporate-aws-phase-3-rinx-satellite",
+    "title": "Corporate AWS Phase 3 — RINX satellite migration",
+    "status": "blocked_on_malibu_phase_2",
+    "targetAccount": "234617061633",
+    "handoff": "C:\\dev\\rinx\\docs\\handoff\\CORPORATE-AWS-PHASE3-HANDOFF.md",
+    "corporatePointer": "C:\\dev\\markland-makato-harness\\docs\\handoff\\LATEST-CORPORATE-AWS.json",
+    "migrationPlan": "C:\\dev\\markland-makato-harness\\docs\\handoff\\CORPORATE-AWS-MIGRATION-PLAN.md",
+    "s3Corporate": "s3://markland-corporate-ops-100002491542/ops/architecture/LATEST-CORPORATE-AWS.json",
+    "bootstrapCommand": "Continue RINX — AWS satellite migration per corporate handoff",
+    "notes": "Malibu Phase 2 cutover first (principal 2026-06-18). Until sign-off: inventory review OK; no Aurora/ECS/S3 cutover."
   },
   "continuity": {
     "spec": "C:\\dev\\rinx\\docs\\superpowers\\specs\\2026-06-16-violence-continuity-cog-design.md",

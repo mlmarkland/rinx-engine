@@ -20,6 +20,12 @@ $files = @(
   'README.md'
 )
 
+$handoffDoc = Join-Path (Split-Path -Parent $InfraRoot) 'docs\handoff\CORPORATE-AWS-PHASE3-HANDOFF.md'
+if (Test-Path $handoffDoc) {
+  Write-Host "Upload $handoffDoc -> $dest/CORPORATE-AWS-PHASE3-HANDOFF.md"
+  aws s3 cp $handoffDoc "$dest/CORPORATE-AWS-PHASE3-HANDOFF.md" --content-type 'text/markdown'
+}
+
 $extraDocs = @(
   (Join-Path (Split-Path -Parent $InfraRoot) 'docs\CONTEXT-PORT.md'),
   (Join-Path (Split-Path -Parent $InfraRoot) 'docs\ROADMAP-REEVAL-2026-06-12.md'),
@@ -62,6 +68,7 @@ Files in this prefix:
   cog-policy.json          — dead-man, break-glass, alert templates
   cog-gate-catalog.json    — KYC gate definitions
   CONTEXT-PORT.md          — session handoff / bootstrap prompt
+  CORPORATE-AWS-PHASE3-HANDOFF.md — RINX satellite migration (blocked on Malibu Phase 2)
   ROADMAP-REEVAL-2026-06-12.md — mid-roadmap reevaluation & reprioritization
   PR-16-studio-hitl.md     — ARM Review + public map commit (shipped)
   PR-21a-arm-geo-scope.md  — Donor ARM county/precinct + adaptive floor (shipped)
