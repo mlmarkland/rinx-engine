@@ -55,3 +55,4 @@ sidecar/makato integration
 ## full throttle 2026-07-05 pr stack
 ## full throttle bg process 2026-07-05
 ## bg basic overwrite processed 2026-07-05
+## bg pr-06 recreate
