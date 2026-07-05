@@ -5,3 +5,4 @@ sidecar/makato integration
 ## EPS2 harness pr-08
 ## Linked to harness pr-08 EPS2
 ## Synced with master verif + pr-08
+## Synced with master verif
