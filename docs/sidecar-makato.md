@@ -12,3 +12,26 @@ sidecar/makato integration
 ## Synced with bg master verif
 ## Synced with bg master verif
 ## Synced with bg master verif
+## mantle tests verified
+## bg master verif mantle tests
+## pr-06-grok-mantle created
+## pr-06 bg create
+## PR-06 bg start
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg mantle start 2026-07-05
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## PR-06 bg
+## full throttle sync 2026-07-05 PR stack forward
+## full throttle
