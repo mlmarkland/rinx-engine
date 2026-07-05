@@ -3,3 +3,4 @@ sidecar/makato integration
 ## Harness PR-08 EPS2
 ## PR-08 EPS2 + Makato sidecar
 ## EPS2 harness pr-08
+## Linked to harness pr-08 EPS2
