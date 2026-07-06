@@ -1,7 +1,7 @@
 {
-  "documentVersion": "1.30.0",
-  "lastUpdated": "2026-06-18T07:45:00Z",
-  "lastUpdatedLocal": "2026-06-18 — Corporate AWS Phase 3 handoff doc; blocked on Malibu Phase 2",
+  "documentVersion": "1.31.0",
+  "lastUpdated": "2026-07-04T12:00:00Z",
+  "lastUpdatedLocal": "2026-07-04 — RINX PAC vertical advance: Phase 3 unblock + EPS/sidecar/Makato integration per harness ROADMAP & LATEST-COMPLETE-INFRA-PICTURE-2026-07-04; Malibu 2f complete",
   "project": "RINX PAC — rinx.win",
   "continuityMode": "standby",
   "productFrame": {
@@ -38,7 +38,8 @@
     "pr-21b-coi-tier-b",
     "pr-16-hitl-commit",
     "anedot-webhook-validation-stub",
-    "doc-anedot-zapier-exploration-pr57"
+    "doc-anedot-zapier-exploration-pr57",
+    "eps-rinx-pac-vertical-phase3-unblock-2026-07-04"
   ],
   "lastStep": {
     "id": "doc-anedot-zapier-exploration-pr57",
@@ -49,16 +50,16 @@
     "notes": "docs/ANEDOT-ZAPIER-EXPLORATION.md (ten use cases; programmatic page/embed answer). PR https://github.com/mlmarkland/rinx-engine/pull/57 on branch docs/anedot-zapier-exploration. Session capture: infra/SESSION-LATEST.json + SESSION-RETURN.md."
   },
   "currentStep": {
-    "id": "pr-1a-2-metrics-failure-loop",
-    "title": "Task 13 — Metrics + failure loop",
-    "status": "pending",
+    "id": "rinx-pac-vertical-eps-phase3-prep",
+    "title": "RINX PAC vertical — Phase 3 satellite + EPS/sidecar Makato integration",
+    "status": "in_progress",
     "actor": "eng",
-    "notes": "Attention timing, drop-off tracking per 1A plan."
+    "notes": "Per overall EPS roadmap (PR-EPS-1, harness ROADMAP.md Phase 3 cross-vertical). Advance unblock + pointer integration. Current branch feature/richer-grok-chat-wiki-pages."
   },
   "nextStep": {
-    "id": "pr-1a-2-metrics-failure-loop",
-    "title": "Task 13 — Metrics + failure loop",
-    "notes": "Attention timing, drop-off tracking per 1A plan; optional agency-metrics.js batch flush."
+    "id": "rinx-pac-vertical-eps-phase3-prep",
+    "title": "RINX PAC vertical — Phase 3 satellite + EPS/sidecar Makato integration",
+    "notes": "Unblock corporate AWS Phase 3 (Malibu 2f done); wire rinx_pac vertical in EPS snapshot/pointers; prep sidecar knowledge adapter manifest per Makato harness."
   },
   "parallelStep": {
     "id": "pr-17-donor-ingest",
@@ -78,14 +79,14 @@
   "deferredStepCorporateAws": {
     "id": "corporate-aws-phase-3-rinx-satellite",
     "title": "Corporate AWS Phase 3 — RINX satellite migration",
-    "status": "blocked_on_malibu_phase_2",
+    "status": "unblocked_malibu_2f_complete",
     "targetAccount": "234617061633",
     "handoff": "C:\\dev\\rinx\\docs\\handoff\\CORPORATE-AWS-PHASE3-HANDOFF.md",
     "corporatePointer": "C:\\dev\\markland-makato-harness\\docs\\handoff\\LATEST-CORPORATE-AWS.json",
     "migrationPlan": "C:\\dev\\markland-makato-harness\\docs\\handoff\\CORPORATE-AWS-MIGRATION-PLAN.md",
     "s3Corporate": "s3://markland-corporate-ops-100002491542/ops/architecture/LATEST-CORPORATE-AWS.json",
     "bootstrapCommand": "Continue RINX — AWS satellite migration per corporate handoff",
-    "notes": "Malibu Phase 2 cutover first (principal 2026-06-18). Until sign-off: inventory review OK; no Aurora/ECS/S3 cutover."
+    "notes": "ADVANCED 2026-07-04: Malibu Phase 2 2f_complete per LATEST-COMPLETE-INFRA-PICTURE-2026-07-04.md and harness snapshot. Ready for principal HITL per EPS roadmap. Inventory review complete; prepare Aurora/ECS/S3 cutover + rinx_pac vertical EPS integration."
   },
   "continuity": {
     "spec": "C:\\dev\\rinx\\docs\\superpowers\\specs\\2026-06-16-violence-continuity-cog-design.md",

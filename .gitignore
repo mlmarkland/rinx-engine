@@ -25,6 +25,10 @@ infra/cog-trace/*
 infra/snapshots/**
 !infra/snapshots/README.md
 
+# Campaign lists and local scratch — never commit
+RINX RINO LIST.txt
+*.rino-list.txt
+
 # Secrets and credentials — never commit
 *.pem
 *.key

@@ -41,6 +41,10 @@ Read **`infra/SESSION-LATEST.json`** then **`infra/LATEST-STATUS.json`** at sess
 
 **Live www:** asset `20260614-1a-14` · **Anedot webhook:** `https://api.rinx.win/v1/ingest/anedot/webhook`
 
+## Principal and HITL
+
+Default Principal = **Montgomery Markland** (all verticals). RINX partial CoG → holder(s) in `rinx/cog-registry`; corporate full CoG → HITL all verticals. **Bidirectional:** `docs/PRINCIPAL-AND-HITL.md` ↔ `markland-makato-harness/docs/handoff/CORPORATE-AWS-MIGRATION-PLAN.md`.
+
 ## Hard guardrails
 
 - **Do not** provision or iterate `staff.rinx.win` nocoDB UX until PR-14.2 redesign is approved.

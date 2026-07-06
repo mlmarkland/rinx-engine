@@ -25,15 +25,16 @@ Use `SESSION-LATEST.json` → `LATEST-STATUS.json` → `sessionRecovery.bootstra
 3. `infra/LATEST-STATUS.json` — current/next step + `continuityMode` + `sessionRecovery` block
 4. `docs/ANEDOT-ZAPIER-EXPLORATION.md` — if Anedot, Zapier, or donate wiring is in scope
 5. `docs/CONTEXT-PORT.md` — handoff, bootstrap prompt, §17 recovery checklist
-6. `infra/COG-RUNBOOK.md` — **if principal unreachable or `continuityMode: active`**
-7. `infra/SWARM-ORCHESTRATOR-CONTRACT.md` — Grok swarm machine-plane contract
-8. `docs/superpowers/plans/2026-06-14-1a-agency-pinball-loop.md` — active www UX plan
-9. `docs/superpowers/specs/2026-06-14-operator-doctrine-design.md` — dual gradient (operator vs legacy)
-10. `docs/superpowers/specs/2026-06-15-operator-militancy-calibration.md` — operator tone ceiling (Musk benchmark)
-11. `docs/superpowers/specs/2026-06-16-violence-continuity-cog-design.md` — COG/KYC continuity (shipped)
-12. `llms.txt` — FEC facts, public vocabulary, compliance copy
-13. `docs/ROADMAP-2026-06-11.md` — PR plan and dependencies
-14. `.grok/rules/agency-console.md` — 1A role gates, militancy ladder, metrics
+6. `docs/PRINCIPAL-AND-HITL.md` — Principal / HITL / CoG delegate scope (corporate ↔ RINX)
+7. `infra/COG-RUNBOOK.md` — **if principal unreachable or `continuityMode: active`**
+8. `infra/SWARM-ORCHESTRATOR-CONTRACT.md` — Grok swarm machine-plane contract
+9. `docs/superpowers/plans/2026-06-14-1a-agency-pinball-loop.md` — active www UX plan
+10. `docs/superpowers/specs/2026-06-14-operator-doctrine-design.md` — dual gradient (operator vs legacy)
+11. `docs/superpowers/specs/2026-06-15-operator-militancy-calibration.md` — operator tone ceiling (Musk benchmark)
+12. `docs/superpowers/specs/2026-06-16-violence-continuity-cog-design.md` — COG/KYC continuity (shipped)
+13. `llms.txt` — FEC facts, public vocabulary, compliance copy
+14. `docs/ROADMAP-2026-06-11.md` — PR plan and dependencies
+15. `.grok/rules/agency-console.md` — 1A role gates, militancy ladder, metrics
 
 For segment engine work, also read `docs/PR-20-segment-studio.md`.
 

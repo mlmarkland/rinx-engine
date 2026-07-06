@@ -2,17 +2,19 @@
 
 **FEC:** RINX PAC · C00950824  
 **Spec:** `docs/superpowers/specs/2026-06-16-violence-continuity-cog-design.md`  
+**Principal / HITL:** `docs/PRINCIPAL-AND-HITL.md` (bidirectional with corporate `CORPORATE-AWS-MIGRATION-PLAN.md`)  
 **When to use:** Principal dead or unreachable 72h+. Machine plane must keep running.
 
 ---
 
 ## 0. Bootstrap order (read first)
 
-1. `s3://rinx-s3-nc-vote-data-bucket-1/ops/architecture/LATEST-STATUS.json`
-2. `s3://rinx-s3-nc-vote-data-bucket-1/ops/architecture/COG-RUNBOOK.md` (this file)
-3. `s3://rinx-s3-nc-vote-data-bucket-1/ops/cog/state.json`
-4. `infra/SWARM-ORCHESTRATOR-CONTRACT.md`
-5. `docs/CONTEXT-PORT.md`
+1. `docs/PRINCIPAL-AND-HITL.md` — who may grant HITL (default vs partial vs full CoG)
+2. `s3://rinx-s3-nc-vote-data-bucket-1/ops/architecture/LATEST-STATUS.json`
+3. `s3://rinx-s3-nc-vote-data-bucket-1/ops/architecture/COG-RUNBOOK.md` (this file)
+4. `s3://rinx-s3-nc-vote-data-bucket-1/ops/cog/state.json`
+5. `infra/SWARM-ORCHESTRATOR-CONTRACT.md`
+6. `docs/CONTEXT-PORT.md`
 
 ---
 
