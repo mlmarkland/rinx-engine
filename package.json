@@ -14,7 +14,7 @@
     "@turf/simplify": "^7.3.5",
     "autoprefixer": "^10.4.21",
     "leaflet": "^1.9.4",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.25",
     "tailwindcss": "^3.4.17"
   }
 }
