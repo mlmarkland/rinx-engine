@@ -11,7 +11,7 @@
     "build:hero-video": "node scripts/encode-hero-video.mjs"
   },
   "devDependencies": {
-    "@turf/simplify": "^7.3.5",
+    "@turf/simplify": "^7.4.0",
     "autoprefixer": "^10.4.21",
     "leaflet": "^1.9.4",
     "postcss": "^8.5.6",
